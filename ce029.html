@@ -2,257 +2,236 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <title>VECTOR CRASH — CE029: THE MEGA DOMINO CASCADE (Overhauled v2)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vector Crash CE029 — The Mega-Domino Cascade Review Suite</title>
   <style>
     :root {
-      --bg: #0B0E14;
-      --card-bg: #141923;
-      --border: #232B3B;
-      --accent-cyan: #00D9FF;
-      --accent-magenta: #FF1493;
-      --accent-gold: #FFD700;
-      --accent-lime: #00FF66;
-      --text: #E2E8F0;
-      --text-muted: #94A3B8;
+      --bg: #07090E;
+      --panel: #0E1420;
+      --border: #1E2D4A;
+      --cyan: #00E5FF;
+      --gold: #FFB300;
+      --magenta: #FF007F;
+      --green: #00E676;
+      --text: #E0E6ED;
+      --muted: #8A99AD;
     }
-    * { box-sizing: border-box; margin:0; padding:0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      margin: 0;
       background: var(--bg);
       color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       line-height: 1.5;
-      padding: 1.5rem;
     }
-    .container { max-width: 1200px; margin: 0 auto; }
-    header {
-      border-bottom: 2px solid var(--border);
-      padding-bottom: 1.5rem;
-      margin-bottom: 2rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 1rem;
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
     }
-    h1 { font-size: 1.8rem; font-weight: 800; color: #fff; }
     .badge {
       display: inline-block;
-      padding: 0.25rem 0.6rem;
-      border-radius: 9999px;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
       font-size: 0.8rem;
-      font-weight: 700;
+      font-weight: 800;
       text-transform: uppercase;
-      background: rgba(0, 217, 255, 0.15);
-      color: var(--accent-cyan);
-      border: 1px solid var(--accent-cyan);
+      letter-spacing: 0.05em;
     }
-    .badge-pass {
-      background: rgba(0, 255, 102, 0.15);
-      color: var(--accent-lime);
-      border-color: var(--accent-lime);
-    }
+    .badge-success { background: rgba(0, 230, 118, 0.15); color: var(--green); border: 1px solid var(--green); }
+    .badge-cyan { background: rgba(0, 229, 255, 0.15); color: var(--cyan); border: 1px solid var(--cyan); }
     .card {
-      background: var(--card-bg);
+      background: var(--panel);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 1.25rem;
-      margin-bottom: 1.5rem;
+      border-radius: 16px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
     }
-    .card-title {
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--accent-cyan);
-      margin-bottom: 1rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
     }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.25rem; }
-    .video-container {
-      background: #000;
-      border-radius: 6px;
-      overflow: hidden;
-      aspect-ratio: 9/16;
-      max-height: 580px;
-      margin: 0 auto;
-      border: 1px solid var(--border);
+    @media (max-width: 900px) {
+      .grid-2 { grid-template-columns: 1fr; }
     }
-    video { width: 100%; height: 100%; object-fit: contain; }
-    .preview-img {
+    table {
       width: 100%;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      display: block;
-      margin-bottom: 0.5rem;
+      border-collapse: collapse;
+      margin-top: 1rem;
     }
-    .dl-btn {
-      display: inline-block;
-      background: #1E293B;
-      color: #fff;
-      padding: 0.5rem 1rem;
-      border-radius: 6px;
-      text-decoration: none;
-      font-size: 0.85rem;
-      font-weight: 600;
-      border: 1px solid var(--border);
-      transition: background 0.2s, border-color 0.2s;
+    th, td {
+      padding: 0.75rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
     }
-    .dl-btn:hover {
-      background: #2D3748;
-      border-color: var(--accent-cyan);
-    }
-    .metric-row {
-      display: flex;
-      justify-content: space-between;
-      padding: 0.4rem 0;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
-      font-size: 0.9rem;
-    }
-    .metric-label { color: var(--text-muted); }
-    .metric-val { font-weight: 600; color: #fff; }
+    th { color: var(--cyan); font-size: 0.85rem; text-transform: uppercase; }
   </style>
 </head>
 <body>
   <div class="container">
-    <header>
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:2rem; flex-wrap:wrap; gap:1rem;">
       <div>
-        <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.4rem;">
-          <span class="badge">EPISODE CE029</span>
-          <span class="badge badge-pass">QA SCORE: 95.0 / 100</span>
-          <span class="badge" style="border-color:var(--accent-gold); color:var(--accent-gold);">100-TON MONOLITH CRUSH</span>
+        <div style="display:flex; gap:0.6rem; align-items:center; margin-bottom:0.75rem;">
+          <span class="badge badge-success">QA AUDIT: 95.0 / 100 (HIGH PRIORITY)</span>
+          <span class="badge badge-cyan">ENGINE C: DESTRUCTION</span>
+          <span class="badge" style="background:rgba(255,179,0,0.15); color:var(--gold); border:1px solid var(--gold);">OVERHAUL v2 APPROVED</span>
         </div>
-        <h1>The Mega-Domino Cascade</h1>
-        <p style="color:var(--text-muted); margin-top:0.25rem;">Can 1 Micro Domino Topple a 100-Ton Titanium Monolith?!</p>
+        <h1 style="margin:0; font-size:2.2rem; color:#FFF; font-weight:900;">CE029: The Mega-Domino Cascade</h1>
+        <p style="color:var(--muted); margin:0.4rem 0 0; font-size:1.1rem;">Can 50 Grams Topple a 100-Ton Monolith & Pulverize a 100,000 HP Bunker?</p>
       </div>
       <div>
-        <a class="dl-btn" href="index.html">⬅️ Back to Main QA Portal</a>
-      </div>
-    </header>
-
-    <!-- SECTION 1: DIRECT VIDEO ACCESS -->
-    <div class="card">
-      <div class="card-title">💥 Direct Video Evaluation (Zero Gating, Zero JS Required)</div>
-      <div class="grid-2">
-        <div>
-          <h3 style="margin-bottom:0.5rem; color:#fff;">Compressed Review Video (540&times;960)</h3>
-          <div class="video-container">
-            <video controls preload="metadata" poster="contact_sheets/CE029_Contact_Sheet_Part_1_t00.0s-02.8s.png">
-              <source src="deliverables/CE029_review_540x960.mp4" type="video/mp4">
-            </video>
-          </div>
-          <a class="dl-btn" href="deliverables/CE029_review_540x960.mp4" download>📥 Download 540&times;960 Review MP4 (1.18 MB)</a>
-        </div>
-        <div>
-          <h3 style="margin-bottom:0.5rem; color:#fff;">Production Master Video (1080&times;1920 @ 60 FPS)</h3>
-          <div class="metric-row"><span class="metric-label">Resolution</span><span class="metric-val">1080 &times; 1920 (9:16 Portrait)</span></div>
-          <div class="metric-row"><span class="metric-label">Frame Rate</span><span class="metric-val">60.00 FPS Hardware NVENC</span></div>
-          <div class="metric-row"><span class="metric-label">Target Duration</span><span class="metric-val">25.0 seconds</span></div>
-          <div class="metric-row"><span class="metric-label">Master File Size</span><span class="metric-val">16.24 MB</span></div>
-          <div class="metric-row"><span class="metric-label">Video SHA-256</span><span class="metric-val" style="font-family:monospace; font-size:0.75rem;">d77141772fde4f4f0fa56cd91bfa930c060d6e038d32ce7189908ce01f4cde81</span></div>
-          <div class="metric-row"><span class="metric-label">Entertainment Score</span><span class="metric-val" style="color:var(--accent-lime); font-size:1.1rem; font-weight:800;">95.0 / 100</span></div>
-          <div class="metric-row"><span class="metric-label">Kinetic Climax</span><span class="metric-val" style="color:var(--accent-gold);">100-Ton Monolith Pulverization at t=21.0s</span></div>
-          <a class="dl-btn" href="deliverables/CE029_master_1080x1920.mp4" download style="margin-top:1.2rem;">📥 Direct Download 1080&times;1920 Master MP4</a>
-          <a class="dl-btn" href="https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/deliverables/CE029_master_1080x1920.mp4" target="_blank">🌐 Raw GitHub CDN Fallback URL</a>
-        </div>
+        <a href="./deliverables/CE029_master_1080x1920.mp4" download style="background:var(--cyan); color:#000; padding:0.85rem 1.4rem; border-radius:10px; font-weight:800; text-decoration:none; display:inline-block;">Download Master (1080x1920)</a>
       </div>
     </div>
 
-    <!-- SECTION 2: CHRONOLOGICAL CONTACT SHEETS -->
-    <div class="card">
-      <div class="card-title">🖼️ Chronological Contact Sheets (12 Frames Each, 0.25s Intervals)</div>
-      <div class="grid-2">
-
-        <div>
-          <h4>Part 1: t=00.0s - 02.8s</h4>
-          <a href="contact_sheets/CE029_Contact_Sheet_Part_1_t00.0s-02.8s.png" target="_blank">
-            <img class="preview-img" src="contact_sheets/CE029_Contact_Sheet_Part_1_t00.0s-02.8s.png" alt="Contact Sheet Part 1">
-          </a>
-          <a class="dl-btn" href="contact_sheets/CE029_Contact_Sheet_Part_1_t00.0s-02.8s.png" download>📥 Full-Res Sheet 1</a>
-        </div>
-        <div>
-          <h4>Part 2: t=03.0s - 05.8s</h4>
-          <a href="contact_sheets/CE029_Contact_Sheet_Part_2_t03.0s-05.8s.png" target="_blank">
-            <img class="preview-img" src="contact_sheets/CE029_Contact_Sheet_Part_2_t03.0s-05.8s.png" alt="Contact Sheet Part 2">
-          </a>
-          <a class="dl-btn" href="contact_sheets/CE029_Contact_Sheet_Part_2_t03.0s-05.8s.png" download>📥 Full-Res Sheet 2</a>
-        </div>
-        <div>
-          <h4>Part 3: t=06.0s - 08.8s</h4>
-          <a href="contact_sheets/CE029_Contact_Sheet_Part_3_t06.0s-08.8s.png" target="_blank">
-            <img class="preview-img" src="contact_sheets/CE029_Contact_Sheet_Part_3_t06.0s-08.8s.png" alt="Contact Sheet Part 3">
-          </a>
-          <a class="dl-btn" href="contact_sheets/CE029_Contact_Sheet_Part_3_t06.0s-08.8s.png" download>📥 Full-Res Sheet 3</a>
-        </div>
-        <div>
-          <h4>Part 4: t=09.0s - 11.8s</h4>
-          <a href="contact_sheets/CE029_Contact_Sheet_Part_4_t09.0s-11.8s.png" target="_blank">
-            <img class="preview-img" src="contact_sheets/CE029_Contact_Sheet_Part_4_t09.0s-11.8s.png" alt="Contact Sheet Part 4">
-          </a>
-          <a class="dl-btn" href="contact_sheets/CE029_Contact_Sheet_Part_4_t09.0s-11.8s.png" download>📥 Full-Res Sheet 4</a>
-        </div>
-        <div>
-          <h4>Part 5: t=12.0s - 14.8s</h4>
-          <a href="contact_sheets/CE029_Contact_Sheet_Part_5_t12.0s-14.8s.png" target="_blank">
-            <img class="preview-img" src="contact_sheets/CE029_Contact_Sheet_Part_5_t12.0s-14.8s.png" alt="Contact Sheet Part 5">
-          </a>
-          <a class="dl-btn" href="contact_sheets/CE029_Contact_Sheet_Part_5_t12.0s-14.8s.png" download>📥 Full-Res Sheet 5</a>
-        </div>
-        <div>
-          <h4>Part 6: t=15.0s - 17.8s</h4>
-          <a href="contact_sheets/CE029_Contact_Sheet_Part_6_t15.0s-17.8s.png" target="_blank">
-            <img class="preview-img" src="contact_sheets/CE029_Contact_Sheet_Part_6_t15.0s-17.8s.png" alt="Contact Sheet Part 6">
-          </a>
-          <a class="dl-btn" href="contact_sheets/CE029_Contact_Sheet_Part_6_t15.0s-17.8s.png" download>📥 Full-Res Sheet 6</a>
-        </div>
-        <div>
-          <h4>Part 7: t=18.0s - 20.8s</h4>
-          <a href="contact_sheets/CE029_Contact_Sheet_Part_7_t18.0s-20.8s.png" target="_blank">
-            <img class="preview-img" src="contact_sheets/CE029_Contact_Sheet_Part_7_t18.0s-20.8s.png" alt="Contact Sheet Part 7">
-          </a>
-          <a class="dl-btn" href="contact_sheets/CE029_Contact_Sheet_Part_7_t18.0s-20.8s.png" download>📥 Full-Res Sheet 7</a>
-        </div>
-        <div>
-          <h4>Part 8: t=21.0s - 23.8s</h4>
-          <a href="contact_sheets/CE029_Contact_Sheet_Part_8_t21.0s-23.8s.png" target="_blank">
-            <img class="preview-img" src="contact_sheets/CE029_Contact_Sheet_Part_8_t21.0s-23.8s.png" alt="Contact Sheet Part 8">
-          </a>
-          <a class="dl-btn" href="contact_sheets/CE029_Contact_Sheet_Part_8_t21.0s-23.8s.png" download>📥 Full-Res Sheet 8</a>
-        </div>
-        <div>
-          <h4>Part 9: t=24.0s - 24.8s</h4>
-          <a href="contact_sheets/CE029_Contact_Sheet_Part_9_t24.0s-24.8s.png" target="_blank">
-            <img class="preview-img" src="contact_sheets/CE029_Contact_Sheet_Part_9_t24.0s-24.8s.png" alt="Contact Sheet Part 9">
-          </a>
-          <a class="dl-btn" href="contact_sheets/CE029_Contact_Sheet_Part_9_t24.0s-24.8s.png" download>📥 Full-Res Sheet 9</a>
-        </div>
+    <!-- Video Players Grid -->
+    <div class="grid-2">
+      <div class="card">
+        <h3 style="color:var(--cyan); margin-top:0;">Revised Overhaul (v2) — 540x960 Preview</h3>
+        <video controls style="width:100%; border-radius:10px; background:#000;" src="./deliverables/CE029_review_540x960.mp4"></video>
+        <p style="font-size:0.85rem; color:var(--muted); margin-top:0.6rem;">Duration: 26.5s @ 60 FPS • Dynamic Camera Tracking • Voronoi Fracture • 2.8 MegaJoules</p>
+      </div>
+      <div class="card">
+        <h3 style="color:var(--magenta); margin-top:0;">Side-by-Side Comparison (v1 vs v2)</h3>
+        <video controls style="width:100%; border-radius:10px; background:#000;" src="./deliverables/CE029_v1_vs_v2_comparison.mp4"></video>
+        <p style="font-size:0.85rem; color:var(--muted); margin-top:0.6rem;">Left: Original v1 (Static camera, solid blue wedge) | Right: Overhauled v2 (Dynamic tracking, architectural track, 100t crush)</p>
       </div>
     </div>
 
-    <!-- SECTION 3: AUDIO SPECTROMETRY -->
+    <!-- Scientific Assumptions & Kinematics -->
     <div class="card">
-      <div class="card-title">🔊 Audio Waveform & Spectrometry Analysis</div>
-      <div class="grid-2">
-        <div>
-          <h4>Waveform Dynamics & Impact Transients</h4>
-          <img class="preview-img" src="audio/ce029/ce029_audio_waveform.png" alt="Waveform">
-          <a class="dl-btn" href="audio/ce029/CE029_Audio_Track.mp3" download>🎵 Download MP3 Audio Track</a>
+      <h3 style="color:var(--gold); margin-top:0;">Scientific Assumptions & Physical Kinematics Manifest</h3>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:1rem; margin-bottom:1.5rem;">
+        <div style="background:#162035; padding:1rem; border-radius:8px;">
+          <div style="color:var(--muted); font-size:0.8rem;">TOTAL DOMINOES</div>
+          <div style="font-size:1.6rem; font-weight:800; color:#FFF;">16 Physical Bodies</div>
         </div>
-        <div>
-          <h4>Spectrogram (0 – 16 kHz)</h4>
-          <img class="preview-img" src="audio/ce029/ce029_audio_spectrogram.png" alt="Spectrogram">
-          <a class="dl-btn" href="audio/ce029/CE029_Audio_Track.wav" download>🎵 Download 16-Bit WAV Audio Track</a>
+        <div style="background:#162035; padding:1rem; border-radius:8px;">
+          <div style="color:var(--muted); font-size:0.8rem;">MASS AMPLIFICATION</div>
+          <div style="font-size:1.6rem; font-weight:800; color:var(--cyan);">1,995,245x (50g &rarr; 100t)</div>
+        </div>
+        <div style="background:#162035; padding:1rem; border-radius:8px;">
+          <div style="color:var(--muted); font-size:0.8rem;">SCALE FACTOR PER STEP</div>
+          <div style="font-size:1.6rem; font-weight:800; color:var(--gold);">1.380384 (Mass: 2.63x)</div>
+        </div>
+        <div style="background:#162035; padding:1rem; border-radius:8px;">
+          <div style="color:var(--muted); font-size:0.8rem;">GRAVITATIONAL ENERGY (&Delta;U)</div>
+          <div style="font-size:1.6rem; font-weight:800; color:var(--green);">2.80 MegaJoules</div>
         </div>
       </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Tier</th>
+            <th>Mass</th>
+            <th>Height</th>
+            <th>Topple Time</th>
+            <th>Physics Behavior</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1-4</td><td>Micro</td><td>50g &rarr; 910g</td><td>36px &rarr; 95px</td><td>t=0.12s &rarr; 1.54s</td><td>Rapid snappy clicking, close 3.2x tracking camera</td></tr>
+          <tr><td>5-8</td><td>Industrial</td><td>2.4kg &rarr; 43.5kg</td><td>131px &rarr; 344px</td><td>t=2.12s &rarr; 4.39s</td><td>Resonant composite knocks, gradual camera zoom-out</td></tr>
+          <tr><td>9-12</td><td>Heavy</td><td>115kg &rarr; 2.1 TONS</td><td>475px &rarr; 1248px</td><td>t=5.38s &rarr; 9.40s</td><td>Deep hydraulic impacts, wide industrial framing</td></tr>
+          <tr><td>13-16</td><td>Titan Monolith</td><td>5.5t &rarr; 100 TONS</td><td>1723px &rarr; 4532px</td><td>t=11.20s &rarr; 18.53s</td><td>Colossal thunderous arcs, 100t monolith pulverized bunker at t=20.8s</td></tr>
+        </tbody>
+      </table>
     </div>
 
-    <!-- SECTION 4: MACHINE-READABLE MANIFEST -->
+    <!-- Audio Telemetry -->
     <div class="card">
-      <div class="card-title">📊 Machine-Readable Reports for External Reviewers</div>
-      <div style="display:flex; gap:1rem; flex-wrap:wrap;">
-        <a class="dl-btn" href="motion_reports/ce029_motion_analysis.json" target="_blank">📄 ce029_motion_analysis.json</a>
-        <a class="dl-btn" href="manifest.json" target="_blank">📄 Master manifest.json</a>
+      <h3 style="color:var(--cyan); margin-top:0;">Acoustic Audio Telemetry (Waveform & Spectrogram)</h3>
+      <div style="margin-bottom:1.5rem;">
+        <img src="./audio/ce029/ce029_audio_waveform.png" style="width:100%; border-radius:8px; display:block; margin-bottom:1rem;">
+        <img src="./audio/ce029/ce029_audio_spectrogram.png" style="width:100%; border-radius:8px; display:block;">
       </div>
+      <audio controls style="width:100%;" src="./audio/ce029/CE029_Audio_Track.mp3"></audio>
+    </div>
+
+    <!-- Mobile Typography Safe Zone Audit -->
+    <div class="card">
+      <h3 style="color:var(--magenta); margin-top:0;">Mobile Typography & YouTube Shorts Safe Zone Validation</h3>
+      <p style="color:var(--muted); font-size:0.9rem;">Verified across native 1080x1920, 540x960, and 360x640 viewports. Top 120px and bottom 260px are strictly protected from interface occlusion.</p>
+      <img src="./deliverables/CE029_Mobile_Shorts_SafeZone_Test.png" style="max-width:540px; width:100%; border-radius:10px; border:1px solid var(--border); display:block; margin:0 auto;">
+    </div>
+
+    <!-- Chronological Inspection Sheets -->
+    <div class="card">
+      <h3 style="color:var(--gold); margin-top:0;">Chronological Video Inspection Sheets (0.25s Frame Intervals)</h3>
+      
+        <div style="background:#162035; border:1px solid #2A3B5C; border-radius:12px; padding:1.25rem; margin-bottom:1.5rem;">
+          <h4 style="color:#00E5FF; margin-top:0;">CE029 Contact Sheet Part 1 t00.0s-02.8s.png</h4>
+          <a href="./contact_sheets/CE029_Contact_Sheet_Part_1_t00.0s-02.8s.png" target="_blank">
+            <img src="./contact_sheets/CE029_Contact_Sheet_Part_1_t00.0s-02.8s.png" style="width:100%; border-radius:8px; border:1px solid #23334D; display:block;" loading="lazy">
+          </a>
+        </div>
+        
+
+        <div style="background:#162035; border:1px solid #2A3B5C; border-radius:12px; padding:1.25rem; margin-bottom:1.5rem;">
+          <h4 style="color:#00E5FF; margin-top:0;">CE029 Contact Sheet Part 2 t03.0s-05.8s.png</h4>
+          <a href="./contact_sheets/CE029_Contact_Sheet_Part_2_t03.0s-05.8s.png" target="_blank">
+            <img src="./contact_sheets/CE029_Contact_Sheet_Part_2_t03.0s-05.8s.png" style="width:100%; border-radius:8px; border:1px solid #23334D; display:block;" loading="lazy">
+          </a>
+        </div>
+        
+
+        <div style="background:#162035; border:1px solid #2A3B5C; border-radius:12px; padding:1.25rem; margin-bottom:1.5rem;">
+          <h4 style="color:#00E5FF; margin-top:0;">CE029 Contact Sheet Part 3 t06.0s-08.8s.png</h4>
+          <a href="./contact_sheets/CE029_Contact_Sheet_Part_3_t06.0s-08.8s.png" target="_blank">
+            <img src="./contact_sheets/CE029_Contact_Sheet_Part_3_t06.0s-08.8s.png" style="width:100%; border-radius:8px; border:1px solid #23334D; display:block;" loading="lazy">
+          </a>
+        </div>
+        
+
+        <div style="background:#162035; border:1px solid #2A3B5C; border-radius:12px; padding:1.25rem; margin-bottom:1.5rem;">
+          <h4 style="color:#00E5FF; margin-top:0;">CE029 Contact Sheet Part 4 t09.0s-11.8s.png</h4>
+          <a href="./contact_sheets/CE029_Contact_Sheet_Part_4_t09.0s-11.8s.png" target="_blank">
+            <img src="./contact_sheets/CE029_Contact_Sheet_Part_4_t09.0s-11.8s.png" style="width:100%; border-radius:8px; border:1px solid #23334D; display:block;" loading="lazy">
+          </a>
+        </div>
+        
+
+        <div style="background:#162035; border:1px solid #2A3B5C; border-radius:12px; padding:1.25rem; margin-bottom:1.5rem;">
+          <h4 style="color:#00E5FF; margin-top:0;">CE029 Contact Sheet Part 5 t12.0s-14.8s.png</h4>
+          <a href="./contact_sheets/CE029_Contact_Sheet_Part_5_t12.0s-14.8s.png" target="_blank">
+            <img src="./contact_sheets/CE029_Contact_Sheet_Part_5_t12.0s-14.8s.png" style="width:100%; border-radius:8px; border:1px solid #23334D; display:block;" loading="lazy">
+          </a>
+        </div>
+        
+
+        <div style="background:#162035; border:1px solid #2A3B5C; border-radius:12px; padding:1.25rem; margin-bottom:1.5rem;">
+          <h4 style="color:#00E5FF; margin-top:0;">CE029 Contact Sheet Part 6 t15.0s-17.8s.png</h4>
+          <a href="./contact_sheets/CE029_Contact_Sheet_Part_6_t15.0s-17.8s.png" target="_blank">
+            <img src="./contact_sheets/CE029_Contact_Sheet_Part_6_t15.0s-17.8s.png" style="width:100%; border-radius:8px; border:1px solid #23334D; display:block;" loading="lazy">
+          </a>
+        </div>
+        
+
+        <div style="background:#162035; border:1px solid #2A3B5C; border-radius:12px; padding:1.25rem; margin-bottom:1.5rem;">
+          <h4 style="color:#00E5FF; margin-top:0;">CE029 Contact Sheet Part 7 t18.0s-20.8s.png</h4>
+          <a href="./contact_sheets/CE029_Contact_Sheet_Part_7_t18.0s-20.8s.png" target="_blank">
+            <img src="./contact_sheets/CE029_Contact_Sheet_Part_7_t18.0s-20.8s.png" style="width:100%; border-radius:8px; border:1px solid #23334D; display:block;" loading="lazy">
+          </a>
+        </div>
+        
+
+        <div style="background:#162035; border:1px solid #2A3B5C; border-radius:12px; padding:1.25rem; margin-bottom:1.5rem;">
+          <h4 style="color:#00E5FF; margin-top:0;">CE029 Contact Sheet Part 8 t21.0s-23.8s.png</h4>
+          <a href="./contact_sheets/CE029_Contact_Sheet_Part_8_t21.0s-23.8s.png" target="_blank">
+            <img src="./contact_sheets/CE029_Contact_Sheet_Part_8_t21.0s-23.8s.png" style="width:100%; border-radius:8px; border:1px solid #23334D; display:block;" loading="lazy">
+          </a>
+        </div>
+        
+
+        <div style="background:#162035; border:1px solid #2A3B5C; border-radius:12px; padding:1.25rem; margin-bottom:1.5rem;">
+          <h4 style="color:#00E5FF; margin-top:0;">CE029 Contact Sheet Part 9 t24.0s-26.2s.png</h4>
+          <a href="./contact_sheets/CE029_Contact_Sheet_Part_9_t24.0s-26.2s.png" target="_blank">
+            <img src="./contact_sheets/CE029_Contact_Sheet_Part_9_t24.0s-26.2s.png" style="width:100%; border-radius:8px; border:1px solid #23334D; display:block;" loading="lazy">
+          </a>
+        </div>
+        
     </div>
   </div>
 </body>

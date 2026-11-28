@@ -693,5 +693,19 @@
     },
     "motion_report": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/motion_reports/ce029_motion_analysis.json",
     "qa_score": 95.0
+  },
+  "CE029": {
+    "title": "The Mega-Domino Cascade: Can 1 Domino Topple a 100-Ton Monolith?! \ud83d\udcd0\ud83d\udca5 #Shorts",
+    "qa_score": 95.0,
+    "status": "APPROVED",
+    "duration_seconds": 26.5,
+    "climax_timestamp": 20.8,
+    "updated_at": "2026-11-28T20:13:42.521177Z",
+    "files": {
+      "master_mp4": "deliverables/CE029_master_1080x1920.mp4",
+      "review_mp4": "deliverables/CE029_review_540x960.mp4",
+      "comparison_mp4": "deliverables/CE029_v1_vs_v2_comparison.mp4",
+      "html_review": "ce029.html"
+    }
   }
 }
