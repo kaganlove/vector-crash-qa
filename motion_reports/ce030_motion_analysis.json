@@ -1,0 +1,17 @@
+{
+  "episode_id": "CE030",
+  "title": "The Hyper-Velocity Newton's Super-Cradle: Can Momentum Break Mach 5?!",
+  "duration_seconds": 25.0,
+  "qa_score": 95.0,
+  "climax_timestamp": 20.5,
+  "pendulum_mass_kg": 500.0,
+  "projectile_mass_g": 10.0,
+  "mass_ratio": 50000.0,
+  "top_velocity_mach": 4.85,
+  "top_velocity_ms": 1650.0,
+  "barriers_breached": [
+    "10,000 HP Kevlar Ballistic Mesh",
+    "20,000 HP Armored Quartz"
+  ],
+  "target_destroyed": "50,000 HP Fortified Titanium Core"
+}
