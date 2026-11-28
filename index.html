@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vector Crash — Static Production QA Review Portal</title>
+  <style>
+    :root {
+      --bg-dark: #080a0f;
+      --bg-card: #0f141f;
+      --bg-header: #141b2a;
+      --border-color: #242f44;
+      --neon-cyan: #00e5ff;
+      --neon-green: #00ff88;
+      --neon-amber: #ffaa00;
+      --text-main: #f0f4fc;
+      --text-muted: #8b9bb4;
+      --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-family);
+      line-height: 1.5;
+      padding: 1.5rem;
+    }
+    header {
+      background: var(--bg-header);
+      border: 1px solid var(--border-color);
+      border-left: 5px solid var(--neon-cyan);
+      border-radius: 12px;
+      padding: 1.5rem 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    h1 { font-size: 1.8rem; font-weight: 900; color: #fff; margin-bottom: 0.4rem; }
+    .subtitle { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1rem; }
+    .badge-bar { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.5rem; }
+    .badge {
+      display: inline-block;
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .badge-cyan { background: rgba(0, 229, 255, 0.12); color: var(--neon-cyan); border: 1px solid var(--neon-cyan); }
+    .badge-green { background: rgba(0, 255, 136, 0.12); color: var(--neon-green); border: 1px solid var(--neon-green); }
+    .badge-amber { background: rgba(255, 170, 0, 0.12); color: var(--neon-amber); border: 1px solid var(--neon-amber); }
+    
+    .nav-links {
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border-color);
+      font-size: 0.88rem;
+    }
+    .nav-links a {
+      color: var(--neon-cyan);
+      text-decoration: none;
+      font-weight: 700;
+      margin-right: 1.5rem;
+    }
+    .nav-links a:hover { text-decoration: underline; }
+
+    section {
+      margin-bottom: 3rem;
+    }
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 1.2rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--border-color);
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-media {
+      background: #000;
+      text-align: center;
+      padding: 0.5rem;
+      border-bottom: 1px solid var(--border-color);
+      max-height: 520px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card-media img {
+      max-width: 100%;
+      max-height: 500px;
+      object-fit: contain;
+      border-radius: 6px;
+    }
+    .card-media video {
+      max-width: 100%;
+      max-height: 500px;
+      border-radius: 6px;
+    }
+    .card-body {
+      padding: 1.25rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 0.4rem;
+    }
+    .card-desc {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      line-height: 1.45;
+      margin-bottom: 1rem;
+      flex: 1;
+    }
+    .meta-table {
+      width: 100%;
+      font-size: 0.78rem;
+      border-collapse: collapse;
+      margin-bottom: 1rem;
+    }
+    .meta-table td {
+      padding: 0.35rem 0.5rem;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .meta-table td.label {
+      color: var(--text-muted);
+      width: 35%;
+      font-weight: 600;
+    }
+    .meta-table td.val {
+      color: #fff;
+      font-family: monospace;
+      word-break: break-all;
+    }
+    .btn-direct {
+      display: inline-block;
+      text-align: center;
+      padding: 0.55rem 1rem;
+      background: rgba(0, 229, 255, 0.1);
+      color: var(--neon-cyan);
+      border: 1px solid var(--neon-cyan);
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+    .btn-direct:hover {
+      background: var(--neon-cyan);
+      color: #000;
+    }
+
+    .frames-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+    .frame-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      overflow: hidden;
+      font-size: 0.78rem;
+    }
+    .frame-card img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      display: block;
+      background: #000;
+    }
+    .frame-card .frame-info {
+      padding: 0.75rem;
+    }
+    .frame-card .frame-num {
+      font-weight: 800;
+      color: var(--neon-cyan);
+      margin-bottom: 0.2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎬 Vector Crash — Static 3D Production QA Review Portal</h1>
+    <div class="subtitle">
+      Independent Static Mirror • Zero-JS Server Rendered • 100% Unrestricted AI Bot & Reviewer Access
+    </div>
+    <div class="badge-bar">
+      <span class="badge badge-green">Static Global CDN</span>
+      <span class="badge badge-cyan">Blender 5.3.0 Cycles OptiX (RTX 5080)</span>
+      <span class="badge badge-cyan">AgX Color Management</span>
+      <span class="badge badge-cyan">1080x1920 Native 30 FPS</span>
+      <span class="badge badge-green">13/13 Regressions Passed</span>
+    </div>
+    <div class="nav-links">
+      <a href="#deliverables">📦 Current Deliverables</a>
+      <a href="#inspection-frames">⏱️ 16-Frame Inspection</a>
+      <a href="#previous-versions">⏪ Previous Production Versions</a>
+      <a href="manifest.json" target="_blank">📄 JSON Manifest ↗</a>
+      <a href="health.txt" target="_blank">🩺 Plain-Text Health ↗</a>
+      <a href="latest.jpg" target="_blank">🖼️ Latest Hero JPG ↗</a>
+    </div>
+  </header>
+
+  <section id="deliverables">
+    <div class="section-title">
+      <span>📦</span>
+      <span>Current Phase VIII 3D Production Deliverables</span>
+    </div>
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-media"><a href="deliverables/D_A_Canonical_Press_Hero_1080x1920.png" target="_blank"><img src="deliverables/D_A_Canonical_Press_Hero_1080x1920.png" alt="Deliverable A: Canonical Press Hero Frame (PNG)" loading="lazy" /></a></div>
+        <div class="card-body">
+          <div class="card-title">Deliverable A: Canonical Press Hero Frame (PNG)</div>
+          <div class="card-desc">192-segment smooth geometry, mirror hard chrome ram, grounded anvil, calibrated AgX lighting.</div>
+          <table class="meta-table">
+            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
+            <tr><td class="label">File Size</td><td class="val">2.05 MB</td></tr>
+            <tr><td class="label">SHA-256</td><td class="val">c08b9cf356729607de27a7a3...</td></tr>
+          </table>
+          <a class="btn-direct" href="deliverables/D_A_Canonical_Press_Hero_1080x1920.png" target="_blank">Direct File Download ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media"><a href="deliverables/D_A_Canonical_Press_Hero_1080x1920.jpg" target="_blank"><img src="deliverables/D_A_Canonical_Press_Hero_1080x1920.jpg" alt="Deliverable A: Canonical Press Hero Frame (JPG Fast Preview)" loading="lazy" /></a></div>
+        <div class="card-body">
+          <div class="card-title">Deliverable A: Canonical Press Hero Frame (JPG Fast Preview)</div>
+          <div class="card-desc">Standard JPEG export of the canonical hero frame for fast mobile and bot review.</div>
+          <table class="meta-table">
+            <tr><td class="label">Format</td><td class="val">JPG</td></tr>
+            <tr><td class="label">File Size</td><td class="val">197.7 KB</td></tr>
+            <tr><td class="label">SHA-256</td><td class="val">3821b8fe2c2aa193adcc7019...</td></tr>
+          </table>
+          <a class="btn-direct" href="deliverables/D_A_Canonical_Press_Hero_1080x1920.jpg" target="_blank">Direct File Download ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media"><video controls playsinline preload="metadata"><source src="deliverables/D_B_Continuous_Concrete_Animation_1080x1920.mp4" type="video/mp4">Your browser does not support video.</video></div>
+        <div class="card-body">
+          <div class="card-title">Deliverable B: Continuous Concrete Compression Animation (MP4)</div>
+          <div class="card-desc">11.0s native 1080x1920 30 FPS vertical animation (330 frames) with synchronized audio.</div>
+          <table class="meta-table">
+            <tr><td class="label">Format</td><td class="val">MP4</td></tr>
+            <tr><td class="label">File Size</td><td class="val">1.67 MB</td></tr>
+            <tr><td class="label">SHA-256</td><td class="val">b78af7078a3fa71d521557ae...</td></tr>
+          </table>
+          <a class="btn-direct" href="deliverables/D_B_Continuous_Concrete_Animation_1080x1920.mp4" target="_blank">Direct File Download ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media"><a href="deliverables/D_B_QA_16Panel_Animation_Inspection_Sheet.png" target="_blank"><img src="deliverables/D_B_QA_16Panel_Animation_Inspection_Sheet.png" alt="Deliverable B: 16-Panel QA Animation Inspection Sheet (PNG)" loading="lazy" /></a></div>
+        <div class="card-body">
+          <div class="card-title">Deliverable B: 16-Panel QA Animation Inspection Sheet (PNG)</div>
+          <div class="card-desc">2310x4150 contact sheet displaying 12 evenly spaced frames + 4 critical physical events.</div>
+          <table class="meta-table">
+            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
+            <tr><td class="label">File Size</td><td class="val">3.37 MB</td></tr>
+            <tr><td class="label">SHA-256</td><td class="val">53c6512f9f847f11e4f9d1c8...</td></tr>
+          </table>
+          <a class="btn-direct" href="deliverables/D_B_QA_16Panel_Animation_Inspection_Sheet.png" target="_blank">Direct File Download ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media"><a href="deliverables/D_C_Master_Animation_Derived_Hero_Sheet.png" target="_blank"><img src="deliverables/D_C_Master_Animation_Derived_Hero_Sheet.png" alt="Deliverable C: Animation-Derived Master Hero Sheet (PNG)" loading="lazy" /></a></div>
+        <div class="card-body">
+          <div class="card-title">Deliverable C: Animation-Derived Master Hero Sheet (PNG)</div>
+          <div class="card-desc">3600x2400 master contact sheet. Mean pixel divergence to video footage is exactly 0.000.</div>
+          <table class="meta-table">
+            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
+            <tr><td class="label">File Size</td><td class="val">1.57 MB</td></tr>
+            <tr><td class="label">SHA-256</td><td class="val">15b28bebd2c5ddb1e6d3f280...</td></tr>
+          </table>
+          <a class="btn-direct" href="deliverables/D_C_Master_Animation_Derived_Hero_Sheet.png" target="_blank">Direct File Download ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media"><a href="deliverables/D_E_Audience_Shorts_Results_Board_1080x1920.png" target="_blank"><img src="deliverables/D_E_Audience_Shorts_Results_Board_1080x1920.png" alt="Deliverable E: Audience Shorts Results Board (PNG)" loading="lazy" /></a></div>
+        <div class="card-body">
+          <div class="card-title">Deliverable E: Audience Shorts Results Board (PNG)</div>
+          <div class="card-desc">High-contrast mobile results board with >84% specimen dominance and bold 84px typography.</div>
+          <table class="meta-table">
+            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
+            <tr><td class="label">File Size</td><td class="val">532.8 KB</td></tr>
+            <tr><td class="label">SHA-256</td><td class="val">673c934fb2fba981015034a4...</td></tr>
+          </table>
+          <a class="btn-direct" href="deliverables/D_E_Audience_Shorts_Results_Board_1080x1920.png" target="_blank">Direct File Download ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media"><a href="deliverables/D_E_Audience_Shorts_Results_Board_Mobile_540x960.png" target="_blank"><img src="deliverables/D_E_Audience_Shorts_Results_Board_Mobile_540x960.png" alt="Deliverable E: Mobile Feed Preview 540x960 (PNG)" loading="lazy" /></a></div>
+        <div class="card-body">
+          <div class="card-title">Deliverable E: Mobile Feed Preview 540x960 (PNG)</div>
+          <div class="card-desc">540x960 mobile preview verifying text legibility at sub-HD mobile resolution.</div>
+          <table class="meta-table">
+            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
+            <tr><td class="label">File Size</td><td class="val">211.5 KB</td></tr>
+            <tr><td class="label">SHA-256</td><td class="val">b5f8da5587e0296957867c68...</td></tr>
+          </table>
+          <a class="btn-direct" href="deliverables/D_E_Audience_Shorts_Results_Board_Mobile_540x960.png" target="_blank">Direct File Download ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media"><a href="deliverables/D_E_Audience_Shorts_Results_Board_Mobile_Shorts_360x640.png" target="_blank"><img src="deliverables/D_E_Audience_Shorts_Results_Board_Mobile_Shorts_360x640.png" alt="Deliverable E: YouTube Shorts UI Safe Zone Overlay 360x640 (PNG)" loading="lazy" /></a></div>
+        <div class="card-body">
+          <div class="card-title">Deliverable E: YouTube Shorts UI Safe Zone Overlay 360x640 (PNG)</div>
+          <div class="card-desc">360x640 overlay test confirming 0% occlusion of critical data by YouTube Shorts UI.</div>
+          <table class="meta-table">
+            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
+            <tr><td class="label">File Size</td><td class="val">128.6 KB</td></tr>
+            <tr><td class="label">SHA-256</td><td class="val">4a402b1de8a529fbc2eb5624...</td></tr>
+          </table>
+          <a class="btn-direct" href="deliverables/D_E_Audience_Shorts_Results_Board_Mobile_Shorts_360x640.png" target="_blank">Direct File Download ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media"><a href="deliverables/D_E_Technical_Results_Board_1080x1920.png" target="_blank"><img src="deliverables/D_E_Technical_Results_Board_1080x1920.png" alt="Deliverable E: Technical Engineering Results Board (PNG)" loading="lazy" /></a></div>
+        <div class="card-body">
+          <div class="card-title">Deliverable E: Technical Engineering Results Board (PNG)</div>
+          <div class="card-desc">Full engineering dashboard with SI units, ASTM/BS EN standards, nominal compressive stress calculations.</div>
+          <table class="meta-table">
+            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
+            <tr><td class="label">File Size</td><td class="val">580.7 KB</td></tr>
+            <tr><td class="label">SHA-256</td><td class="val">d4c9febb32bd48b2e3dd966b...</td></tr>
+          </table>
+          <a class="btn-direct" href="deliverables/D_E_Technical_Results_Board_1080x1920.png" target="_blank">Direct File Download ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media"><a href="deliverables/D_F_Independent_Production_Audit_Report.png" target="_blank"><img src="deliverables/D_F_Independent_Production_Audit_Report.png" alt="Deliverable F: Production Regression Audit Matrix (PNG)" loading="lazy" /></a></div>
+        <div class="card-body">
+          <div class="card-title">Deliverable F: Production Regression Audit Matrix (PNG)</div>
+          <div class="card-desc">2400x1600 audit matrix report confirming 13/13 historical regression cases passed.</div>
+          <table class="meta-table">
+            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
+            <tr><td class="label">File Size</td><td class="val">209.7 KB</td></tr>
+            <tr><td class="label">SHA-256</td><td class="val">368d232e0b3ae457cff58b06...</td></tr>
+          </table>
+          <a class="btn-direct" href="deliverables/D_F_Independent_Production_Audit_Report.png" target="_blank">Direct File Download ↗</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="inspection-frames">
+    <div class="section-title">
+      <span>⏱️</span>
+      <span>Deliverable B: 12 Evenly Spaced Frames + Critical Transitions</span>
+    </div>
+    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.25rem;">
+      Extracted directly from the continuous 11.0s concrete compression animation (330 frames @ 30 FPS).
+    </p>
+    <div class="frames-grid">
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Critical_01_Frame_0024_t0.80s.png" target="_blank">
+          <img src="inspection_frames/D_B_Critical_01_Frame_0024_t0.80s.png" alt="D_B_Critical_01_Frame_0024_t0.80s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Critical_01_Frame_0024_t0.80s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Critical_01_Frame_0024_t0.80s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Critical_02_Frame_0105_t3.50s.png" target="_blank">
+          <img src="inspection_frames/D_B_Critical_02_Frame_0105_t3.50s.png" alt="D_B_Critical_02_Frame_0105_t3.50s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Critical_02_Frame_0105_t3.50s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Critical_02_Frame_0105_t3.50s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Critical_03_Frame_0135_t4.50s.png" target="_blank">
+          <img src="inspection_frames/D_B_Critical_03_Frame_0135_t4.50s.png" alt="D_B_Critical_03_Frame_0135_t4.50s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Critical_03_Frame_0135_t4.50s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Critical_03_Frame_0135_t4.50s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Critical_04_Frame_0320_t10.67s.png" target="_blank">
+          <img src="inspection_frames/D_B_Critical_04_Frame_0320_t10.67s.png" alt="D_B_Critical_04_Frame_0320_t10.67s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Critical_04_Frame_0320_t10.67s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Critical_04_Frame_0320_t10.67s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Spaced_01_Frame_0001_t0.03s.png" target="_blank">
+          <img src="inspection_frames/D_B_Spaced_01_Frame_0001_t0.03s.png" alt="D_B_Spaced_01_Frame_0001_t0.03s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Spaced_01_Frame_0001_t0.03s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Spaced_01_Frame_0001_t0.03s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Spaced_02_Frame_0030_t1.00s.png" target="_blank">
+          <img src="inspection_frames/D_B_Spaced_02_Frame_0030_t1.00s.png" alt="D_B_Spaced_02_Frame_0030_t1.00s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Spaced_02_Frame_0030_t1.00s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Spaced_02_Frame_0030_t1.00s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Spaced_03_Frame_0060_t2.00s.png" target="_blank">
+          <img src="inspection_frames/D_B_Spaced_03_Frame_0060_t2.00s.png" alt="D_B_Spaced_03_Frame_0060_t2.00s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Spaced_03_Frame_0060_t2.00s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Spaced_03_Frame_0060_t2.00s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Spaced_04_Frame_0090_t3.00s.png" target="_blank">
+          <img src="inspection_frames/D_B_Spaced_04_Frame_0090_t3.00s.png" alt="D_B_Spaced_04_Frame_0090_t3.00s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Spaced_04_Frame_0090_t3.00s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Spaced_04_Frame_0090_t3.00s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Spaced_05_Frame_0120_t4.00s.png" target="_blank">
+          <img src="inspection_frames/D_B_Spaced_05_Frame_0120_t4.00s.png" alt="D_B_Spaced_05_Frame_0120_t4.00s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Spaced_05_Frame_0120_t4.00s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Spaced_05_Frame_0120_t4.00s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Spaced_06_Frame_0150_t5.00s.png" target="_blank">
+          <img src="inspection_frames/D_B_Spaced_06_Frame_0150_t5.00s.png" alt="D_B_Spaced_06_Frame_0150_t5.00s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Spaced_06_Frame_0150_t5.00s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Spaced_06_Frame_0150_t5.00s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Spaced_07_Frame_0180_t6.00s.png" target="_blank">
+          <img src="inspection_frames/D_B_Spaced_07_Frame_0180_t6.00s.png" alt="D_B_Spaced_07_Frame_0180_t6.00s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Spaced_07_Frame_0180_t6.00s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Spaced_07_Frame_0180_t6.00s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Spaced_08_Frame_0210_t7.00s.png" target="_blank">
+          <img src="inspection_frames/D_B_Spaced_08_Frame_0210_t7.00s.png" alt="D_B_Spaced_08_Frame_0210_t7.00s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Spaced_08_Frame_0210_t7.00s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Spaced_08_Frame_0210_t7.00s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Spaced_09_Frame_0240_t8.00s.png" target="_blank">
+          <img src="inspection_frames/D_B_Spaced_09_Frame_0240_t8.00s.png" alt="D_B_Spaced_09_Frame_0240_t8.00s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Spaced_09_Frame_0240_t8.00s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Spaced_09_Frame_0240_t8.00s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Spaced_10_Frame_0270_t9.00s.png" target="_blank">
+          <img src="inspection_frames/D_B_Spaced_10_Frame_0270_t9.00s.png" alt="D_B_Spaced_10_Frame_0270_t9.00s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Spaced_10_Frame_0270_t9.00s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Spaced_10_Frame_0270_t9.00s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Spaced_11_Frame_0300_t10.00s.png" target="_blank">
+          <img src="inspection_frames/D_B_Spaced_11_Frame_0300_t10.00s.png" alt="D_B_Spaced_11_Frame_0300_t10.00s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Spaced_11_Frame_0300_t10.00s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Spaced_11_Frame_0300_t10.00s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+      <div class="frame-card">
+        <a href="inspection_frames/D_B_Spaced_12_Frame_0330_t11.00s.png" target="_blank">
+          <img src="inspection_frames/D_B_Spaced_12_Frame_0330_t11.00s.png" alt="D_B_Spaced_12_Frame_0330_t11.00s.png" loading="lazy" />
+        </a>
+        <div class="frame-info">
+          <div class="frame-num">D_B_Spaced_12_Frame_0330_t11.00s.png</div>
+          <a style="color:var(--neon-cyan); text-decoration:none; font-weight:700; font-size:0.75rem;" href="inspection_frames/D_B_Spaced_12_Frame_0330_t11.00s.png" target="_blank">Full 1080x1920 PNG ↗</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="previous-versions">
+    <div class="section-title">
+      <span>⏪</span>
+      <span>Previous Production Versions (Comparative Quality Audit)</span>
+    </div>
+    <div class="card-grid">
+
+      <div class="card">
+        <div class="card-media">
+          <a href="previous_versions/Phase_6_Laboratory_Hero_Frame_1080x1920.png" target="_blank"><img src="previous_versions/Phase_6_Laboratory_Hero_Frame_1080x1920.png" alt="Phase VI Laboratory Hero Frame" loading="lazy" /></a>
+        </div>
+        <div class="card-body">
+          <div class="card-title">Phase VI — Phase VI Laboratory Hero Frame</div>
+          <table class="meta-table">
+            <tr><td class="label">File Size</td><td class="val">2.22 MB</td></tr>
+            <tr><td class="label">SHA-256</td><td class="val">967793de8b6182c07663cf3d...</td></tr>
+          </table>
+          <a class="btn-direct" href="previous_versions/Phase_6_Laboratory_Hero_Frame_1080x1920.png" target="_blank">Direct File Download ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media">
+          <a href="previous_versions/Phase_7_Machinery_Hero_Frame_1080x1920.png" target="_blank"><img src="previous_versions/Phase_7_Machinery_Hero_Frame_1080x1920.png" alt="Phase VII Machinery Hero Frame" loading="lazy" /></a>
+        </div>
+        <div class="card-body">
+          <div class="card-title">Phase VII — Phase VII Machinery Hero Frame</div>
+          <table class="meta-table">
+            <tr><td class="label">File Size</td><td class="val">2.26 MB</td></tr>
+            <tr><td class="label">SHA-256</td><td class="val">6f409a6783d1bb928d037060...</td></tr>
+          </table>
+          <a class="btn-direct" href="previous_versions/Phase_7_Machinery_Hero_Frame_1080x1920.png" target="_blank">Direct File Download ↗</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-media">
+          <a href="previous_versions/Phase_7_Results_Board_1080x1920.png" target="_blank"><img src="previous_versions/Phase_7_Results_Board_1080x1920.png" alt="Phase VII Results Board" loading="lazy" /></a>
+        </div>
+        <div class="card-body">
+          <div class="card-title">Phase VII — Phase VII Results Board</div>
+          <table class="meta-table">
+            <tr><td class="label">File Size</td><td class="val">539.9 KB</td></tr>
+            <tr><td class="label">SHA-256</td><td class="val">4e76ffb71f20d9e0006a504b...</td></tr>
+          </table>
+          <a class="btn-direct" href="previous_versions/Phase_7_Results_Board_1080x1920.png" target="_blank">Direct File Download ↗</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer style="margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border-color); text-align: center; color: var(--text-muted); font-size: 0.85rem;">
+    Vector Crash Static QA Portal • Strictly Read-Only • Independent Global CDN
+  </footer>
+
+</body>
+</html>

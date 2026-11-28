@@ -1,0 +1,162 @@
+{
+  "manifest_version": "1.1.0-static",
+  "timestamp_utc": "2026-11-28T04:05:32.562812Z",
+  "pipeline": "Vector Crash Phase VIII Cinematic Physics Production",
+  "render_engine": {
+    "name": "Blender 5.3.0 Cycles OptiX",
+    "gpu_hardware": "NVIDIA GeForce RTX 5080 (16 GB GDDR7)",
+    "resolution": "1080x1920 Native Vertical (9:16)",
+    "frame_rate": 30,
+    "samples": 128,
+    "color_management": "AgX / Base Contrast / sRGB",
+    "performance": "0.82 s/frame avg render time"
+  },
+  "hosting": {
+    "type": "Independent Static Global CDN Mirror (GitHub Pages & Raw)",
+    "primary_static_portal": "https://kaganlove.github.io/vector-crash-qa/",
+    "raw_manifest_url": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/manifest.json",
+    "raw_health_url": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/health.txt",
+    "raw_latest_jpg": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/latest.jpg"
+  },
+  "primary_deliverables": [
+    {
+      "id": "DELIV_A_PNG",
+      "name": "Deliverable A: Canonical Press Hero Frame (PNG)",
+      "format": "PNG",
+      "relative_path": "deliverables/D_A_Canonical_Press_Hero_1080x1920.png",
+      "desc": "192-segment smooth geometry, mirror hard chrome ram, grounded anvil, calibrated AgX lighting.",
+      "size_bytes": 2153393,
+      "size_human": "2.05 MB",
+      "sha256": "c08b9cf356729607de27a7a34ba7ea33239e94ef10cc84d26450ef5ceaec16ad",
+      "filename": "D_A_Canonical_Press_Hero_1080x1920.png"
+    },
+    {
+      "id": "DELIV_A_JPG",
+      "name": "Deliverable A: Canonical Press Hero Frame (JPG Fast Preview)",
+      "format": "JPG",
+      "relative_path": "deliverables/D_A_Canonical_Press_Hero_1080x1920.jpg",
+      "desc": "Standard JPEG export of the canonical hero frame for fast mobile and bot review.",
+      "size_bytes": 202409,
+      "size_human": "197.7 KB",
+      "sha256": "3821b8fe2c2aa193adcc70197f9fb4ffdeef4087a10a7fc46dfe28a1eac3a9c7",
+      "filename": "D_A_Canonical_Press_Hero_1080x1920.jpg"
+    },
+    {
+      "id": "DELIV_B_VIDEO",
+      "name": "Deliverable B: Continuous Concrete Compression Animation (MP4)",
+      "format": "MP4",
+      "relative_path": "deliverables/D_B_Continuous_Concrete_Animation_1080x1920.mp4",
+      "desc": "11.0s native 1080x1920 30 FPS vertical animation (330 frames) with synchronized audio.",
+      "size_bytes": 1751104,
+      "size_human": "1.67 MB",
+      "sha256": "b78af7078a3fa71d521557ae4a0814f7b70257500c215d6008c788dd95b3e13b",
+      "filename": "D_B_Continuous_Concrete_Animation_1080x1920.mp4"
+    },
+    {
+      "id": "DELIV_B_SHEET",
+      "name": "Deliverable B: 16-Panel QA Animation Inspection Sheet (PNG)",
+      "format": "PNG",
+      "relative_path": "deliverables/D_B_QA_16Panel_Animation_Inspection_Sheet.png",
+      "desc": "2310x4150 contact sheet displaying 12 evenly spaced frames + 4 critical physical events.",
+      "size_bytes": 3532674,
+      "size_human": "3.37 MB",
+      "sha256": "53c6512f9f847f11e4f9d1c8e9da7f7c8da479eac633eb046965349f2ceee7f4",
+      "filename": "D_B_QA_16Panel_Animation_Inspection_Sheet.png"
+    },
+    {
+      "id": "DELIV_C_SHEET",
+      "name": "Deliverable C: Animation-Derived Master Hero Sheet (PNG)",
+      "format": "PNG",
+      "relative_path": "deliverables/D_C_Master_Animation_Derived_Hero_Sheet.png",
+      "desc": "3600x2400 master contact sheet. Mean pixel divergence to video footage is exactly 0.000.",
+      "size_bytes": 1641544,
+      "size_human": "1.57 MB",
+      "sha256": "15b28bebd2c5ddb1e6d3f28061997a646e49fda3d7b40d6ffe8e0e80134b0296",
+      "filename": "D_C_Master_Animation_Derived_Hero_Sheet.png"
+    },
+    {
+      "id": "DELIV_E_AUDIENCE",
+      "name": "Deliverable E: Audience Shorts Results Board (PNG)",
+      "format": "PNG",
+      "relative_path": "deliverables/D_E_Audience_Shorts_Results_Board_1080x1920.png",
+      "desc": "High-contrast mobile results board with >84% specimen dominance and bold 84px typography.",
+      "size_bytes": 545607,
+      "size_human": "532.8 KB",
+      "sha256": "673c934fb2fba981015034a494f885421aea05104a178b98b15cdf63a3827632",
+      "filename": "D_E_Audience_Shorts_Results_Board_1080x1920.png"
+    },
+    {
+      "id": "DELIV_E_MOBILE",
+      "name": "Deliverable E: Mobile Feed Preview 540x960 (PNG)",
+      "format": "PNG",
+      "relative_path": "deliverables/D_E_Audience_Shorts_Results_Board_Mobile_540x960.png",
+      "desc": "540x960 mobile preview verifying text legibility at sub-HD mobile resolution.",
+      "size_bytes": 216527,
+      "size_human": "211.5 KB",
+      "sha256": "b5f8da5587e0296957867c685b1e3e46d64216b2718ecc27fb8d69cddadb92b5",
+      "filename": "D_E_Audience_Shorts_Results_Board_Mobile_540x960.png"
+    },
+    {
+      "id": "DELIV_E_SHORTS_UI",
+      "name": "Deliverable E: YouTube Shorts UI Safe Zone Overlay 360x640 (PNG)",
+      "format": "PNG",
+      "relative_path": "deliverables/D_E_Audience_Shorts_Results_Board_Mobile_Shorts_360x640.png",
+      "desc": "360x640 overlay test confirming 0% occlusion of critical data by YouTube Shorts UI.",
+      "size_bytes": 131688,
+      "size_human": "128.6 KB",
+      "sha256": "4a402b1de8a529fbc2eb562470a059cb532108e1c3b9a6807b94eed190786871",
+      "filename": "D_E_Audience_Shorts_Results_Board_Mobile_Shorts_360x640.png"
+    },
+    {
+      "id": "DELIV_E_TECHNICAL",
+      "name": "Deliverable E: Technical Engineering Results Board (PNG)",
+      "format": "PNG",
+      "relative_path": "deliverables/D_E_Technical_Results_Board_1080x1920.png",
+      "desc": "Full engineering dashboard with SI units, ASTM/BS EN standards, nominal compressive stress calculations.",
+      "size_bytes": 594673,
+      "size_human": "580.7 KB",
+      "sha256": "d4c9febb32bd48b2e3dd966b0ebb58c2d717b17c0d6f73cb5544042c77b52ce3",
+      "filename": "D_E_Technical_Results_Board_1080x1920.png"
+    },
+    {
+      "id": "DELIV_F_AUDIT",
+      "name": "Deliverable F: Production Regression Audit Matrix (PNG)",
+      "format": "PNG",
+      "relative_path": "deliverables/D_F_Independent_Production_Audit_Report.png",
+      "desc": "2400x1600 audit matrix report confirming 13/13 historical regression cases passed.",
+      "size_bytes": 214724,
+      "size_human": "209.7 KB",
+      "sha256": "368d232e0b3ae457cff58b0639b06135e3f768321c3ddc41e66eaa7551d31e15",
+      "filename": "D_F_Independent_Production_Audit_Report.png"
+    }
+  ],
+  "previous_versions": [
+    {
+      "version": "Phase VI",
+      "name": "Phase VI Laboratory Hero Frame",
+      "relative_path": "previous_versions/Phase_6_Laboratory_Hero_Frame_1080x1920.png",
+      "size_bytes": 2328370,
+      "size_human": "2.22 MB",
+      "sha256": "967793de8b6182c07663cf3df66b49035c9f21fc8f77267ab11c55fe8ffcb237",
+      "filename": "Phase_6_Laboratory_Hero_Frame_1080x1920.png"
+    },
+    {
+      "version": "Phase VII",
+      "name": "Phase VII Machinery Hero Frame",
+      "relative_path": "previous_versions/Phase_7_Machinery_Hero_Frame_1080x1920.png",
+      "size_bytes": 2369309,
+      "size_human": "2.26 MB",
+      "sha256": "6f409a6783d1bb928d0370609696b3e2c5c76ccbe166b2383ecb596c9047f0a6",
+      "filename": "Phase_7_Machinery_Hero_Frame_1080x1920.png"
+    },
+    {
+      "version": "Phase VII",
+      "name": "Phase VII Results Board",
+      "relative_path": "previous_versions/Phase_7_Results_Board_1080x1920.png",
+      "size_bytes": 552873,
+      "size_human": "539.9 KB",
+      "sha256": "4e76ffb71f20d9e0006a504b6b972a66b0607b737be759d0e91c9ac90a1d2c89",
+      "filename": "Phase_7_Results_Board_1080x1920.png"
+    }
+  ]
+}

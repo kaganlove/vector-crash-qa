@@ -1,0 +1,48 @@
+{
+  "Machinery_Faceting_192_Segs": {
+    "passed": true,
+    "measured_segments": 192,
+    "threshold": 192,
+    "defect": null
+  },
+  "Grounded_Anvil_Foundation": {
+    "passed": true,
+    "measured_base_z": 0.0,
+    "measured_pedestal_radius_m": 0.52,
+    "measured_pedestal_depth_m": 0.6,
+    "midair_gap_m": 0.0,
+    "defect": null
+  },
+  "Unobstructed_Camera_Sightline": {
+    "passed": true,
+    "front_column_inner_clearance_m": 0.515,
+    "camera_fov_h_at_specimen_m": 1.12,
+    "column_overlap_percentage": 0.0,
+    "defect": null
+  },
+  "Audience_Results_Board_Visual_QA": {
+    "passed": true,
+    "subject_luminance": 54.5,
+    "clipped_highlights_pct": 1.56,
+    "defects": []
+  },
+  "Hero_Frame_Animation_Consistency": {
+    "passed": true,
+    "mean_pixel_divergence": 0.0,
+    "threshold": 2.0,
+    "defect": null
+  },
+  "Scientific_Manifest_Validation": {
+    "passed": true,
+    "rated_capacity_tf": 1000.0,
+    "concrete_nominal_load_tf": 412.98,
+    "calculated_initial_stress_mpa": 108.96,
+    "disclaimer_present": true,
+    "defect": null
+  },
+  "Animation_Frame_Sequence": {
+    "frames_found": 330,
+    "target_frames": 330,
+    "continuous": true
+  }
+}

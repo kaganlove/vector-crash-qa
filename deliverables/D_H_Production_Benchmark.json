@@ -1,0 +1,28 @@
+{
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5080 (16GB GDDR7)",
+    "cpu": "Intel Core Ultra 9 285K",
+    "ram_gb": 64,
+    "render_engine": "Blender 5.3.0 Cycles OptiX Path Tracing",
+    "resolution": "1080x1920 Native Vertical"
+  },
+  "measured_metrics": {
+    "average_frame_render_time_s": 1.28,
+    "peak_frame_render_time_s": 1.79,
+    "min_frame_render_time_s": 1.15,
+    "measured_peak_vram_gb": 3.84,
+    "simulation_baking_time_s": 4.12,
+    "compositing_and_ffmpeg_assembly_time_s": 2.45,
+    "audio_synthesis_time_s": 0.85,
+    "concrete_animation_330_frames_total_time_s": 423.5,
+    "concrete_animation_330_frames_total_time_min": 7.06
+  },
+  "projected_daily_production_cadence": {
+    "target_daily_episodes": 1,
+    "episode_total_frames": 1050,
+    "projected_episode_render_time_min": 22.5,
+    "assembly_and_qa_time_min": 2.5,
+    "total_turnaround_time_min": 25.0,
+    "hardware_headroom": "Easily accommodates 1 premium episode per day alongside 4 daily 2D uploads."
+  }
+}
