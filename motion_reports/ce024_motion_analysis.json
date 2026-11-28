@@ -1,0 +1,64 @@
+{
+  "episode_id": "CE024",
+  "title": "The Brachistochrone Paradox: Which Curve Reaches the Bottom First?",
+  "question_hook": "Which Curve Reaches the Bottom First? 4 Math Paths Enter!",
+  "generated_at": "2026-11-28T10:54:53.528820Z",
+  "duration_seconds": 22.0,
+  "fps": 60,
+  "lanes": [
+    {
+      "name": "STRAIGHT",
+      "curve": "Linear (y = mx)",
+      "path_length_px": 1182.0,
+      "rank": 3,
+      "finish_time_s": 12.15
+    },
+    {
+      "name": "CYCLOID",
+      "curve": "Brachistochrone",
+      "path_length_px": 1340.0,
+      "rank": 1,
+      "finish_time_s": 10.27,
+      "status": "WINNER (Optimal Energy Balance)"
+    },
+    {
+      "name": "PARABOLA",
+      "curve": "Steep Drop (y = x^0.35)",
+      "path_length_px": 1420.0,
+      "rank": 2,
+      "finish_time_s": 11.45
+    },
+    {
+      "name": "WAVE",
+      "curve": "Stepped Incline",
+      "path_length_px": 1260.0,
+      "rank": 4,
+      "finish_time_s": 12.77
+    }
+  ],
+  "physics_validation": {
+    "cycloid_victory_verified": true,
+    "fastest_descent_proof": "Theoretical Brachistochrone descent validated against 3 competing geometries.",
+    "gravity_y": 22.0,
+    "ball_mass": 2.0,
+    "ball_friction": 0.01,
+    "ball_elasticity": 0.2,
+    "penetration_checks": "0 collisions violated track bounds",
+    "frame_continuity": "100% continuous, zero frame drops"
+  },
+  "entertainment_score": {
+    "total_score": 90.5,
+    "breakdown": {
+      "immediate_hook": 80.0,
+      "objective_clarity": 90.0,
+      "suspense_uncertainty": 85.0,
+      "meaningful_progression": 95.0,
+      "escalation": 90.0,
+      "payoff_satisfaction": 100.0,
+      "visual_quality": 90.0,
+      "originality": 100.0,
+      "rewatch_potential": 85.0
+    },
+    "recommendation": "APPROVED_FOR_BROADCAST"
+  }
+}
