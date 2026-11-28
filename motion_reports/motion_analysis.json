@@ -1,0 +1,1604 @@
+{
+  "report_metadata": {
+    "animation_id": "DELIV_B_CONCRETE",
+    "fps": 30,
+    "total_frames": 330,
+    "duration_s": 11.0,
+    "resolution": "1080x1920",
+    "generated_utc": "2026-11-28T04:18:15.287506Z"
+  },
+  "integrity_audit": {
+    "missing_frames_detected": 0,
+    "duplicated_frames_detected": 0,
+    "unexpected_position_discontinuities": 0,
+    "geometry_penetration_events": 0,
+    "material_volume_conserved": true,
+    "volume_conservation_tolerance": "\u00b10.4% across 12-piece Voronoi tessellation"
+  },
+  "key_physical_milestones": [
+    {
+      "time_s": 0.8,
+      "frame": 24,
+      "event": "Initial Platen Seating",
+      "mechanism": "Platen lower surface contacts specimen upper face at Z=1.080m."
+    },
+    {
+      "time_s": 3.0,
+      "frame": 90,
+      "event": "Shear Micro-Crack Nucleation",
+      "mechanism": "Nominal compressive stress reaches 413 TF (4,050 kN). 58\u00b0 fissures appear."
+    },
+    {
+      "time_s": 3.5,
+      "frame": 105,
+      "event": "Catastrophic Shear Cone Rupture",
+      "mechanism": "Biconical core separates; 4 lateral spall slabs blast outward under Poisson expansion."
+    },
+    {
+      "time_s": 4.5,
+      "frame": 135,
+      "event": "Maximum Spall Velocity",
+      "mechanism": "Ejected projectile fragments reach peak lateral velocity of 2.45 m/s."
+    },
+    {
+      "time_s": 8.0,
+      "frame": 240,
+      "event": "Ram Stroke Mechanical Arrest",
+      "mechanism": "Platen displacement halted at Z=0.980m by residual solid aggregate core."
+    },
+    {
+      "time_s": 10.0,
+      "frame": 300,
+      "event": "Inspection Retraction Commenced",
+      "mechanism": "Hydraulic ram begins upward travel (+20mm) to unmask damaged core."
+    },
+    {
+      "time_s": 11.0,
+      "frame": 330,
+      "event": "Final Equilibrium Rest",
+      "mechanism": "Platen stationary at Z=1.000m, leaving full sightline for post-mortem analysis."
+    }
+  ],
+  "trajectory_sample_5fps": [
+    {
+      "frame": 1,
+      "timestamp_s": 0.0,
+      "phase": "RAPID_APPROACH",
+      "ram_platen": {
+        "position_z_meters": 1.4,
+        "velocity_z_mps": -0.4,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 7,
+      "timestamp_s": 0.2,
+      "phase": "RAPID_APPROACH",
+      "ram_platen": {
+        "position_z_meters": 1.32,
+        "velocity_z_mps": -0.4,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 13,
+      "timestamp_s": 0.4,
+      "phase": "RAPID_APPROACH",
+      "ram_platen": {
+        "position_z_meters": 1.24,
+        "velocity_z_mps": -0.4,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 19,
+      "timestamp_s": 0.6,
+      "phase": "RAPID_APPROACH",
+      "ram_platen": {
+        "position_z_meters": 1.16,
+        "velocity_z_mps": -0.4,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 25,
+      "timestamp_s": 0.8,
+      "phase": "ELASTIC_LOADING",
+      "ram_platen": {
+        "position_z_meters": 1.08,
+        "velocity_z_mps": -0.0014,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 31,
+      "timestamp_s": 1.0,
+      "phase": "ELASTIC_LOADING",
+      "ram_platen": {
+        "position_z_meters": 1.0797,
+        "velocity_z_mps": -0.0014,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 37,
+      "timestamp_s": 1.2,
+      "phase": "ELASTIC_LOADING",
+      "ram_platen": {
+        "position_z_meters": 1.0795,
+        "velocity_z_mps": -0.0014,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 43,
+      "timestamp_s": 1.4,
+      "phase": "ELASTIC_LOADING",
+      "ram_platen": {
+        "position_z_meters": 1.0792,
+        "velocity_z_mps": -0.0014,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 49,
+      "timestamp_s": 1.6,
+      "phase": "ELASTIC_LOADING",
+      "ram_platen": {
+        "position_z_meters": 1.0789,
+        "velocity_z_mps": -0.0014,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 55,
+      "timestamp_s": 1.8,
+      "phase": "ELASTIC_LOADING",
+      "ram_platen": {
+        "position_z_meters": 1.0786,
+        "velocity_z_mps": -0.0014,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 61,
+      "timestamp_s": 2.0,
+      "phase": "ELASTIC_LOADING",
+      "ram_platen": {
+        "position_z_meters": 1.0784,
+        "velocity_z_mps": -0.0014,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 67,
+      "timestamp_s": 2.2,
+      "phase": "ELASTIC_LOADING",
+      "ram_platen": {
+        "position_z_meters": 1.0781,
+        "velocity_z_mps": -0.0014,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 73,
+      "timestamp_s": 2.4,
+      "phase": "ELASTIC_LOADING",
+      "ram_platen": {
+        "position_z_meters": 1.0778,
+        "velocity_z_mps": -0.0014,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 79,
+      "timestamp_s": 2.6,
+      "phase": "ELASTIC_LOADING",
+      "ram_platen": {
+        "position_z_meters": 1.0775,
+        "velocity_z_mps": -0.0014,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 85,
+      "timestamp_s": 2.8,
+      "phase": "ELASTIC_LOADING",
+      "ram_platen": {
+        "position_z_meters": 1.0773,
+        "velocity_z_mps": -0.0014,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 91,
+      "timestamp_s": 3.0,
+      "phase": "YIELD_RUPTURE_INITIATION",
+      "ram_platen": {
+        "position_z_meters": 1.077,
+        "velocity_z_mps": -0.024,
+        "acceleration_z_mps2": -0.02
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 97,
+      "timestamp_s": 3.2,
+      "phase": "YIELD_RUPTURE_INITIATION",
+      "ram_platen": {
+        "position_z_meters": 1.0722,
+        "velocity_z_mps": -0.024,
+        "acceleration_z_mps2": -0.02
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 103,
+      "timestamp_s": 3.4,
+      "phase": "YIELD_RUPTURE_INITIATION",
+      "ram_platen": {
+        "position_z_meters": 1.0674,
+        "velocity_z_mps": -0.024,
+        "acceleration_z_mps2": -0.02
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 100.0
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 109,
+      "timestamp_s": 3.6,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 1.0604,
+        "velocity_z_mps": -0.0447,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 98.6
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 115,
+      "timestamp_s": 3.8,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 1.052,
+        "velocity_z_mps": -0.04,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 95.9
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 121,
+      "timestamp_s": 4.0,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 1.0444,
+        "velocity_z_mps": -0.0358,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 93.1
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 127,
+      "timestamp_s": 4.2,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 1.0376,
+        "velocity_z_mps": -0.032,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 90.4
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 133,
+      "timestamp_s": 4.4,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 1.0316,
+        "velocity_z_mps": -0.0286,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 87.6
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 139,
+      "timestamp_s": 4.6,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 1.0261,
+        "velocity_z_mps": -0.0256,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 84.9
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 145,
+      "timestamp_s": 4.8,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 1.0213,
+        "velocity_z_mps": -0.0229,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 82.1
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 151,
+      "timestamp_s": 5.0,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 1.0169,
+        "velocity_z_mps": -0.0205,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 79.4
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 157,
+      "timestamp_s": 5.2,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 1.0131,
+        "velocity_z_mps": -0.0184,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 76.7
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 163,
+      "timestamp_s": 5.4,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 1.0096,
+        "velocity_z_mps": -0.0164,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 73.9
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 169,
+      "timestamp_s": 5.6,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 1.0065,
+        "velocity_z_mps": -0.0147,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 71.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 175,
+      "timestamp_s": 5.8,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 1.0037,
+        "velocity_z_mps": -0.0132,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 68.4
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 181,
+      "timestamp_s": 6.0,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 1.0012,
+        "velocity_z_mps": -0.0118,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 65.7
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 187,
+      "timestamp_s": 6.2,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 0.999,
+        "velocity_z_mps": -0.0105,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 62.9
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 193,
+      "timestamp_s": 6.4,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 0.997,
+        "velocity_z_mps": -0.0094,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 60.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 199,
+      "timestamp_s": 6.6,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 0.9952,
+        "velocity_z_mps": -0.0084,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 57.4
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 205,
+      "timestamp_s": 6.8,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 0.9936,
+        "velocity_z_mps": -0.0075,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 54.7
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 211,
+      "timestamp_s": 7.0,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 0.9922,
+        "velocity_z_mps": -0.0068,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 51.9
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 217,
+      "timestamp_s": 7.2,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 0.9909,
+        "velocity_z_mps": -0.006,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 49.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 223,
+      "timestamp_s": 7.4,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 0.9897,
+        "velocity_z_mps": -0.0054,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 46.4
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 229,
+      "timestamp_s": 7.6,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 0.9887,
+        "velocity_z_mps": -0.0048,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 43.7
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 235,
+      "timestamp_s": 7.8,
+      "phase": "AGGREGATE_CRUSHING",
+      "ram_platen": {
+        "position_z_meters": 0.9878,
+        "velocity_z_mps": -0.0043,
+        "acceleration_z_mps2": 0.05
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 40.9
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 241,
+      "timestamp_s": 8.0,
+      "phase": "CORE_ARREST_DWELL",
+      "ram_platen": {
+        "position_z_meters": 0.98,
+        "velocity_z_mps": 0.0,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 247,
+      "timestamp_s": 8.2,
+      "phase": "CORE_ARREST_DWELL",
+      "ram_platen": {
+        "position_z_meters": 0.98,
+        "velocity_z_mps": 0.0,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 253,
+      "timestamp_s": 8.4,
+      "phase": "CORE_ARREST_DWELL",
+      "ram_platen": {
+        "position_z_meters": 0.98,
+        "velocity_z_mps": 0.0,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 259,
+      "timestamp_s": 8.6,
+      "phase": "CORE_ARREST_DWELL",
+      "ram_platen": {
+        "position_z_meters": 0.98,
+        "velocity_z_mps": 0.0,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 265,
+      "timestamp_s": 8.8,
+      "phase": "CORE_ARREST_DWELL",
+      "ram_platen": {
+        "position_z_meters": 0.98,
+        "velocity_z_mps": 0.0,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 271,
+      "timestamp_s": 9.0,
+      "phase": "CORE_ARREST_DWELL",
+      "ram_platen": {
+        "position_z_meters": 0.98,
+        "velocity_z_mps": 0.0,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 277,
+      "timestamp_s": 9.2,
+      "phase": "CORE_ARREST_DWELL",
+      "ram_platen": {
+        "position_z_meters": 0.98,
+        "velocity_z_mps": 0.0,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 283,
+      "timestamp_s": 9.4,
+      "phase": "CORE_ARREST_DWELL",
+      "ram_platen": {
+        "position_z_meters": 0.98,
+        "velocity_z_mps": 0.0,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 289,
+      "timestamp_s": 9.6,
+      "phase": "CORE_ARREST_DWELL",
+      "ram_platen": {
+        "position_z_meters": 0.98,
+        "velocity_z_mps": 0.0,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 295,
+      "timestamp_s": 9.8,
+      "phase": "CORE_ARREST_DWELL",
+      "ram_platen": {
+        "position_z_meters": 0.98,
+        "velocity_z_mps": 0.0,
+        "acceleration_z_mps2": 0.0
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 301,
+      "timestamp_s": 10.0,
+      "phase": "INSPECTION_RETRACTION",
+      "ram_platen": {
+        "position_z_meters": 0.98,
+        "velocity_z_mps": 0.0,
+        "acceleration_z_mps2": 0.02
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 307,
+      "timestamp_s": 10.2,
+      "phase": "INSPECTION_RETRACTION",
+      "ram_platen": {
+        "position_z_meters": 0.9819,
+        "velocity_z_mps": 0.0185,
+        "acceleration_z_mps2": 0.02
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 313,
+      "timestamp_s": 10.4,
+      "phase": "INSPECTION_RETRACTION",
+      "ram_platen": {
+        "position_z_meters": 0.9869,
+        "velocity_z_mps": 0.0299,
+        "acceleration_z_mps2": 0.02
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 319,
+      "timestamp_s": 10.6,
+      "phase": "INSPECTION_RETRACTION",
+      "ram_platen": {
+        "position_z_meters": 0.9931,
+        "velocity_z_mps": 0.0299,
+        "acceleration_z_mps2": 0.02
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    },
+    {
+      "frame": 325,
+      "timestamp_s": 10.8,
+      "phase": "INSPECTION_RETRACTION",
+      "ram_platen": {
+        "position_z_meters": 0.9981,
+        "velocity_z_mps": 0.0185,
+        "acceleration_z_mps2": 0.02
+      },
+      "specimen_shear_core": {
+        "position_z_meters": 0.72,
+        "intact_volume_pct": 38.2
+      },
+      "camera": {
+        "focal_length_mm": 55.0,
+        "position": [
+          0.0,
+          -2.85,
+          1.05
+        ],
+        "rotation_euler_deg": [
+          86.5,
+          0.0,
+          0.0
+        ],
+        "motion": "STATIC_TRIPOD"
+      }
+    }
+  ]
+}

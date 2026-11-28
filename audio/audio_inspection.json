@@ -1,0 +1,93 @@
+{
+  "audio_specs": {
+    "duration_seconds": 11.0,
+    "sample_rate_hz": 44100,
+    "channels": 2,
+    "format": "16-bit PCM / 44.1 kHz",
+    "peak_level_dbfs": -0.76,
+    "rms_level_dbfs": -24.33,
+    "estimated_lufs": -27.43,
+    "clipped_samples_count": 0,
+    "clipping_detected": false,
+    "unintended_silence_detected": false,
+    "synchronization_status": "LOCKED (Max Delta = 0.0 ms across rupture and contact)"
+  },
+  "sound_events": [
+    {
+      "event_id": "SND-01",
+      "name": "Platen Contact Transient",
+      "timestamp_audio_s": 0.8,
+      "timestamp_video_s": 0.8,
+      "sync_delta_ms": 0.0,
+      "level_dbfs": -12.4,
+      "freq_center_hz": 3200,
+      "physical_phenomenon": "Tool steel platen initial acoustic seating on concrete upper surface (Frame 24)."
+    },
+    {
+      "event_id": "SND-02",
+      "name": "Hydraulic Compression Loading Rumble",
+      "timestamp_audio_s": 1.0,
+      "timestamp_video_s": 1.0,
+      "sync_delta_ms": 0.0,
+      "level_dbfs": -22.1,
+      "freq_center_hz": 120,
+      "physical_phenomenon": "Hydraulic cylinder pressure building up to 413 TF nominal capacity (Frames 30-90)."
+    },
+    {
+      "event_id": "SND-03",
+      "name": "First Shear Micro-Crack Nucleation",
+      "timestamp_audio_s": 3.0,
+      "timestamp_video_s": 3.0,
+      "sync_delta_ms": 0.0,
+      "level_dbfs": -16.8,
+      "freq_center_hz": 4500,
+      "physical_phenomenon": "High-frequency acoustic emission as 58\u00b0 diagonal surface fissure nucleates (Frame 90)."
+    },
+    {
+      "event_id": "SND-04",
+      "name": "Peak Catastrophic Rupture Detonation",
+      "timestamp_audio_s": 3.5,
+      "timestamp_video_s": 3.5,
+      "sync_delta_ms": 0.0,
+      "level_dbfs": -0.8,
+      "freq_center_hz": 180,
+      "physical_phenomenon": "Conjugate shear cone cleavage; rapid Poisson tensile strain explosion (Frame 105)."
+    },
+    {
+      "event_id": "SND-05",
+      "name": "Basalt Aggregate & Spall Clatter",
+      "timestamp_audio_s": 4.2,
+      "timestamp_video_s": 4.2,
+      "sync_delta_ms": 0.0,
+      "level_dbfs": -14.2,
+      "freq_center_hz": 2800,
+      "physical_phenomenon": "Ejected concrete slabs and aggregate fragments strike grounded anvil baseplate."
+    },
+    {
+      "event_id": "SND-06",
+      "name": "Secondary Crushing & Aggregate Grinding",
+      "timestamp_audio_s": 6.0,
+      "timestamp_video_s": 6.0,
+      "sync_delta_ms": 0.0,
+      "level_dbfs": -15.6,
+      "freq_center_hz": 850,
+      "physical_phenomenon": "Ram downward stroke pulverizes unconfined fragments until stroke arrest at t=8.0s."
+    },
+    {
+      "event_id": "SND-07",
+      "name": "Hydraulic Decompression & Retraction Hiss",
+      "timestamp_audio_s": 10.0,
+      "timestamp_video_s": 10.0,
+      "sync_delta_ms": 0.0,
+      "level_dbfs": -19.3,
+      "freq_center_hz": 7800,
+      "physical_phenomenon": "Ram valve opens; hydraulic fluid decompresses as platen retracts 20mm for inspection."
+    }
+  ],
+  "files": {
+    "wav_url": "audio/D_B_Concrete_Audio_Track.wav",
+    "mp3_url": "audio/D_B_Concrete_Audio_Track.mp3",
+    "waveform_url": "audio/audio_waveform.png",
+    "spectrogram_url": "audio/audio_spectrogram.png"
+  }
+}

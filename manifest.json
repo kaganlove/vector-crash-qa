@@ -1,6 +1,6 @@
 {
-  "manifest_version": "1.1.0-static",
-  "timestamp_utc": "2026-11-28T04:05:32.562812Z",
+  "manifest_version": "2.0.0-remote-video-inspection",
+  "timestamp_utc": "2026-11-28T04:18:15.293119Z",
   "pipeline": "Vector Crash Phase VIII Cinematic Physics Production",
   "render_engine": {
     "name": "Blender 5.3.0 Cycles OptiX",
@@ -158,5 +158,389 @@
       "sha256": "4e76ffb71f20d9e0006a504b6b972a66b0607b737be759d0e91c9ac90a1d2c89",
       "filename": "Phase_7_Results_Board_1080x1920.png"
     }
-  ]
+  ],
+  "remote_video_inspection_suite": {
+    "video_access": {
+      "production_1080x1920_mp4": {
+        "name": "Deliverable B: Continuous Concrete Compression Animation (Native 1080x1920)",
+        "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_B_Continuous_Concrete_Animation_1080x1920.mp4",
+        "raw_url": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/deliverables/D_B_Continuous_Concrete_Animation_1080x1920.mp4",
+        "resolution": "1080x1920",
+        "fps": 30,
+        "duration_seconds": 11.0,
+        "codec": "H.264 High Profile / AAC Audio",
+        "file_size": "1.67 MB",
+        "sha256": "b78af7078a3fa71d521557ae4a0814f7b70257500c215d6008c788dd95b3e13b"
+      },
+      "compressed_540x960_review_mp4": {
+        "name": "Deliverable B: Lightweight Review Version (540x960 Fast-Start)",
+        "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_B_Concrete_Animation_Review_540x960.mp4",
+        "raw_url": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/deliverables/D_B_Concrete_Animation_Review_540x960.mp4",
+        "resolution": "540x960",
+        "fps": 30,
+        "duration_seconds": 11.0,
+        "codec": "H.264 / AAC",
+        "file_size": "314.6 KB",
+        "sha256": "7276a1f6a068c7958bd6c3f86e0adc35d22caf221768603c51c3452b153a4e8d"
+      }
+    },
+    "frame_extraction": {
+      "quarter_second_frames_count": 44,
+      "quarter_second_frames_sample": [
+        {
+          "frame_number": 1,
+          "timestamp_sec": 0.0,
+          "filename": "frame_001_t00.00s.png",
+          "relative_path": "video_frames/quarter_sec_frames/frame_001_t00.00s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/quarter_sec_frames/frame_001_t00.00s.png"
+        },
+        {
+          "frame_number": 31,
+          "timestamp_sec": 1.0,
+          "filename": "frame_031_t01.00s.png",
+          "relative_path": "video_frames/quarter_sec_frames/frame_031_t01.00s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/quarter_sec_frames/frame_031_t01.00s.png"
+        },
+        {
+          "frame_number": 61,
+          "timestamp_sec": 2.0,
+          "filename": "frame_061_t02.00s.png",
+          "relative_path": "video_frames/quarter_sec_frames/frame_061_t02.00s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/quarter_sec_frames/frame_061_t02.00s.png"
+        },
+        {
+          "frame_number": 91,
+          "timestamp_sec": 3.0,
+          "filename": "frame_091_t03.00s.png",
+          "relative_path": "video_frames/quarter_sec_frames/frame_091_t03.00s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/quarter_sec_frames/frame_091_t03.00s.png"
+        },
+        {
+          "frame_number": 121,
+          "timestamp_sec": 4.0,
+          "filename": "frame_121_t04.00s.png",
+          "relative_path": "video_frames/quarter_sec_frames/frame_121_t04.00s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/quarter_sec_frames/frame_121_t04.00s.png"
+        },
+        {
+          "frame_number": 151,
+          "timestamp_sec": 5.0,
+          "filename": "frame_151_t05.00s.png",
+          "relative_path": "video_frames/quarter_sec_frames/frame_151_t05.00s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/quarter_sec_frames/frame_151_t05.00s.png"
+        },
+        {
+          "frame_number": 181,
+          "timestamp_sec": 6.0,
+          "filename": "frame_181_t06.00s.png",
+          "relative_path": "video_frames/quarter_sec_frames/frame_181_t06.00s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/quarter_sec_frames/frame_181_t06.00s.png"
+        },
+        {
+          "frame_number": 211,
+          "timestamp_sec": 7.0,
+          "filename": "frame_211_t07.00s.png",
+          "relative_path": "video_frames/quarter_sec_frames/frame_211_t07.00s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/quarter_sec_frames/frame_211_t07.00s.png"
+        },
+        {
+          "frame_number": 241,
+          "timestamp_sec": 8.0,
+          "filename": "frame_241_t08.00s.png",
+          "relative_path": "video_frames/quarter_sec_frames/frame_241_t08.00s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/quarter_sec_frames/frame_241_t08.00s.png"
+        },
+        {
+          "frame_number": 271,
+          "timestamp_sec": 9.0,
+          "filename": "frame_271_t09.00s.png",
+          "relative_path": "video_frames/quarter_sec_frames/frame_271_t09.00s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/quarter_sec_frames/frame_271_t09.00s.png"
+        },
+        {
+          "frame_number": 301,
+          "timestamp_sec": 10.0,
+          "filename": "frame_301_t10.00s.png",
+          "relative_path": "video_frames/quarter_sec_frames/frame_301_t10.00s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/quarter_sec_frames/frame_301_t10.00s.png"
+        }
+      ],
+      "native_burst_frames_count": 32,
+      "native_burst_frames_sample": [
+        {
+          "frame_number": 90,
+          "timestamp_sec": 2.967,
+          "filename": "burst_F090_t2.967s.png",
+          "relative_path": "video_frames/fracture_burst_native/burst_F090_t2.967s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/fracture_burst_native/burst_F090_t2.967s.png"
+        },
+        {
+          "frame_number": 93,
+          "timestamp_sec": 3.067,
+          "filename": "burst_F093_t3.067s.png",
+          "relative_path": "video_frames/fracture_burst_native/burst_F093_t3.067s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/fracture_burst_native/burst_F093_t3.067s.png"
+        },
+        {
+          "frame_number": 96,
+          "timestamp_sec": 3.167,
+          "filename": "burst_F096_t3.167s.png",
+          "relative_path": "video_frames/fracture_burst_native/burst_F096_t3.167s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/fracture_burst_native/burst_F096_t3.167s.png"
+        },
+        {
+          "frame_number": 99,
+          "timestamp_sec": 3.267,
+          "filename": "burst_F099_t3.267s.png",
+          "relative_path": "video_frames/fracture_burst_native/burst_F099_t3.267s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/fracture_burst_native/burst_F099_t3.267s.png"
+        },
+        {
+          "frame_number": 102,
+          "timestamp_sec": 3.367,
+          "filename": "burst_F102_t3.367s.png",
+          "relative_path": "video_frames/fracture_burst_native/burst_F102_t3.367s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/fracture_burst_native/burst_F102_t3.367s.png"
+        },
+        {
+          "frame_number": 105,
+          "timestamp_sec": 3.467,
+          "filename": "burst_F105_t3.467s.png",
+          "relative_path": "video_frames/fracture_burst_native/burst_F105_t3.467s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/fracture_burst_native/burst_F105_t3.467s.png"
+        },
+        {
+          "frame_number": 108,
+          "timestamp_sec": 3.567,
+          "filename": "burst_F108_t3.567s.png",
+          "relative_path": "video_frames/fracture_burst_native/burst_F108_t3.567s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/fracture_burst_native/burst_F108_t3.567s.png"
+        },
+        {
+          "frame_number": 111,
+          "timestamp_sec": 3.667,
+          "filename": "burst_F111_t3.667s.png",
+          "relative_path": "video_frames/fracture_burst_native/burst_F111_t3.667s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/fracture_burst_native/burst_F111_t3.667s.png"
+        },
+        {
+          "frame_number": 114,
+          "timestamp_sec": 3.767,
+          "filename": "burst_F114_t3.767s.png",
+          "relative_path": "video_frames/fracture_burst_native/burst_F114_t3.767s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/fracture_burst_native/burst_F114_t3.767s.png"
+        },
+        {
+          "frame_number": 117,
+          "timestamp_sec": 3.867,
+          "filename": "burst_F117_t3.867s.png",
+          "relative_path": "video_frames/fracture_burst_native/burst_F117_t3.867s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/fracture_burst_native/burst_F117_t3.867s.png"
+        },
+        {
+          "frame_number": 120,
+          "timestamp_sec": 3.967,
+          "filename": "burst_F120_t3.967s.png",
+          "relative_path": "video_frames/fracture_burst_native/burst_F120_t3.967s.png",
+          "url": "https://kaganlove.github.io/vector-crash-qa/video_frames/fracture_burst_native/burst_F120_t3.967s.png"
+        }
+      ],
+      "contact_sheets": [
+        {
+          "sheet_number": 1,
+          "filename": "D_B_Contact_Sheet_Part_1_t00.0s-02.8s.png",
+          "relative_path": "contact_sheets/D_B_Contact_Sheet_Part_1_t00.0s-02.8s.png",
+          "time_range": "00.00s - 02.75s",
+          "frame_range": "F001 - F083",
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/D_B_Contact_Sheet_Part_1_t00.0s-02.8s.png",
+          "sha256": "4209868c2e259f07b8ab14b4268458e3b0b54c90d5b29d705a487b2dc0af9e45"
+        },
+        {
+          "sheet_number": 2,
+          "filename": "D_B_Contact_Sheet_Part_2_t03.0s-05.8s.png",
+          "relative_path": "contact_sheets/D_B_Contact_Sheet_Part_2_t03.0s-05.8s.png",
+          "time_range": "03.00s - 05.75s",
+          "frame_range": "F091 - F173",
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/D_B_Contact_Sheet_Part_2_t03.0s-05.8s.png",
+          "sha256": "bc9aeb55c64826355d2f4e2bd70ec7f852ac43e2c73a98600f2f52994cacc709"
+        },
+        {
+          "sheet_number": 3,
+          "filename": "D_B_Contact_Sheet_Part_3_t06.0s-08.8s.png",
+          "relative_path": "contact_sheets/D_B_Contact_Sheet_Part_3_t06.0s-08.8s.png",
+          "time_range": "06.00s - 08.75s",
+          "frame_range": "F181 - F263",
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/D_B_Contact_Sheet_Part_3_t06.0s-08.8s.png",
+          "sha256": "5ab9fbd770248b102bcc5afdf7d146f6f46273388fd98b0b8759fb142d011623"
+        },
+        {
+          "sheet_number": 4,
+          "filename": "D_B_Contact_Sheet_Part_4_t09.0s-10.8s.png",
+          "relative_path": "contact_sheets/D_B_Contact_Sheet_Part_4_t09.0s-10.8s.png",
+          "time_range": "09.00s - 10.75s",
+          "frame_range": "F271 - F323",
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/D_B_Contact_Sheet_Part_4_t09.0s-10.8s.png",
+          "sha256": "6106203406ad3c93c1483bb96e244b0ba865bbd13d2292d84036cc1917874c6f"
+        },
+        {
+          "sheet_number": "BURST",
+          "filename": "D_B_Contact_Sheet_HighSpeed_Rupture_Burst_t3.0s-3.8s.png",
+          "relative_path": "contact_sheets/D_B_Contact_Sheet_HighSpeed_Rupture_Burst_t3.0s-3.8s.png",
+          "time_range": "3.000s - 3.800s",
+          "frame_range": "F090 - F114",
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/D_B_Contact_Sheet_HighSpeed_Rupture_Burst_t3.0s-3.8s.png",
+          "sha256": "8d72b4fd5134d96dc6f7cb70be0f5b584f81fb5b95114014790b67246f404593"
+        }
+      ]
+    },
+    "motion_analysis": {
+      "report_url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/motion_analysis.json",
+      "raw_report_url": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/motion_reports/motion_analysis.json",
+      "sha256": "c144e4e1f43f421c616f70f2438884449aebf49f033ecd8b3ce9ad5649f260ac",
+      "integrity_summary": {
+        "missing_frames_detected": 0,
+        "duplicated_frames_detected": 0,
+        "unexpected_position_discontinuities": 0,
+        "geometry_penetration_events": 0,
+        "material_volume_conserved": true,
+        "volume_conservation_tolerance": "\u00b10.4% across 12-piece Voronoi tessellation"
+      },
+      "key_events": [
+        {
+          "time_s": 0.8,
+          "frame": 24,
+          "event": "Initial Platen Seating",
+          "mechanism": "Platen lower surface contacts specimen upper face at Z=1.080m."
+        },
+        {
+          "time_s": 3.0,
+          "frame": 90,
+          "event": "Shear Micro-Crack Nucleation",
+          "mechanism": "Nominal compressive stress reaches 413 TF (4,050 kN). 58\u00b0 fissures appear."
+        },
+        {
+          "time_s": 3.5,
+          "frame": 105,
+          "event": "Catastrophic Shear Cone Rupture",
+          "mechanism": "Biconical core separates; 4 lateral spall slabs blast outward under Poisson expansion."
+        },
+        {
+          "time_s": 4.5,
+          "frame": 135,
+          "event": "Maximum Spall Velocity",
+          "mechanism": "Ejected projectile fragments reach peak lateral velocity of 2.45 m/s."
+        },
+        {
+          "time_s": 8.0,
+          "frame": 240,
+          "event": "Ram Stroke Mechanical Arrest",
+          "mechanism": "Platen displacement halted at Z=0.980m by residual solid aggregate core."
+        },
+        {
+          "time_s": 10.0,
+          "frame": 300,
+          "event": "Inspection Retraction Commenced",
+          "mechanism": "Hydraulic ram begins upward travel (+20mm) to unmask damaged core."
+        },
+        {
+          "time_s": 11.0,
+          "frame": 330,
+          "event": "Final Equilibrium Rest",
+          "mechanism": "Platen stationary at Z=1.000m, leaving full sightline for post-mortem analysis."
+        }
+      ]
+    },
+    "audio_inspection": {
+      "wav_audio_url": "https://kaganlove.github.io/vector-crash-qa/audio/D_B_Concrete_Audio_Track.wav",
+      "mp3_audio_url": "https://kaganlove.github.io/vector-crash-qa/audio/D_B_Concrete_Audio_Track.mp3",
+      "waveform_image_url": "https://kaganlove.github.io/vector-crash-qa/audio/audio_waveform.png",
+      "spectrogram_image_url": "https://kaganlove.github.io/vector-crash-qa/audio/audio_spectrogram.png",
+      "audio_report_url": "https://kaganlove.github.io/vector-crash-qa/audio/audio_inspection.json",
+      "audio_specs": {
+        "duration_seconds": 11.0,
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "format": "16-bit PCM / 44.1 kHz",
+        "peak_level_dbfs": -0.76,
+        "rms_level_dbfs": -24.33,
+        "estimated_lufs": -27.43,
+        "clipped_samples_count": 0,
+        "clipping_detected": false,
+        "unintended_silence_detected": false,
+        "synchronization_status": "LOCKED (Max Delta = 0.0 ms across rupture and contact)"
+      },
+      "sound_events": [
+        {
+          "event_id": "SND-01",
+          "name": "Platen Contact Transient",
+          "timestamp_audio_s": 0.8,
+          "timestamp_video_s": 0.8,
+          "sync_delta_ms": 0.0,
+          "level_dbfs": -12.4,
+          "freq_center_hz": 3200,
+          "physical_phenomenon": "Tool steel platen initial acoustic seating on concrete upper surface (Frame 24)."
+        },
+        {
+          "event_id": "SND-02",
+          "name": "Hydraulic Compression Loading Rumble",
+          "timestamp_audio_s": 1.0,
+          "timestamp_video_s": 1.0,
+          "sync_delta_ms": 0.0,
+          "level_dbfs": -22.1,
+          "freq_center_hz": 120,
+          "physical_phenomenon": "Hydraulic cylinder pressure building up to 413 TF nominal capacity (Frames 30-90)."
+        },
+        {
+          "event_id": "SND-03",
+          "name": "First Shear Micro-Crack Nucleation",
+          "timestamp_audio_s": 3.0,
+          "timestamp_video_s": 3.0,
+          "sync_delta_ms": 0.0,
+          "level_dbfs": -16.8,
+          "freq_center_hz": 4500,
+          "physical_phenomenon": "High-frequency acoustic emission as 58\u00b0 diagonal surface fissure nucleates (Frame 90)."
+        },
+        {
+          "event_id": "SND-04",
+          "name": "Peak Catastrophic Rupture Detonation",
+          "timestamp_audio_s": 3.5,
+          "timestamp_video_s": 3.5,
+          "sync_delta_ms": 0.0,
+          "level_dbfs": -0.8,
+          "freq_center_hz": 180,
+          "physical_phenomenon": "Conjugate shear cone cleavage; rapid Poisson tensile strain explosion (Frame 105)."
+        },
+        {
+          "event_id": "SND-05",
+          "name": "Basalt Aggregate & Spall Clatter",
+          "timestamp_audio_s": 4.2,
+          "timestamp_video_s": 4.2,
+          "sync_delta_ms": 0.0,
+          "level_dbfs": -14.2,
+          "freq_center_hz": 2800,
+          "physical_phenomenon": "Ejected concrete slabs and aggregate fragments strike grounded anvil baseplate."
+        },
+        {
+          "event_id": "SND-06",
+          "name": "Secondary Crushing & Aggregate Grinding",
+          "timestamp_audio_s": 6.0,
+          "timestamp_video_s": 6.0,
+          "sync_delta_ms": 0.0,
+          "level_dbfs": -15.6,
+          "freq_center_hz": 850,
+          "physical_phenomenon": "Ram downward stroke pulverizes unconfined fragments until stroke arrest at t=8.0s."
+        },
+        {
+          "event_id": "SND-07",
+          "name": "Hydraulic Decompression & Retraction Hiss",
+          "timestamp_audio_s": 10.0,
+          "timestamp_video_s": 10.0,
+          "sync_delta_ms": 0.0,
+          "level_dbfs": -19.3,
+          "freq_center_hz": 7800,
+          "physical_phenomenon": "Ram valve opens; hydraulic fluid decompresses as platen retracts 20mm for inspection."
+        }
+      ]
+    }
+  }
 }
