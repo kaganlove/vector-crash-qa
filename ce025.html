@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CE025 — The Resonance Destructor | Vector Crash QA Portal</title>
+  <style>
+    :root {
+      --bg-dark: #080a0f;
+      --bg-card: #0f141f;
+      --bg-header: #151b29;
+      --accent-cyan: #00f2fe;
+      --accent-magenta: #ff007f;
+      --accent-lime: #00ff87;
+      --accent-gold: #ffaa00;
+      --text-main: #f0f4fc;
+      --text-muted: #8b9bb4;
+      --border-card: #1e2638;
+      --badge-pass: #00ff87;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      padding: 1.5rem;
+      line-height: 1.5;
+    }
+    .container { max-width: 1280px; margin: 0 auto; }
+    header {
+      background: var(--bg-header);
+      padding: 1.5rem;
+      border-radius: 12px;
+      border: 1px solid var(--border-card);
+      margin-bottom: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .back-btn {
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      background: #1e2638;
+      color: var(--accent-magenta);
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .back-btn:hover { background: #2a354d; }
+    .badge {
+      display: inline-block;
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      background: rgba(255, 0, 127, 0.15);
+      color: var(--accent-magenta);
+      border: 1px solid var(--accent-magenta);
+    }
+    h1 { font-size: 1.7rem; color: #fff; margin-bottom: 0.25rem; }
+    .subtitle { color: var(--text-muted); font-size: 0.95rem; }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .card-title {
+      font-size: 1.25rem;
+      color: var(--accent-magenta);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; }
+    .video-container { text-align: center; background: #000; border-radius: 8px; overflow: hidden; }
+    video { width: 100%; max-height: 580px; display: block; }
+    .dl-btn {
+      display: block;
+      margin-top: 0.75rem;
+      padding: 0.75rem;
+      background: #1a2233;
+      color: var(--accent-cyan);
+      text-align: center;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid var(--border-card);
+    }
+    .dl-btn:hover { background: #222d42; border-color: var(--accent-magenta); color: var(--accent-magenta); }
+    .metric-row { display: flex; justify-content: space-between; padding: 0.6rem 0; border-bottom: 1px solid var(--border-card); font-size: 0.9rem; }
+    .metric-label { color: var(--text-muted); }
+    .metric-val { font-weight: 600; }
+    img.preview-img { width: 100%; border-radius: 8px; border: 1px solid var(--border-card); display: block; margin-top: 0.5rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <a href="index.html" class="back-btn">&larr; Back to Master QA Portal</a>
+        <h1 style="margin-top:0.75rem;">CE025: The Resonance Destructor</h1>
+        <div class="subtitle">Can Harmonic Frequency Shatter a 10,000 HP Quantum Core?! Supersonic Kinetic Oscillations</div>
+      </div>
+      <div>
+        <span class="badge" style="color:var(--accent-lime); border-color:var(--accent-lime); background:rgba(0,255,135,0.15);">QA: PASSED (95.0 / 100)</span>
+      </div>
+    </header>
+
+    <!-- SECTION 1: DIRECT VIDEO ACCESS -->
+    <div class="card">
+      <div class="card-title">💥 Direct Video Evaluation (Zero Gating, Zero JS Required)</div>
+      <div class="grid-2">
+        <div>
+          <h3 style="margin-bottom:0.5rem; color:#fff;">Compressed Review Video (540&times;960)</h3>
+          <div class="video-container">
+            <video controls preload="metadata" poster="contact_sheets/CE025_Contact_Sheet_Part_1_t00.0s-02.8s.png">
+              <source src="deliverables/CE025_review_540x960.mp4" type="video/mp4">
+            </video>
+          </div>
+          <a class="dl-btn" href="deliverables/CE025_review_540x960.mp4" download>📥 Download 540&times;960 Review MP4 (1.98 MB)</a>
+        </div>
+        <div>
+          <h3 style="margin-bottom:0.5rem; color:#fff;">Production Master Video (1080&times;1920 @ 60 FPS)</h3>
+          <div class="metric-row"><span class="metric-label">Resolution</span><span class="metric-val">1080 &times; 1920 (9:16 Portrait)</span></div>
+          <div class="metric-row"><span class="metric-label">Frame Rate</span><span class="metric-val">60.00 FPS Hardware NVENC</span></div>
+          <div class="metric-row"><span class="metric-label">Target Duration</span><span class="metric-val">26.0 seconds</span></div>
+          <div class="metric-row"><span class="metric-label">Master File Size</span><span class="metric-val">32.35 MB</span></div>
+          <div class="metric-row"><span class="metric-label">Video SHA-256</span><span class="metric-val" style="font-family:monospace; font-size:0.75rem;">5aa586c3cf3f022d031804352a67d6e8db9f9ffa6267bc8e871544972db2daf2</span></div>
+          <div class="metric-row"><span class="metric-label">Entertainment Score</span><span class="metric-val" style="color:var(--accent-lime); font-size:1.1rem; font-weight:800;">95.0 / 100</span></div>
+          <div class="metric-row"><span class="metric-label">Kinetic Climax</span><span class="metric-val" style="color:var(--accent-gold);">10,000 HP Shattered at t=21.0s (48 Shards)</span></div>
+          <a class="dl-btn" href="deliverables/CE025_master_1080x1920.mp4" download style="margin-top:1.2rem;">📥 Direct Download 1080&times;1920 Master MP4</a>
+          <a class="dl-btn" href="https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/deliverables/CE025_master_1080x1920.mp4" target="_blank">🌐 Raw GitHub CDN Fallback URL</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 2: CHRONOLOGICAL CONTACT SHEETS -->
+    <div class="card">
+      <div class="card-title">🖼️ Chronological Contact Sheets (12 Frames Each, 0.25s Intervals)</div>
+      <div class="grid-2">
+
+        <div>
+          <h4>Part 1: t=00.0s - 02.8s</h4>
+          <a href="contact_sheets/CE025_Contact_Sheet_Part_1_t00.0s-02.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE025_Contact_Sheet_Part_1_t00.0s-02.8s.png" alt="Contact Sheet Part 1">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE025_Contact_Sheet_Part_1_t00.0s-02.8s.png" download>📥 Full-Res Sheet 1</a>
+        </div>
+        <div>
+          <h4>Part 2: t=03.0s - 05.8s</h4>
+          <a href="contact_sheets/CE025_Contact_Sheet_Part_2_t03.0s-05.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE025_Contact_Sheet_Part_2_t03.0s-05.8s.png" alt="Contact Sheet Part 2">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE025_Contact_Sheet_Part_2_t03.0s-05.8s.png" download>📥 Full-Res Sheet 2</a>
+        </div>
+        <div>
+          <h4>Part 3: t=06.0s - 08.8s</h4>
+          <a href="contact_sheets/CE025_Contact_Sheet_Part_3_t06.0s-08.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE025_Contact_Sheet_Part_3_t06.0s-08.8s.png" alt="Contact Sheet Part 3">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE025_Contact_Sheet_Part_3_t06.0s-08.8s.png" download>📥 Full-Res Sheet 3</a>
+        </div>
+        <div>
+          <h4>Part 4: t=09.0s - 11.8s</h4>
+          <a href="contact_sheets/CE025_Contact_Sheet_Part_4_t09.0s-11.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE025_Contact_Sheet_Part_4_t09.0s-11.8s.png" alt="Contact Sheet Part 4">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE025_Contact_Sheet_Part_4_t09.0s-11.8s.png" download>📥 Full-Res Sheet 4</a>
+        </div>
+        <div>
+          <h4>Part 5: t=12.0s - 14.8s</h4>
+          <a href="contact_sheets/CE025_Contact_Sheet_Part_5_t12.0s-14.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE025_Contact_Sheet_Part_5_t12.0s-14.8s.png" alt="Contact Sheet Part 5">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE025_Contact_Sheet_Part_5_t12.0s-14.8s.png" download>📥 Full-Res Sheet 5</a>
+        </div>
+        <div>
+          <h4>Part 6: t=15.0s - 17.8s</h4>
+          <a href="contact_sheets/CE025_Contact_Sheet_Part_6_t15.0s-17.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE025_Contact_Sheet_Part_6_t15.0s-17.8s.png" alt="Contact Sheet Part 6">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE025_Contact_Sheet_Part_6_t15.0s-17.8s.png" download>📥 Full-Res Sheet 6</a>
+        </div>
+        <div>
+          <h4>Part 7: t=18.0s - 20.8s</h4>
+          <a href="contact_sheets/CE025_Contact_Sheet_Part_7_t18.0s-20.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE025_Contact_Sheet_Part_7_t18.0s-20.8s.png" alt="Contact Sheet Part 7">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE025_Contact_Sheet_Part_7_t18.0s-20.8s.png" download>📥 Full-Res Sheet 7</a>
+        </div>
+        <div>
+          <h4>Part 8: t=21.0s - 23.8s</h4>
+          <a href="contact_sheets/CE025_Contact_Sheet_Part_8_t21.0s-23.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE025_Contact_Sheet_Part_8_t21.0s-23.8s.png" alt="Contact Sheet Part 8">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE025_Contact_Sheet_Part_8_t21.0s-23.8s.png" download>📥 Full-Res Sheet 8</a>
+        </div>
+        <div>
+          <h4>Part 9: t=24.0s - 25.8s</h4>
+          <a href="contact_sheets/CE025_Contact_Sheet_Part_9_t24.0s-25.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE025_Contact_Sheet_Part_9_t24.0s-25.8s.png" alt="Contact Sheet Part 9">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE025_Contact_Sheet_Part_9_t24.0s-25.8s.png" download>📥 Full-Res Sheet 9</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 3: AUDIO SPECTROMETRY -->
+    <div class="card">
+      <div class="card-title">🔊 Audio Waveform & Spectrometry Analysis</div>
+      <div class="grid-2">
+        <div>
+          <h4>Waveform Dynamics & Impact Transients</h4>
+          <img class="preview-img" src="audio/ce025/ce025_audio_waveform.png" alt="Waveform">
+          <a class="dl-btn" href="audio/ce025/CE025_Audio_Track.mp3" download>🎵 Download MP3 Audio Track</a>
+        </div>
+        <div>
+          <h4>Spectrogram (0 – 16 kHz)</h4>
+          <img class="preview-img" src="audio/ce025/ce025_audio_spectrogram.png" alt="Spectrogram">
+          <a class="dl-btn" href="audio/ce025/CE025_Audio_Track.wav" download>🎵 Download 16-Bit WAV Audio Track</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 4: MACHINE-READABLE MANIFEST -->
+    <div class="card">
+      <div class="card-title">📊 Machine-Readable Reports for External Reviewers</div>
+      <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+        <a class="dl-btn" href="motion_reports/ce025_motion_analysis.json" target="_blank">📄 ce025_motion_analysis.json</a>
+        <a class="dl-btn" href="manifest.json" target="_blank">📄 Master manifest.json</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

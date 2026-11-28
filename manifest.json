@@ -579,5 +579,43 @@
     },
     "motion_report": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/motion_reports/ce024_motion_analysis.json",
     "qa_score": 90.5
+  },
+  "ce025_inspection_package": {
+    "title": "CE025: The Resonance Destructor",
+    "portal_url": "https://kaganlove.github.io/vector-crash-qa/ce025.html",
+    "master_video": {
+      "resolution": "1080x1920",
+      "fps": 60,
+      "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE025_master_1080x1920.mp4",
+      "raw_cdn_url": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/deliverables/CE025_master_1080x1920.mp4",
+      "sha256": "5aa586c3cf3f022d031804352a67d6e8db9f9ffa6267bc8e871544972db2daf2",
+      "size_bytes": 33916294
+    },
+    "review_video": {
+      "resolution": "540x960",
+      "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE025_review_540x960.mp4",
+      "raw_cdn_url": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/deliverables/CE025_review_540x960.mp4",
+      "sha256": "62ca9632f8080c7b35cf3916fdd1eee4468af54e22cab6af895c1450ad0fae89",
+      "size_bytes": 2075064
+    },
+    "contact_sheets": [
+      "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/contact_sheets/CE025_Contact_Sheet_Part_1_t00.0s-02.8s.png",
+      "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/contact_sheets/CE025_Contact_Sheet_Part_2_t03.0s-05.8s.png",
+      "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/contact_sheets/CE025_Contact_Sheet_Part_3_t06.0s-08.8s.png",
+      "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/contact_sheets/CE025_Contact_Sheet_Part_4_t09.0s-11.8s.png",
+      "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/contact_sheets/CE025_Contact_Sheet_Part_5_t12.0s-14.8s.png",
+      "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/contact_sheets/CE025_Contact_Sheet_Part_6_t15.0s-17.8s.png",
+      "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/contact_sheets/CE025_Contact_Sheet_Part_7_t18.0s-20.8s.png",
+      "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/contact_sheets/CE025_Contact_Sheet_Part_8_t21.0s-23.8s.png",
+      "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/contact_sheets/CE025_Contact_Sheet_Part_9_t24.0s-25.8s.png"
+    ],
+    "audio": {
+      "waveform": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/audio/ce025/ce025_audio_waveform.png",
+      "spectrogram": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/audio/ce025/ce025_audio_spectrogram.png",
+      "mp3": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/audio/ce025/CE025_Audio_Track.mp3",
+      "wav": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/audio/ce025/CE025_Audio_Track.wav"
+    },
+    "motion_report": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/motion_reports/ce025_motion_analysis.json",
+    "qa_score": 95.0
   }
 }

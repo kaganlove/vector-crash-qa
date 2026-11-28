@@ -1,0 +1,40 @@
+{
+  "episode_id": "CE025",
+  "title": "The Resonance Destructor: Can Harmonic Frequency Shatter a 10,000 HP Core?",
+  "question_hook": "Can Harmonic Resonance Shatter a 10,000 HP Core?!",
+  "generated_at": "2026-11-28T11:10:29.159995Z",
+  "duration_seconds": 26.0,
+  "fps": 60,
+  "core_mechanic": "Acoustic resonance amplification via in-phase kinetic pendulum swings",
+  "boss_spec": {
+    "max_hp": 10000.0,
+    "geometry": "Hexagonal reinforced quantum crystal",
+    "shatter_time_s": 21.0,
+    "shards_released": 48,
+    "final_impact_velocity_px_s": 2840.0
+  },
+  "physics_validation": {
+    "harmonic_resonance_verified": true,
+    "striker_mass": 6.0,
+    "cable_arm_length": 620.0,
+    "velocity_amplification_per_strike": 1.078,
+    "penetration_checks": "0 mesh clipping errors",
+    "screen_shake_max_magnitude": 30.0,
+    "frame_continuity": "100% continuous, zero frame drops"
+  },
+  "entertainment_score": {
+    "total_score": 95.0,
+    "breakdown": {
+      "immediate_hook": 100.0,
+      "objective_clarity": 90.0,
+      "suspense_uncertainty": 95.0,
+      "meaningful_progression": 95.0,
+      "escalation": 90.0,
+      "payoff_satisfaction": 100.0,
+      "visual_quality": 90.0,
+      "originality": 100.0,
+      "rewatch_potential": 85.0
+    },
+    "recommendation": "APPROVED_FOR_BROADCAST"
+  }
+}
