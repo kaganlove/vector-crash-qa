@@ -1,0 +1,955 @@
+{
+  "episode_id": "CE028",
+  "title": "The Magnetic Railgun Gauntlet: Can 5 Coils Shatter 50-Layer Glass?!",
+  "question_hook": "Can 5 Coils Shatter 50-Layer Glass?!",
+  "fps": 60,
+  "sample_interval_seconds": 0.25,
+  "total_frames_extracted": 100,
+  "coils_count": 5,
+  "target_spec": {
+    "type": "50_LAYER_TEMPERED_BALLISTIC_GLASS",
+    "max_hp": 15000.0,
+    "total_layers": 50,
+    "holding_clamps": "TITANIUM_FRAME"
+  },
+  "critical_events": [
+    {
+      "time_seconds": 0.5,
+      "event": "Coil 1 Induction Pre-Charge (1.2 kV)"
+    },
+    {
+      "time_seconds": 1.0,
+      "event": "Coil 2 Flux Synchronization (3.5 kV)"
+    },
+    {
+      "time_seconds": 1.5,
+      "event": "Coil 3 Superconductor Engaged (8.0 kV)"
+    },
+    {
+      "time_seconds": 3.2,
+      "event": "Stage 1 Calibration Slug Launch (25kg)"
+    },
+    {
+      "time_seconds": 5.8,
+      "event": "Stage 1 Glass Impact (-2,400 HP, 8 Layers Cracked)"
+    },
+    {
+      "time_seconds": 9.0,
+      "event": "Stage 2 Overclocked Penetrator Launch (50kg)"
+    },
+    {
+      "time_seconds": 11.8,
+      "event": "Stage 2 Deep Penetration (-5,800 HP, 28 Layers Breached)"
+    },
+    {
+      "time_seconds": 15.8,
+      "event": "Stage 3 Heavy Tungsten Core Launch (100kg, 5 Coils Hyperdrive)"
+    },
+    {
+      "time_seconds": 21.0,
+      "event": "STAGE 3 CLIMAX DETONATION: 50/50 Layers Obliterated at Mach 5.8 (72 Shards)"
+    }
+  ],
+  "frame_telemetry": [
+    {
+      "frame_index": 0,
+      "time_seconds": 0.0,
+      "stage": "CALIBRATION_CHARGING",
+      "mach_number": 0.0,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t00.00s_f0000.png"
+    },
+    {
+      "frame_index": 15,
+      "time_seconds": 0.25,
+      "stage": "CALIBRATION_CHARGING",
+      "mach_number": 0.0,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t00.25s_f0015.png"
+    },
+    {
+      "frame_index": 30,
+      "time_seconds": 0.5,
+      "stage": "CALIBRATION_CHARGING",
+      "mach_number": 0.0,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t00.50s_f0030.png"
+    },
+    {
+      "frame_index": 45,
+      "time_seconds": 0.75,
+      "stage": "CALIBRATION_CHARGING",
+      "mach_number": 0.0,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t00.75s_f0045.png"
+    },
+    {
+      "frame_index": 60,
+      "time_seconds": 1.0,
+      "stage": "CALIBRATION_CHARGING",
+      "mach_number": 0.0,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t01.00s_f0060.png"
+    },
+    {
+      "frame_index": 75,
+      "time_seconds": 1.25,
+      "stage": "CALIBRATION_CHARGING",
+      "mach_number": 0.0,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t01.25s_f0075.png"
+    },
+    {
+      "frame_index": 90,
+      "time_seconds": 1.5,
+      "stage": "CALIBRATION_CHARGING",
+      "mach_number": 0.0,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t01.50s_f0090.png"
+    },
+    {
+      "frame_index": 105,
+      "time_seconds": 1.75,
+      "stage": "CALIBRATION_CHARGING",
+      "mach_number": 0.0,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t01.75s_f0105.png"
+    },
+    {
+      "frame_index": 120,
+      "time_seconds": 2.0,
+      "stage": "CALIBRATION_CHARGING",
+      "mach_number": 0.0,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t02.00s_f0120.png"
+    },
+    {
+      "frame_index": 135,
+      "time_seconds": 2.25,
+      "stage": "CALIBRATION_CHARGING",
+      "mach_number": 0.0,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t02.25s_f0135.png"
+    },
+    {
+      "frame_index": 150,
+      "time_seconds": 2.5,
+      "stage": "CALIBRATION_CHARGING",
+      "mach_number": 0.0,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t02.50s_f0150.png"
+    },
+    {
+      "frame_index": 165,
+      "time_seconds": 2.75,
+      "stage": "CALIBRATION_CHARGING",
+      "mach_number": 0.0,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t02.75s_f0165.png"
+    },
+    {
+      "frame_index": 180,
+      "time_seconds": 3.0,
+      "stage": "CALIBRATION_CHARGING",
+      "mach_number": 0.0,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t03.00s_f0180.png"
+    },
+    {
+      "frame_index": 195,
+      "time_seconds": 3.25,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t03.25s_f0195.png"
+    },
+    {
+      "frame_index": 210,
+      "time_seconds": 3.5,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t03.50s_f0210.png"
+    },
+    {
+      "frame_index": 225,
+      "time_seconds": 3.75,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t03.75s_f0225.png"
+    },
+    {
+      "frame_index": 240,
+      "time_seconds": 4.0,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t04.00s_f0240.png"
+    },
+    {
+      "frame_index": 255,
+      "time_seconds": 4.25,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t04.25s_f0255.png"
+    },
+    {
+      "frame_index": 270,
+      "time_seconds": 4.5,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t04.50s_f0270.png"
+    },
+    {
+      "frame_index": 285,
+      "time_seconds": 4.75,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t04.75s_f0285.png"
+    },
+    {
+      "frame_index": 300,
+      "time_seconds": 5.0,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t05.00s_f0300.png"
+    },
+    {
+      "frame_index": 315,
+      "time_seconds": 5.25,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t05.25s_f0315.png"
+    },
+    {
+      "frame_index": 330,
+      "time_seconds": 5.5,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t05.50s_f0330.png"
+    },
+    {
+      "frame_index": 345,
+      "time_seconds": 5.75,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 15000.0,
+      "layers_cracked": 0,
+      "relative_frame_url": "video_frames/ce028/frame_t05.75s_f0345.png"
+    },
+    {
+      "frame_index": 360,
+      "time_seconds": 6.0,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t06.00s_f0360.png"
+    },
+    {
+      "frame_index": 375,
+      "time_seconds": 6.25,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t06.25s_f0375.png"
+    },
+    {
+      "frame_index": 390,
+      "time_seconds": 6.5,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t06.50s_f0390.png"
+    },
+    {
+      "frame_index": 405,
+      "time_seconds": 6.75,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t06.75s_f0405.png"
+    },
+    {
+      "frame_index": 420,
+      "time_seconds": 7.0,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t07.00s_f0420.png"
+    },
+    {
+      "frame_index": 435,
+      "time_seconds": 7.25,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t07.25s_f0435.png"
+    },
+    {
+      "frame_index": 450,
+      "time_seconds": 7.5,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t07.50s_f0450.png"
+    },
+    {
+      "frame_index": 465,
+      "time_seconds": 7.75,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t07.75s_f0465.png"
+    },
+    {
+      "frame_index": 480,
+      "time_seconds": 8.0,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t08.00s_f0480.png"
+    },
+    {
+      "frame_index": 495,
+      "time_seconds": 8.25,
+      "stage": "STAGE_1_CALIBRATION_STRIKE",
+      "mach_number": 0.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t08.25s_f0495.png"
+    },
+    {
+      "frame_index": 510,
+      "time_seconds": 8.5,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t08.50s_f0510.png"
+    },
+    {
+      "frame_index": 525,
+      "time_seconds": 8.75,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t08.75s_f0525.png"
+    },
+    {
+      "frame_index": 540,
+      "time_seconds": 9.0,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t09.00s_f0540.png"
+    },
+    {
+      "frame_index": 555,
+      "time_seconds": 9.25,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t09.25s_f0555.png"
+    },
+    {
+      "frame_index": 570,
+      "time_seconds": 9.5,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t09.50s_f0570.png"
+    },
+    {
+      "frame_index": 585,
+      "time_seconds": 9.75,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t09.75s_f0585.png"
+    },
+    {
+      "frame_index": 600,
+      "time_seconds": 10.0,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t10.00s_f0600.png"
+    },
+    {
+      "frame_index": 615,
+      "time_seconds": 10.25,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t10.25s_f0615.png"
+    },
+    {
+      "frame_index": 630,
+      "time_seconds": 10.5,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t10.50s_f0630.png"
+    },
+    {
+      "frame_index": 645,
+      "time_seconds": 10.75,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t10.75s_f0645.png"
+    },
+    {
+      "frame_index": 660,
+      "time_seconds": 11.0,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t11.00s_f0660.png"
+    },
+    {
+      "frame_index": 675,
+      "time_seconds": 11.25,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t11.25s_f0675.png"
+    },
+    {
+      "frame_index": 690,
+      "time_seconds": 11.5,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t11.50s_f0690.png"
+    },
+    {
+      "frame_index": 705,
+      "time_seconds": 11.75,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 12600.0,
+      "layers_cracked": 8,
+      "relative_frame_url": "video_frames/ce028/frame_t11.75s_f0705.png"
+    },
+    {
+      "frame_index": 720,
+      "time_seconds": 12.0,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t12.00s_f0720.png"
+    },
+    {
+      "frame_index": 735,
+      "time_seconds": 12.25,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t12.25s_f0735.png"
+    },
+    {
+      "frame_index": 750,
+      "time_seconds": 12.5,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t12.50s_f0750.png"
+    },
+    {
+      "frame_index": 765,
+      "time_seconds": 12.75,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t12.75s_f0765.png"
+    },
+    {
+      "frame_index": 780,
+      "time_seconds": 13.0,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t13.00s_f0780.png"
+    },
+    {
+      "frame_index": 795,
+      "time_seconds": 13.25,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t13.25s_f0795.png"
+    },
+    {
+      "frame_index": 810,
+      "time_seconds": 13.5,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t13.50s_f0810.png"
+    },
+    {
+      "frame_index": 825,
+      "time_seconds": 13.75,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t13.75s_f0825.png"
+    },
+    {
+      "frame_index": 840,
+      "time_seconds": 14.0,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t14.00s_f0840.png"
+    },
+    {
+      "frame_index": 855,
+      "time_seconds": 14.25,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t14.25s_f0855.png"
+    },
+    {
+      "frame_index": 870,
+      "time_seconds": 14.5,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t14.50s_f0870.png"
+    },
+    {
+      "frame_index": 885,
+      "time_seconds": 14.75,
+      "stage": "STAGE_2_OVERCLOCKED_PENETRATION",
+      "mach_number": 1.9,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t14.75s_f0885.png"
+    },
+    {
+      "frame_index": 900,
+      "time_seconds": 15.0,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 1.9,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t15.00s_f0900.png"
+    },
+    {
+      "frame_index": 915,
+      "time_seconds": 15.25,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 2.06,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t15.25s_f0915.png"
+    },
+    {
+      "frame_index": 930,
+      "time_seconds": 15.5,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 2.22,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t15.50s_f0930.png"
+    },
+    {
+      "frame_index": 945,
+      "time_seconds": 15.75,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 2.39,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t15.75s_f0945.png"
+    },
+    {
+      "frame_index": 960,
+      "time_seconds": 16.0,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 2.55,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t16.00s_f0960.png"
+    },
+    {
+      "frame_index": 975,
+      "time_seconds": 16.25,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 2.71,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t16.25s_f0975.png"
+    },
+    {
+      "frame_index": 990,
+      "time_seconds": 16.5,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 2.88,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t16.50s_f0990.png"
+    },
+    {
+      "frame_index": 1005,
+      "time_seconds": 16.75,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 3.04,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t16.75s_f1005.png"
+    },
+    {
+      "frame_index": 1020,
+      "time_seconds": 17.0,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 3.2,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t17.00s_f1020.png"
+    },
+    {
+      "frame_index": 1035,
+      "time_seconds": 17.25,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 3.36,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t17.25s_f1035.png"
+    },
+    {
+      "frame_index": 1050,
+      "time_seconds": 17.5,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 3.52,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t17.50s_f1050.png"
+    },
+    {
+      "frame_index": 1065,
+      "time_seconds": 17.75,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 3.69,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t17.75s_f1065.png"
+    },
+    {
+      "frame_index": 1080,
+      "time_seconds": 18.0,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 3.85,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t18.00s_f1080.png"
+    },
+    {
+      "frame_index": 1095,
+      "time_seconds": 18.25,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 4.01,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t18.25s_f1095.png"
+    },
+    {
+      "frame_index": 1110,
+      "time_seconds": 18.5,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 4.17,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t18.50s_f1110.png"
+    },
+    {
+      "frame_index": 1125,
+      "time_seconds": 18.75,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 4.34,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t18.75s_f1125.png"
+    },
+    {
+      "frame_index": 1140,
+      "time_seconds": 19.0,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 4.5,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t19.00s_f1140.png"
+    },
+    {
+      "frame_index": 1155,
+      "time_seconds": 19.25,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 4.66,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t19.25s_f1155.png"
+    },
+    {
+      "frame_index": 1170,
+      "time_seconds": 19.5,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 4.82,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t19.50s_f1170.png"
+    },
+    {
+      "frame_index": 1185,
+      "time_seconds": 19.75,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 4.99,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t19.75s_f1185.png"
+    },
+    {
+      "frame_index": 1200,
+      "time_seconds": 20.0,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 5.15,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t20.00s_f1200.png"
+    },
+    {
+      "frame_index": 1215,
+      "time_seconds": 20.25,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 5.31,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t20.25s_f1215.png"
+    },
+    {
+      "frame_index": 1230,
+      "time_seconds": 20.5,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 5.47,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t20.50s_f1230.png"
+    },
+    {
+      "frame_index": 1245,
+      "time_seconds": 20.75,
+      "stage": "STAGE_3_HYPERDRIVE_ACCELERATION",
+      "mach_number": 5.64,
+      "target_hp": 6800.0,
+      "layers_cracked": 28,
+      "relative_frame_url": "video_frames/ce028/frame_t20.75s_f1245.png"
+    },
+    {
+      "frame_index": 1260,
+      "time_seconds": 21.0,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t21.00s_f1260.png"
+    },
+    {
+      "frame_index": 1275,
+      "time_seconds": 21.25,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t21.25s_f1275.png"
+    },
+    {
+      "frame_index": 1290,
+      "time_seconds": 21.5,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t21.50s_f1290.png"
+    },
+    {
+      "frame_index": 1305,
+      "time_seconds": 21.75,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t21.75s_f1305.png"
+    },
+    {
+      "frame_index": 1320,
+      "time_seconds": 22.0,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t22.00s_f1320.png"
+    },
+    {
+      "frame_index": 1335,
+      "time_seconds": 22.25,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t22.25s_f1335.png"
+    },
+    {
+      "frame_index": 1350,
+      "time_seconds": 22.5,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t22.50s_f1350.png"
+    },
+    {
+      "frame_index": 1365,
+      "time_seconds": 22.75,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t22.75s_f1365.png"
+    },
+    {
+      "frame_index": 1380,
+      "time_seconds": 23.0,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t23.00s_f1380.png"
+    },
+    {
+      "frame_index": 1395,
+      "time_seconds": 23.25,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t23.25s_f1395.png"
+    },
+    {
+      "frame_index": 1410,
+      "time_seconds": 23.5,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t23.50s_f1410.png"
+    },
+    {
+      "frame_index": 1425,
+      "time_seconds": 23.75,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t23.75s_f1425.png"
+    },
+    {
+      "frame_index": 1440,
+      "time_seconds": 24.0,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t24.00s_f1440.png"
+    },
+    {
+      "frame_index": 1455,
+      "time_seconds": 24.25,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t24.25s_f1455.png"
+    },
+    {
+      "frame_index": 1470,
+      "time_seconds": 24.5,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t24.50s_f1470.png"
+    },
+    {
+      "frame_index": 1485,
+      "time_seconds": 24.75,
+      "stage": "STAGE_3_CATACLYSMIC_BREACH_SHATTER",
+      "mach_number": 5.8,
+      "target_hp": 0.0,
+      "layers_cracked": 50,
+      "relative_frame_url": "video_frames/ce028/frame_t24.75s_f1485.png"
+    }
+  ]
+}

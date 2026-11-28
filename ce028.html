@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vector Crash CE028 — The Magnetic Railgun Gauntlet Review Suite</title>
+  <style>
+    :root {
+      --bg: #0B0E14;
+      --card-bg: #141923;
+      --border: #232B3B;
+      --accent-cyan: #00D9FF;
+      --accent-magenta: #FF1493;
+      --accent-gold: #FFD700;
+      --accent-lime: #00FF66;
+      --text: #E2E8F0;
+      --text-muted: #94A3B8;
+    }
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 1.5rem;
+    }
+    .container { max-width: 1200px; margin: 0 auto; }
+    header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    h1 { font-size: 1.8rem; font-weight: 800; color: #fff; }
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.6rem;
+      border-radius: 9999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      background: rgba(0, 217, 255, 0.15);
+      color: var(--accent-cyan);
+      border: 1px solid var(--accent-cyan);
+    }
+    .badge-pass {
+      background: rgba(0, 255, 102, 0.15);
+      color: var(--accent-lime);
+      border-color: var(--accent-lime);
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.25rem; }
+    .video-container {
+      background: #000;
+      border-radius: 6px;
+      overflow: hidden;
+      aspect-ratio: 9/16;
+      max-height: 580px;
+      margin: 0 auto;
+      border: 1px solid var(--border);
+    }
+    video { width: 100%; height: 100%; object-fit: contain; }
+    .preview-img {
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+    .dl-btn {
+      display: inline-block;
+      background: #1E293B;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      transition: background 0.2s, border-color 0.2s;
+    }
+    .dl-btn:hover {
+      background: #2D3748;
+      border-color: var(--accent-cyan);
+    }
+    .metric-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.4rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      font-size: 0.9rem;
+    }
+    .metric-label { color: var(--text-muted); }
+    .metric-val { font-weight: 600; color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.4rem;">
+          <span class="badge">EPISODE CE028</span>
+          <span class="badge badge-pass">QA SCORE: 95.0 / 100</span>
+          <span class="badge" style="border-color:var(--accent-gold); color:var(--accent-gold);">50-LAYER GLASS SHATTER</span>
+        </div>
+        <h1>The Magnetic Railgun Gauntlet</h1>
+        <p style="color:var(--text-muted); margin-top:0.25rem;">Can 5 Induction Coils Shatter a 50-Layer Tempered Glass Fortress?!</p>
+      </div>
+      <div>
+        <a class="dl-btn" href="index.html">⬅️ Back to Main QA Portal</a>
+      </div>
+    </header>
+
+    <!-- SECTION 1: DIRECT VIDEO ACCESS -->
+    <div class="card">
+      <div class="card-title">💥 Direct Video Evaluation (Zero Gating, Zero JS Required)</div>
+      <div class="grid-2">
+        <div>
+          <h3 style="margin-bottom:0.5rem; color:#fff;">Compressed Review Video (540&times;960)</h3>
+          <div class="video-container">
+            <video controls preload="metadata" poster="contact_sheets/CE028_Contact_Sheet_Part_1_t00.0s-02.8s.png">
+              <source src="deliverables/CE028_review_540x960.mp4" type="video/mp4">
+            </video>
+          </div>
+          <a class="dl-btn" href="deliverables/CE028_review_540x960.mp4" download>📥 Download 540&times;960 Review MP4 (1.75 MB)</a>
+        </div>
+        <div>
+          <h3 style="margin-bottom:0.5rem; color:#fff;">Production Master Video (1080&times;1920 @ 60 FPS)</h3>
+          <div class="metric-row"><span class="metric-label">Resolution</span><span class="metric-val">1080 &times; 1920 (9:16 Portrait)</span></div>
+          <div class="metric-row"><span class="metric-label">Frame Rate</span><span class="metric-val">60.00 FPS Hardware NVENC</span></div>
+          <div class="metric-row"><span class="metric-label">Target Duration</span><span class="metric-val">25.0 seconds</span></div>
+          <div class="metric-row"><span class="metric-label">Master File Size</span><span class="metric-val">18.29 MB</span></div>
+          <div class="metric-row"><span class="metric-label">Video SHA-256</span><span class="metric-val" style="font-family:monospace; font-size:0.75rem;">606f8684719df89bbe34066ec6e29f8f55dd2feec2078d814485e7702c27eeb7</span></div>
+          <div class="metric-row"><span class="metric-label">Entertainment Score</span><span class="metric-val" style="color:var(--accent-lime); font-size:1.1rem; font-weight:800;">95.0 / 100</span></div>
+          <div class="metric-row"><span class="metric-label">Kinetic Climax</span><span class="metric-val" style="color:var(--accent-gold);">50/50 Layers Shattered at t=21.0s (Mach 5.8)</span></div>
+          <a class="dl-btn" href="deliverables/CE028_master_1080x1920.mp4" download style="margin-top:1.2rem;">📥 Direct Download 1080&times;1920 Master MP4</a>
+          <a class="dl-btn" href="https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/deliverables/CE028_master_1080x1920.mp4" target="_blank">🌐 Raw GitHub CDN Fallback URL</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 2: CHRONOLOGICAL CONTACT SHEETS -->
+    <div class="card">
+      <div class="card-title">🖼️ Chronological Contact Sheets (12 Frames Each, 0.25s Intervals)</div>
+      <div class="grid-2">
+
+        <div>
+          <h4>Part 1: t=00.0s - 02.8s</h4>
+          <a href="contact_sheets/CE028_Contact_Sheet_Part_1_t00.0s-02.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE028_Contact_Sheet_Part_1_t00.0s-02.8s.png" alt="Contact Sheet Part 1">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE028_Contact_Sheet_Part_1_t00.0s-02.8s.png" download>📥 Full-Res Sheet 1</a>
+        </div>
+        <div>
+          <h4>Part 2: t=03.0s - 05.8s</h4>
+          <a href="contact_sheets/CE028_Contact_Sheet_Part_2_t03.0s-05.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE028_Contact_Sheet_Part_2_t03.0s-05.8s.png" alt="Contact Sheet Part 2">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE028_Contact_Sheet_Part_2_t03.0s-05.8s.png" download>📥 Full-Res Sheet 2</a>
+        </div>
+        <div>
+          <h4>Part 3: t=06.0s - 08.8s</h4>
+          <a href="contact_sheets/CE028_Contact_Sheet_Part_3_t06.0s-08.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE028_Contact_Sheet_Part_3_t06.0s-08.8s.png" alt="Contact Sheet Part 3">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE028_Contact_Sheet_Part_3_t06.0s-08.8s.png" download>📥 Full-Res Sheet 3</a>
+        </div>
+        <div>
+          <h4>Part 4: t=09.0s - 11.8s</h4>
+          <a href="contact_sheets/CE028_Contact_Sheet_Part_4_t09.0s-11.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE028_Contact_Sheet_Part_4_t09.0s-11.8s.png" alt="Contact Sheet Part 4">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE028_Contact_Sheet_Part_4_t09.0s-11.8s.png" download>📥 Full-Res Sheet 4</a>
+        </div>
+        <div>
+          <h4>Part 5: t=12.0s - 14.8s</h4>
+          <a href="contact_sheets/CE028_Contact_Sheet_Part_5_t12.0s-14.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE028_Contact_Sheet_Part_5_t12.0s-14.8s.png" alt="Contact Sheet Part 5">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE028_Contact_Sheet_Part_5_t12.0s-14.8s.png" download>📥 Full-Res Sheet 5</a>
+        </div>
+        <div>
+          <h4>Part 6: t=15.0s - 17.8s</h4>
+          <a href="contact_sheets/CE028_Contact_Sheet_Part_6_t15.0s-17.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE028_Contact_Sheet_Part_6_t15.0s-17.8s.png" alt="Contact Sheet Part 6">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE028_Contact_Sheet_Part_6_t15.0s-17.8s.png" download>📥 Full-Res Sheet 6</a>
+        </div>
+        <div>
+          <h4>Part 7: t=18.0s - 20.8s</h4>
+          <a href="contact_sheets/CE028_Contact_Sheet_Part_7_t18.0s-20.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE028_Contact_Sheet_Part_7_t18.0s-20.8s.png" alt="Contact Sheet Part 7">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE028_Contact_Sheet_Part_7_t18.0s-20.8s.png" download>📥 Full-Res Sheet 7</a>
+        </div>
+        <div>
+          <h4>Part 8: t=21.0s - 23.8s</h4>
+          <a href="contact_sheets/CE028_Contact_Sheet_Part_8_t21.0s-23.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE028_Contact_Sheet_Part_8_t21.0s-23.8s.png" alt="Contact Sheet Part 8">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE028_Contact_Sheet_Part_8_t21.0s-23.8s.png" download>📥 Full-Res Sheet 8</a>
+        </div>
+        <div>
+          <h4>Part 9: t=24.0s - 24.8s</h4>
+          <a href="contact_sheets/CE028_Contact_Sheet_Part_9_t24.0s-24.8s.png" target="_blank">
+            <img class="preview-img" src="contact_sheets/CE028_Contact_Sheet_Part_9_t24.0s-24.8s.png" alt="Contact Sheet Part 9">
+          </a>
+          <a class="dl-btn" href="contact_sheets/CE028_Contact_Sheet_Part_9_t24.0s-24.8s.png" download>📥 Full-Res Sheet 9</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 3: AUDIO SPECTROMETRY -->
+    <div class="card">
+      <div class="card-title">🔊 Audio Waveform & Spectrometry Analysis</div>
+      <div class="grid-2">
+        <div>
+          <h4>Waveform Dynamics & Impact Transients</h4>
+          <img class="preview-img" src="audio/ce028/ce028_audio_waveform.png" alt="Waveform">
+          <a class="dl-btn" href="audio/ce028/CE028_Audio_Track.mp3" download>🎵 Download MP3 Audio Track</a>
+        </div>
+        <div>
+          <h4>Spectrogram (0 – 16 kHz)</h4>
+          <img class="preview-img" src="audio/ce028/ce028_audio_spectrogram.png" alt="Spectrogram">
+          <a class="dl-btn" href="audio/ce028/CE028_Audio_Track.wav" download>🎵 Download 16-Bit WAV Audio Track</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 4: MACHINE-READABLE MANIFEST -->
+    <div class="card">
+      <div class="card-title">📊 Machine-Readable Reports for External Reviewers</div>
+      <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+        <a class="dl-btn" href="motion_reports/ce028_motion_analysis.json" target="_blank">📄 ce028_motion_analysis.json</a>
+        <a class="dl-btn" href="manifest.json" target="_blank">📄 Master manifest.json</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
