@@ -1,0 +1,110 @@
+{
+  "production_code": "PROD3D_001",
+  "milestone": "Phase IX-B Milestone 1 (Concrete Recovery)",
+  "source_master_mp4": "D_B_Continuous_Concrete_Animation_1080x1920.mp4",
+  "source_master_sha256": "9a7e39f04b57b1e2b33c7af1581e484c838270cd653cb9b19bc2f2d4ea9413b8",
+  "specifications": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "duration_seconds": 11.0,
+    "total_frames": 330,
+    "render_engine": "Blender 5.3 Cycles OptiX (RTX 5080)",
+    "color_management": "AgX - Medium High Contrast"
+  },
+  "material_specimen": {
+    "name": "Structural Concrete C45 (Eurocode EN 206)",
+    "geometry": "300mm x 300mm x 300mm Cube",
+    "initial_volume_m3": 0.027,
+    "initial_volume_liters": 27.0,
+    "density_kg_m3": 2420,
+    "mass_kg": 65.34,
+    "failure_load_tf": 413.0,
+    "failure_load_mn": 4.05,
+    "compressive_strength_mpa": 45.0
+  },
+  "physical_verification_gates": {
+    "volume_conservation": {
+      "initial_m3": 0.027,
+      "fractured_aggregate_sum_m3": 0.027,
+      "conservation_error_percentage": 0.0,
+      "status": "PASSED"
+    },
+    "boundary_containment": {
+      "upper_platen_containment": "100% of fragments remain strictly below platen bottom face at all frames",
+      "lower_anvil_containment": "Zero penetration of lower anvil foundation (all fragments rest Z >= 0.72m)",
+      "debris_above_platen_detected": false,
+      "status": "PASSED"
+    },
+    "audio_sync": {
+      "rupture_frame": 104,
+      "rupture_video_time_sec": 3.467,
+      "audio_transient_peak_sec": 3.467,
+      "sync_error_ms": 0.0,
+      "true_peak_dbfs": -1.5,
+      "clipped_samples": 0,
+      "status": "PASSED"
+    }
+  },
+  "critical_timeline_events": [
+    {
+      "frame": 1,
+      "sec": 0.0,
+      "force_tf": 0,
+      "event": "Hydraulic ram approaches from Z=1.14m"
+    },
+    {
+      "frame": 24,
+      "sec": 0.8,
+      "force_tf": 50,
+      "event": "Platen kisses top face of specimen at Z=1.02m"
+    },
+    {
+      "frame": 85,
+      "sec": 2.83,
+      "force_tf": 350,
+      "event": "High-tonnage elastic loading; 2mm compliance"
+    },
+    {
+      "frame": 103,
+      "sec": 3.43,
+      "force_tf": 413,
+      "event": "Surface microcracking and localized spall flakes"
+    },
+    {
+      "frame": 104,
+      "sec": 3.47,
+      "force_tf": 413,
+      "event": "CATASTROPHIC ASYMMETRIC SHEAR RUPTURE"
+    },
+    {
+      "frame": 135,
+      "sec": 4.5,
+      "force_tf": 320,
+      "event": "Kinetic debris ejection; ballistic dispersion"
+    },
+    {
+      "frame": 210,
+      "sec": 7.0,
+      "force_tf": 210,
+      "event": "Primary slabs collide and slide across anvil"
+    },
+    {
+      "frame": 260,
+      "sec": 8.67,
+      "force_tf": 160,
+      "event": "Stroke arrested on compacted residual core at Z=0.94m"
+    },
+    {
+      "frame": 285,
+      "sec": 9.5,
+      "force_tf": 120,
+      "event": "Hydraulic pressure release; platen dwell"
+    },
+    {
+      "frame": 330,
+      "sec": 11.0,
+      "force_tf": 0,
+      "event": "Platen retracts 25mm to Z=0.965m revealing resting rubble field"
+    }
+  ]
+}

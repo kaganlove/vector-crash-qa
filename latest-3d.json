@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1.0",
   "category": "3D_PREMIUM_BLENDER_SERIES",
-  "generated_at": "2026-11-29T05:45:50.897750Z",
+  "generated_at": "2026-11-29T07:41:29.114012Z",
   "production_code": "PROD3D_001",
   "title": "The 1,000-Ton Hydraulic Press: Can Anything Survive? (Phase VIII)",
   "engine": "Blender Cycles OptiX Path Tracing (RTX 5080)",
@@ -32,19 +32,21 @@
   },
   "verification_hashes": {
     "full_episode_master_sha256": "d0c666f1aea073a0ee928a7c12a60a56d459df7b466d5a23b60ab53d56065210",
-    "concrete_animation_master_sha256": "b78af7078a3fa71d521557ae4a0814f7b70257500c215d6008c788dd95b3e13b"
+    "concrete_animation_master_sha256": "9a7e39f04b57b1e2b33c7af1581e484c838270cd653cb9b19bc2f2d4ea9413b8"
   },
   "audit_and_approval": {
     "automated_qa": {
-      "score": "13/13 REGRESSIONS PASSED",
+      "score": "13/13 TECHNICAL INTEGRITY PASSED",
       "status": "PASSED",
       "disclaimer": "Automated regression passes do not constitute independent visual or owner approval."
     },
     "independent_review": {
-      "status": "READY_FOR_CRITIQUE"
+      "provisional_score": 45.0,
+      "status": "REVISE_WITH_ACTION_ITEMS",
+      "findings": "Historical Phase VIII rejected (45/100). Phase IX-B Milestone 1 (Concrete Recovery) deployed for visual audit."
     },
     "owner_decision": {
-      "status": "PHASE_VIII_INTEGRATED"
+      "status": "MILESTONE_1_UNDER_EVALUATION"
     }
   },
   "ready_for_check_3d": true
