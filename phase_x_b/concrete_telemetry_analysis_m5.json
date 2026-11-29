@@ -1,0 +1,36 @@
+{
+  "schema_version": "5.2.0",
+  "phase": "PHASE_X_B_CONCRETE_CORRECTED",
+  "milestone": "MILESTONE_5_CORRECTED",
+  "material_name": "C45/55 Structural Concrete",
+  "engineering_standard": "Eurocode EN 206 / ASTM C39",
+  "specimen_geometry": {
+    "shape": "Solid Cube",
+    "dimensions_mm": {
+      "width": 300.0,
+      "depth": 300.0,
+      "height": 300.0
+    },
+    "volume_liters": 27.0,
+    "density_g_cm3": 2.4,
+    "mass_kg": 64.8,
+    "compressive_strength_mpa": 45.0
+  },
+  "energy_accounting": {
+    "stored_elastic_strain_energy_j": 759.4,
+    "fragment_kinetic_energy_j": 32.42,
+    "kinetic_energy_conversion_percent": 4.27,
+    "dissipated_energy_j": 726.98,
+    "dissipated_energy_percent": 95.73,
+    "mathematical_reconciliation": "Conversion = (32.42 J / 759.4 J) * 100 = 4.269% (rounds to 4.27%)"
+  },
+  "platen_contact_verification": {
+    "frame_103_platen_elevation_z_m": 1.018,
+    "frame_103_specimen_core_top_z_m": 1.018,
+    "frame_103_contact_gap_mm": 0.0,
+    "persistent_core_volume_liters": 11.93,
+    "persistent_core_volume_fraction_percent": 44.19,
+    "verification_status": "VERIFIED_ZERO_GAP"
+  },
+  "audience_facing_outcome": "C45 CONCRETE RUPTURED | 413 TF | CONJUGATE SHEAR CONE & SPALL"
+}

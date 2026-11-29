@@ -1,100 +1,108 @@
 {
-  "schema_version": "5.1.0",
-  "category": "3D_PREMIUM_BLENDER_SERIES",
-  "phase": "PHASE_X",
-  "milestone": "PHASE_X_MULTI_MATERIAL_ARCHITECTURE_EXPANSION",
-  "generated_at": "2026-11-29T19:05:20Z",
-  "production_code": "PROD3D_001",
-  "title": "The 1,000-Ton Hydraulic Press: Can Anything Survive? (Phase X Multi-Material Pilots)",
-  "engine": "Blender 5.3 Cycles OptiX Path Tracing (RTX 5080)",
-  "revision": "Phase X Multi-Material Architecture Expansion (Glass, Concrete, Titanium, Tungsten)",
-  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/index.html#phase-x-pilots",
-  "duration_seconds": 11.0,
-  "fps": 30,
-  "resolution": "1080x1920",
-  "frame_numbering_convention": "Standard 1-based (Frames 1 to 330)",
-  "rupture_event": {
-    "frame": 104,
-    "timestamp_sec": 3.4333,
-    "load_tf": 413.0,
-    "stress_mpa": 45.0
-  },
-  "urls": {
-    "master_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/m5/D_B_Continuous_Concrete_Animation_1080x1920.mp4",
-    "review_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/m5/D_B_Continuous_Concrete_Animation_review_540x960.mp4",
-    "audience_shorts_preview_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/m5/D_B_Concrete_Audience_Shorts_Preview_1080x1920.mp4",
-    "sheet_44panel_full_sequence": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m5/D_B_QA_44Panel_Full_Sequence_0.25s.png",
-    "sheet_16panel_opening_hook": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m5/D_B_QA_16Panel_Opening_Hook.png",
-    "sheet_16panel_rupture_sequence": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m5/D_B_QA_16Panel_Rupture_Sequence.png",
-    "sheet_16panel_secondary_crushing": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m5/D_B_QA_16Panel_Secondary_Crushing.png",
-    "sheet_16panel_settlement_retraction": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m5/D_B_QA_16Panel_Settlement_Retraction.png",
-    "sheet_16panel_side_elevation": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m5/D_B_QA_16Panel_Unobstructed_Side_Elevation.png",
-    "sheet_16panel_overhead_distribution": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m5/D_B_QA_16Panel_Overhead_Distribution.png",
-    "sheet_phase8_vs_m5_comparison": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m5/D_B_QA_PhaseVIII_vs_Milestone5_Comparison.png",
-    "hud_safezone_overlay": "https://kaganlove.github.io/vector-crash-qa/deliverables/m5/D_B_HUD_Preview_With_Shorts_UI_Overlay.png",
-    "hud_readability_preview": "https://kaganlove.github.io/vector-crash-qa/deliverables/m5/D_B_HUD_360x640_Readability_Preview.png",
-    "hero_frame_contact": "https://kaganlove.github.io/vector-crash-qa/deliverables/m5/Hero_Frame_0024_Initial_Contact.png",
-    "hero_frame_crack": "https://kaganlove.github.io/vector-crash-qa/deliverables/m5/Hero_Frame_0103_Precursor_Crack.png",
-    "hero_frame_rupture": "https://kaganlove.github.io/vector-crash-qa/deliverables/m5/Hero_Frame_0104_Rupture_Instant.png",
-    "hero_frame_crush": "https://kaganlove.github.io/vector-crash-qa/deliverables/m5/Hero_Frame_0250_Secondary_Crushing_Core.png",
-    "hero_frame_rubble": "https://kaganlove.github.io/vector-crash-qa/deliverables/m5/Hero_Frame_0330_Platen_Retracted_Inspection.png",
-    "audio_spectrogram": "https://kaganlove.github.io/vector-crash-qa/audio/m5/concrete_audio_spectrogram.png",
-    "audio_waveform": "https://kaganlove.github.io/vector-crash-qa/audio/m5/concrete_audio_waveform.png",
-    "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/deliverables/m5/concrete_telemetry_analysis_m5.json",
-    "governance_audit_matrix": "https://kaganlove.github.io/vector-crash-qa/deliverables/m5/D_F_Independent_Production_Audit_Report.png"
-  },
-  "verification_hashes": {
-    "master_mp4_sha256": "8bdce667ba63194850dee3ee8293242ab9aa59cf58bf20324f72406eb120e708",
-    "telemetry_json_sha256": "8d1b67f60937d1cc797ddc78b66d2896f5ed36e71d938763461883ec2e068976"
-  },
-  "audit_and_governance": {
-    "milestone_history": {
-      "phase_viii": "45/100 (REVISE WITH ACTION ITEMS)",
-      "milestone_1": "65/100 (REVISE CONCRETE MILESTONE FURTHER)",
-      "milestone_2": "74/100 (REQUIRES FURTHER REVISION)",
-      "milestone_3": "78/100 provisional (REQUIRES FURTHER REVISION)",
-      "milestone_4": "82/100 provisional (REQUIRES FURTHER REVISION)",
-      "milestone_5": "87/100 provisional (ARCHITECTURE ACCEPTED)",
-      "phase_x_pilots": "DEPLOYED FOR INDEPENDENT REVIEW"
+  "production_id": "PROD3D_001",
+  "phase": "PHASE_X_B",
+  "title": "The 1,000-Ton Hydraulic Press: Can Anything Survive? \u2014 Multi-Material Pilot Recovery & Scientific Refinement",
+  "independent_review_history": {
+    "phase_8": {
+      "score": 45,
+      "verdict": "REVISE"
     },
-    "internal_technical_checks": {
-      "overhead_camera": "PASSED (Machinery override reveals anvil rubble bed; mean=173.42, std=58.58)",
-      "com_bounds": "PASSED (100% of 128 fragments have COM_Z > Lowest_Vertex_Z)",
-      "finite_support": "PASSED (All primary slabs/spalls contained within 0.48m anvil radius; outer gravel on catch apron)",
-      "resting_velocities": "PASSED (All settled fragments report exact (0.0, 0.0, 0.0) m/s equilibrium)",
-      "strain_energy_budget": "PASSED (U=759.4J, Ek,trans=38.6J, Ek,rot=4.8J, total=43.4J / 5.72%; v_rms=1.576 m/s, v_mean=1.52 m/s)",
-      "material_timeline": "PASSED (All 9 checkpoints verified at exactly 27.00 L volume)",
-      "secondary_crush_contact": "PASSED (0.0mm air gap confirmed during solid secondary crushing F150-250)",
-      "mobile_hud_hierarchy": "PASSED (3-tier hierarchy: CONCRETE FAILED / 413 TF dominant / MODELED FAILURE LOAD)",
-      "concrete_telemetry_sync": "PASSED (Frame 103 contact gap=0.0mm; KE=32.42J / 4.27% of 759.4J; zero contradictions)",
-      "multi_material_pilots": "PASSED (Glass 48.2TF cleavage, Concrete 413TF shear cone, Titanium 1000TF plastic barreling, Tungsten 1000TF stall)",
-      "comparison_results_board": "PASSED (All 4 materials classified; mobile safe zones verified)"
+    "milestone_1": {
+      "score": 65,
+      "verdict": "REVISE"
     },
-    "release_gate": "Multi-material architecture expansion APPROVED. Material motion pilots deployed for visual audit."
-  },
-  "ready_for_check_3d": true,
-  "phase_x_pilots": {
-    "comparison_results_board_png": "https://kaganlove.github.io/vector-crash-qa/phase_x/D_E_PhaseX_Comparison_Results_Board_1080x1920.png",
-    "glass": {
-      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x/D_Pilot_Glass_Master_1080x1920.mp4",
-      "master_sha256": "ca5e2fcf8dbf591b9d9e34d2e5033fd14d08ea538e490d67dbeb5685cdc7d65d",
-      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x/D_Pilot_Glass_Review_540x960.mp4",
-      "contact_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x/D_Pilot_Glass_16Panel_Sequence.png",
-      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x/glass_telemetry_analysis.json"
+    "milestone_2": {
+      "score": 74,
+      "verdict": "REVISE"
     },
-    "titanium": {
-      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x/D_Pilot_Titanium_Master_1080x1920.mp4",
-      "master_sha256": "f3b4b97f1b934a9e2d7c47fb2609abdb74f7551fb4cea83f05d3c4101fe3c5ad",
-      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x/D_Pilot_Titanium_Review_540x960.mp4",
-      "contact_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x/D_Pilot_Titanium_16Panel_Sequence.png",
-      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x/titanium_telemetry_analysis.json"
+    "milestone_3": {
+      "score": 78,
+      "verdict": "REVISE_PROVISIONAL"
     },
-    "tungsten": {
-      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x/D_Pilot_Tungsten_Master_1080x1920.mp4",
-      "master_sha256": "3456c54dd4abc233335533133c7867db3e10db0eaea41243df8165e8a0a44b61",
-      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x/D_Pilot_Tungsten_Review_540x960.mp4",
-      "contact_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x/D_Pilot_Tungsten_16Panel_Sequence.png",
-      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x/tungsten_telemetry_analysis.json"
+    "milestone_4": {
+      "score": 82,
+      "verdict": "REVISE_PROVISIONAL"
+    },
+    "milestone_5": {
+      "score": 87,
+      "verdict": "ARCHITECTURE_ACCEPTED"
+    },
+    "phase_x": {
+      "score": 73,
+      "verdict": "REVISE_PILOTS_BEFORE_FLAGSHIP"
+    },
+    "phase_x_b_target": {
+      "target_score": 85,
+      "status": "SUBMITTED_FOR_INDEPENDENT_REVIEW"
     }
-  }
+  },
+  "flagship_assembly_gate_status": "GATED_PENDING_PILOT_APPROVAL",
+  "review_suite_url": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/index.html",
+  "comparison_results_board_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_E_PhaseXB_Comparison_Results_Board_1080x1920.png",
+  "comparison_results_board_mobile_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_E_PhaseXB_Results_Board_Mobile_360x640.png",
+  "materials": {
+    "borosilicate_glass": {
+      "material_id": "MAT_GLASS_01",
+      "common_name": "Borosilicate Optical Glass 3.3",
+      "specimen_shape": "300mm Cube (27.00 L, 60.21 kg, IOR 1.474)",
+      "modeled_force_tf": 48.2,
+      "outcome": "CATASTROPHIC BRITTLE CONCHOIDAL SHATTER",
+      "failure_status": "FAILED",
+      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Master_1080x1920.mp4",
+      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Review_540x960.mp4",
+      "contact_sheet_28panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_28Panel_Overview_025s.png",
+      "consecutive_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_16Panel_Consecutive_Rupture.png",
+      "opening_sequence_15panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_15Panel_Opening_Sequence.png",
+      "hero_frame_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Hero_Rupture_Frame_0076.png",
+      "final_reveal_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Final_Reveal_Frame_0210.png",
+      "audio_spectrogram_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Audio_Spectrogram.png",
+      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/glass_telemetry_analysis.json"
+    },
+    "titanium_ti6al4v": {
+      "material_id": "MAT_TITANIUM_01",
+      "common_name": "Titanium Alloy Ti-6Al-4V (Grade 5)",
+      "specimen_shape": "Disclosed Scaled Billet (\u00d8100mm x 200mm, 1.571 L, 6.96 kg)",
+      "initial_yield_force_tf": 704.7,
+      "peak_stroke_force_tf": 960.0,
+      "outcome": "PLASTIC BARRELING (NO RUPTURE \u2022 23.5mm PERMANENT SET)",
+      "failure_status": "NO_RUPTURE",
+      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Master_1080x1920.mp4",
+      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Review_540x960.mp4",
+      "contact_sheet_28panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_28Panel_Overview_025s.png",
+      "consecutive_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_16Panel_Consecutive_Yield.png",
+      "opening_sequence_15panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_15Panel_Opening_Sequence.png",
+      "hero_frame_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Hero_Yield_Frame_0050.png",
+      "final_reveal_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Final_Reveal_Frame_0210.png",
+      "audio_spectrogram_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Audio_Spectrogram.png",
+      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/titanium_telemetry_analysis.json"
+    },
+    "tungsten_carbide": {
+      "material_id": "MAT_TUNGSTEN_01",
+      "common_name": "Sintered Tungsten Carbide WC-Co (6-10%)",
+      "specimen_shape": "300mm Cube (27.00 L, 399.6 kg, E = 600 GPa)",
+      "modeled_force_tf": 1000.0,
+      "outcome": "NO VISIBLE FAILURE (MODELED PRESS LIMIT REACHED)",
+      "failure_status": "INTACT",
+      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Master_1080x1920.mp4",
+      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Review_540x960.mp4",
+      "contact_sheet_28panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_28Panel_Overview_025s.png",
+      "consecutive_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_16Panel_Consecutive_Stall.png",
+      "opening_sequence_15panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_15Panel_Opening_Sequence.png",
+      "hero_frame_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Hero_Stall_Frame_0100.png",
+      "final_reveal_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Final_Reveal_Frame_0210.png",
+      "audio_spectrogram_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Audio_Spectrogram.png",
+      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/tungsten_telemetry_analysis.json"
+    },
+    "structural_concrete_m5_reconciled": {
+      "material_id": "MAT_CONCRETE_01",
+      "common_name": "C45/55 Structural Concrete (Milestone 5 Reconciled)",
+      "stored_strain_energy_j": 759.4,
+      "kinetic_energy_j": 32.42,
+      "conversion_percent": 4.27,
+      "frame_103_gap_mm": 0.0,
+      "persistent_core_volume_liters": 11.93,
+      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/concrete_telemetry_analysis_m5.json"
+    }
+  },
+  "updated_at": "2026-11-29T13:30:00-06:00"
 }

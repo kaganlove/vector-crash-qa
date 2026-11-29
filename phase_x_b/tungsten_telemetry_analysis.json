@@ -1,0 +1,46 @@
+{
+  "schema_version": "5.2.0",
+  "phase": "PHASE_X_B",
+  "pilot_id": "PILOT_TUNGSTEN_001_XB",
+  "material_name": "Sintered Tungsten Carbide (WC-Co 6-10%)",
+  "engineering_standard": "ISO 513 / ASTM B777",
+  "response_category": "High-Stiffness Extreme Resistance",
+  "specimen_geometry": {
+    "shape": "Solid Cube",
+    "dimensions_mm": {
+      "width": 300.0,
+      "depth": 300.0,
+      "height": 300.0
+    },
+    "volume_liters": 27.0,
+    "density_g_cm3": 14.8,
+    "mass_kg": 399.6,
+    "youngs_modulus_gpa": 600.0,
+    "poissons_ratio": 0.22,
+    "compressive_strength_mpa": 4500.0
+  },
+  "modeled_machine_stall": {
+    "applied_load_tf": 1000.0,
+    "applied_load_mn": 9.81,
+    "nominal_stress_mpa": 109.0,
+    "stress_percentage_of_capacity": 2.42,
+    "elastic_shortening_mm": 0.17,
+    "hydraulic_system_state": "System Relief Valve Bypass Open (Modeled Press Limit Reached)",
+    "dwell_duration_frames": 40,
+    "visible_damage_occurred": false
+  },
+  "platen_kinematics": {
+    "approach_contact_frame": 30,
+    "contact_elevation_z_m": 1.02,
+    "contact_separation_under_1000tf_mm": 0.0,
+    "retraction_reveal_stroke_mm": 150.0,
+    "platen_final_z_m": 1.17
+  },
+  "audience_facing_outcome": "NO VISIBLE FAILURE | 1,000 TF | MODELED PRESS LIMIT REACHED",
+  "limitations_and_disclosures": [
+    "Under 1,000 TF applied load, nominal compressive stress on the 300mm cube is 109 MPa (only ~2.4% of WC-Co's 4,500 MPa compressive strength).",
+    "Specimen undergoes purely elastic shortening (~0.17 mm).",
+    "Hydraulic relief system dumps fluid back to reservoir without damaging the specimen.",
+    "Audience-facing outcome accurately states 'NO VISIBLE FAILURE / 1,000 TF / MODELED PRESS LIMIT REACHED' rather than claiming universal indestructibility."
+  ]
+}

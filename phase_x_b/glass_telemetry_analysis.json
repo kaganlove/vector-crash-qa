@@ -1,0 +1,80 @@
+{
+  "schema_version": "5.2.0",
+  "phase": "PHASE_X_B",
+  "pilot_id": "PILOT_GLASS_001_XB",
+  "material_name": "Borosilicate Optical Glass 3.3",
+  "engineering_standard": "ASTM C158 / ISO 3585",
+  "response_category": "Brittle Transparent Conchoidal Fracture",
+  "specimen_geometry": {
+    "shape": "Solid Cube",
+    "dimensions_mm": {
+      "width": 300.0,
+      "depth": 300.0,
+      "height": 300.0
+    },
+    "volume_liters": 27.0,
+    "density_g_cm3": 2.23,
+    "mass_kg": 60.21,
+    "youngs_modulus_gpa": 64.0,
+    "poissons_ratio": 0.2,
+    "optical_ior": 1.474
+  },
+  "modeled_rupture_event": {
+    "precursor_flaw_frame": 71,
+    "branching_crack_frames": [
+      73,
+      74,
+      75
+    ],
+    "catastrophic_rupture_frame": 76,
+    "timestamp_sec": 2.5,
+    "applied_force_tf": 48.2,
+    "nominal_stress_mpa": 5.25,
+    "stress_justification": "Illustrative surface Griffith flaw-governed tensile stress concentration trigger under unconfined platen contact",
+    "rupture_velocity_mps_range": [
+      1.5,
+      3.5
+    ],
+    "total_shards": 80,
+    "evaluated_shard_mesh_volume_liters": 27.0,
+    "volume_conservation_percent": 100.0,
+    "shard_size_distribution": {
+      "large_thick_boulders": {
+        "count": 8,
+        "unit_vol_l": 1.95,
+        "subtotal_l": 15.6
+      },
+      "medium_angular_blocks": {
+        "count": 24,
+        "unit_vol_l": 0.41,
+        "subtotal_l": 9.84
+      },
+      "fine_splinters": {
+        "count": 48,
+        "unit_vol_l": 0.0325,
+        "subtotal_l": 1.56
+      }
+    }
+  },
+  "finite_support_verification": {
+    "anvil_radius_m": 0.48,
+    "anvil_elevation_z_m": 0.72,
+    "debris_catch_apron_radius_m": 0.9,
+    "debris_catch_apron_elevation_z_m": 0.45,
+    "support_verified": true
+  },
+  "platen_kinematics": {
+    "approach_contact_frame": 30,
+    "contact_elevation_z_m": 1.02,
+    "contact_separation_at_f75_mm": 0.0,
+    "post_rupture_retraction_stroke_mm": 200.0,
+    "platen_final_z_m": 1.14
+  },
+  "audience_facing_outcome": "GLASS SHATTERED | 48.2 TF | BRITTLE CONCHOIDAL FRACTURE",
+  "limitations_and_disclosures": [
+    "Ideal unconfined bulk borosilicate compressive strength exceeds 500-1000 MPa.",
+    "Surface micro-flaws and unlubricated platen shear generate local tensile stresses triggering catastrophic fracture at lower nominal loads.",
+    "Illustrative simulation: modeled failure at 48.2 TF is an artist-directed surface flaw trigger, not a standard bulk property.",
+    "Evaluated rubble field strictly conserves 27.00 L (60.21 kg) across 80 thick 3D glass boulders and blocks on the finite anvil."
+  ]
+}

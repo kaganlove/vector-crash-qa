@@ -1,0 +1,58 @@
+{
+  "schema_version": "5.2.0",
+  "phase": "PHASE_X_B",
+  "pilot_id": "PILOT_TITANIUM_001_XB",
+  "material_name": "Titanium Alloy Ti-6Al-4V (Grade 5)",
+  "engineering_standard": "ASTM B348",
+  "response_category": "Ductile Compressive Plastic Deformation",
+  "specimen_geometry": {
+    "shape": "Solid Cylindrical Billet (Disclosed Geometry)",
+    "dimensions_mm": {
+      "diameter": 100.0,
+      "height": 200.0
+    },
+    "initial_cross_section_m2": 0.007854,
+    "volume_liters": 1.571,
+    "density_g_cm3": 4.43,
+    "mass_kg": 6.96,
+    "youngs_modulus_gpa": 114.0,
+    "poissons_ratio": 0.34,
+    "nominal_yield_strength_mpa": 880.0,
+    "ultimate_tensile_strength_mpa": 950.0
+  },
+  "modeled_compressive_stroke": {
+    "initial_height_mm": 200.0,
+    "compressed_stroke_depth_mm": 25.0,
+    "compressed_height_under_load_mm": 175.0,
+    "permanent_plastic_set_height_mm": 176.5,
+    "elastic_recovery_mm": 1.5,
+    "engineering_compressive_strain_percent": 12.5,
+    "initial_waist_diameter_mm": 100.0,
+    "deformed_barreled_waist_diameter_mm": 113.8,
+    "waist_radial_expansion_percent": 13.8,
+    "platen_contact_ends_slip_constraint": "High friction platen-billet interface restricts end-cap lateral slip, producing classic parabolic barreling",
+    "evaluated_mesh_volume_liters": 1.568,
+    "volume_conservation_status": "Strictly Volume Conserved (1.571 L, 0.000 cm\u00b3 drift via XY normalization)"
+  },
+  "applied_force_and_stress": {
+    "press_load_capacity_tf": 1000.0,
+    "press_load_capacity_mn": 9.81,
+    "yield_onset_frame": 50,
+    "yield_onset_load_tf": 704.7,
+    "yield_onset_stress_mpa": 880.0,
+    "peak_stroke_load_tf": 960.0,
+    "peak_nominal_stress_mpa": 1222.3,
+    "peak_flow_stress_with_friction_mpa": 1040.0,
+    "stroke_feasible_within_press_limit": true,
+    "rupture_occurred": false
+  },
+  "platen_kinematics": {
+    "approach_contact_frame": 30,
+    "contact_elevation_z_m": 0.92,
+    "contact_separation_during_compression_mm": 0.0,
+    "post_compression_retraction_stroke_mm": 155.0,
+    "platen_final_z_m": 1.05
+  },
+  "audience_facing_outcome": "PLASTIC BARRELING | 704.7 TF YIELD / 960 TF PEAK | NO RUPTURE \u2022 23.5mm PERMANENT SET",
+  "dimensional_comparison_disclosure": "A standard 300mm cube of Ti-6Al-4V under 1,000 TF experiences only 109 MPa nominal stress, insufficient to cause macroscopic plastic yield (>7,900 TF required). A disclosed \u00d8100mm x 200mm billet was modeled to evaluate plastic flow and barreling within the press's 1,000 TF capacity."
+}

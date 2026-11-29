@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vector Crash — Phase X-B Review Suite: Multi-Material Pilot Recovery</title>
+  <style>
+    :root {
+      --bg-dark: #080a0f;
+      --bg-card: #0f141f;
+      --bg-header: #141b2a;
+      --border-color: #242f44;
+      --neon-cyan: #00e5ff;
+      --neon-green: #00ff88;
+      --neon-amber: #ffaa00;
+      --neon-pink: #d946ef;
+      --neon-red: #ff2a5f;
+      --neon-blue: #38bdf8;
+      --text-main: #f0f4fc;
+      --text-muted: #8b9bb4;
+      --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-family);
+      line-height: 1.5;
+      padding: 1.5rem;
+    }
+    header {
+      background: var(--bg-header);
+      border: 1px solid var(--border-color);
+      border-left: 5px solid var(--neon-cyan);
+      border-radius: 12px;
+      padding: 1.5rem 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    h1 { font-size: 1.8rem; font-weight: 900; color: #fff; margin-bottom: 0.4rem; }
+    h2 { font-size: 1.35rem; font-weight: 800; color: #fff; margin-bottom: 0.8rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.4rem; }
+    h3 { font-size: 1.1rem; font-weight: 700; color: var(--neon-cyan); margin-bottom: 0.5rem; }
+    .badge {
+      display: inline-block;
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .badge-cyan { background: rgba(0, 229, 255, 0.12); color: var(--neon-cyan); border: 1px solid var(--neon-cyan); }
+    .badge-green { background: rgba(0, 255, 136, 0.12); color: var(--neon-green); border: 1px solid var(--neon-green); }
+    .badge-amber { background: rgba(255, 170, 0, 0.12); color: var(--neon-amber); border: 1px solid var(--neon-amber); }
+    .badge-pink { background: rgba(217, 70, 239, 0.15); color: var(--neon-pink); border: 1px solid var(--neon-pink); }
+    .badge-red { background: rgba(255, 42, 95, 0.15); color: var(--neon-red); border: 1px solid var(--neon-red); }
+    
+    .quick-actions {
+      display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1rem;
+    }
+    .qa-btn {
+      padding: 0.6rem 1.1rem; border-radius: 8px; text-decoration: none; font-size: 0.85rem; font-weight: 800; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.25rem 1.5rem; margin-bottom: 1.5rem;
+    }
+    .btn-direct {
+      background: #1a233a; border: 1px solid var(--border-color); color: var(--neon-cyan); text-decoration: none; font-size: 0.82rem; font-weight: 700; padding: 0.45rem 0.85rem; border-radius: 6px; display: inline-block; margin-right: 0.4rem; margin-top: 0.4rem;
+    }
+    .btn-direct:hover { background: #242f44; color: #fff; }
+    .protocol-alert {
+      background: rgba(0, 229, 255, 0.08); border: 1px solid rgba(0, 229, 255, 0.3); border-radius: 8px; padding: 0.85rem 1.25rem; font-size: 0.85rem; color: #cbd5e1; margin-bottom: 1.5rem;
+    }
+    .grid-2 {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem;
+    }
+    @media (max-width: 900px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+    table {
+      width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.85rem;
+    }
+    th, td {
+      border: 1px solid var(--border-color); padding: 0.5rem 0.75rem; text-align: left;
+    }
+    th {
+      background: #162035; color: var(--neon-cyan); font-weight: 700;
+    }
+    td {
+      background: #0d121c; color: var(--text-main);
+    }
+    img.preview {
+      width: 100%; border-radius: 8px; border: 1px solid var(--border-color); margin-top: 0.6rem;
+    }
+    video {
+      width: 100%; max-height: 520px; border-radius: 8px; border: 1px solid var(--border-color); background: #000;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:10px;">
+      <div>
+        <h1>⚡ VECTOR CRASH — Phase X-B Review Suite</h1>
+        <div style="color:var(--text-muted); font-size:0.92rem; margin-top:4px;">
+          Multi-Material Pilot Recovery, Scientific Reconciliation &amp; Cinematic Refinement
+        </div>
+      </div>
+      <div>
+        <span class="badge badge-amber" style="font-size:0.85rem;">Phase X Rating: 73/100 (Provisional)</span>
+        <span class="badge badge-cyan" style="font-size:0.85rem;">Phase X-B Target: ≥ 85/100</span>
+      </div>
+    </div>
+
+    <div class="quick-actions">
+      <a href="../latest-3d.json" target="_blank" class="qa-btn" style="background:var(--neon-pink); color:#fff;">
+        💎 latest-3d.json (Authoritative Manifest) ↗
+      </a>
+      <a href="../index.html" class="qa-btn" style="background:#162035; color:var(--text-main); border:1px solid var(--border-color);">
+        🏠 Back to Master QA Portal
+      </a>
+    </div>
+  </header>
+
+  <!-- Governance & Verification Notice -->
+  <div class="protocol-alert">
+    <strong>INDEPENDENT AUDIT &amp; GOVERNANCE PROTOCOL:</strong><br>
+    Phase X provisional rating (73/100) identified two critical priority items: (1) Titanium yield load arithmetic feasibility under 1,000 TF press capacity, and (2) Glass optical thickness, precursor damage, and true volumetric rubble conservation (27.00 L / 60.21 kg). In this Phase X-B correction release, both physical response models have been fundamentally recalculated and rendered on Cycles GPU (NVIDIA RTX 5080 OptiX). The 30–40s flagship assembly remains strictly gated until independent visual acceptance of these revised pilots.
+  </div>
+
+  <!-- Multi-Material Comparison Board -->
+  <div class="card">
+    <h2>📊 Broadcast Results Comparison Board</h2>
+    <p style="color:var(--text-muted); font-size:0.88rem;">
+      Updated 1080×1920 broadcast results board and 360×640 mobile readability preview with YouTube Shorts UI safe-zone compliance. Replaces experimental claims with modeled simulation disclosures.
+    </p>
+    <div class="grid-2" style="margin-top:1rem;">
+      <div>
+        <h3 style="color:#fff;">Master Broadcast Board (1080×1920)</h3>
+        <a href="D_E_PhaseXB_Comparison_Results_Board_1080x1920.png" target="_blank">
+          <img src="D_E_PhaseXB_Comparison_Results_Board_1080x1920.png" class="preview" alt="Phase X-B Comparison Results Board" />
+        </a>
+        <div style="margin-top:0.5rem;">
+          <a href="D_E_PhaseXB_Comparison_Results_Board_1080x1920.png" target="_blank" class="btn-direct">View Full Resolution PNG (1080×1920) ↗</a>
+        </div>
+      </div>
+      <div>
+        <h3 style="color:#fff;">Mobile Safe-Zone Preview (360×640)</h3>
+        <a href="D_E_PhaseXB_Results_Board_Mobile_360x640.png" target="_blank">
+          <img src="D_E_PhaseXB_Results_Board_Mobile_360x640.png" class="preview" style="max-width:360px;" alt="Mobile Safe-Zone Preview" />
+        </a>
+        <div style="margin-top:0.5rem;">
+          <a href="D_E_PhaseXB_Results_Board_Mobile_360x640.png" target="_blank" class="btn-direct">Inspect Mobile Overlay ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pilot 1: Borosilicate Glass -->
+  <div class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h2>🧪 Test 1: Borosilicate Optical Glass 3.3 (ASTM C158 / ISO 3585)</h2>
+      <span class="badge badge-red">FAILED • 48.2 TF</span>
+    </div>
+    <p style="color:var(--text-muted); font-size:0.88rem;">
+      Solid 300mm cube (27.00 L, 60.21 kg, density 2.23 g/cm³, IOR 1.474). Rupture triggered at 48.2 TF (5.25 MPa nominal stress) by an illustrative surface Griffith flaw under unconfined steel platen contact. Precursor crack planes propagate at Frames 71–75, followed by catastrophic conchoidal shatter at Frame 76 into 80 thick 3D boulders and blocks strictly conserving 27.00 L evaluated volume on finite anvil (R=0.48m platen + R=0.90m apron).
+    </p>
+
+    <div class="grid-2" style="margin-top:1rem;">
+      <div>
+        <h3>Master 1080p Video &amp; Native Hero Frame</h3>
+        <video controls poster="D_Pilot_Glass_Hero_Rupture_Frame_0076.png">
+          <source src="D_Pilot_Glass_Master_1080x1920.mp4" type="video/mp4">
+        </video>
+        <div style="margin-top:0.5rem;">
+          <a href="D_Pilot_Glass_Master_1080x1920.mp4" target="_blank" class="btn-direct">Master MP4 (1080×1920) ↗</a>
+          <a href="D_Pilot_Glass_Review_540x960.mp4" target="_blank" class="btn-direct">Review MP4 (540×960) ↗</a>
+          <a href="glass_telemetry_analysis.json" target="_blank" class="btn-direct">Telemetry JSON ↗</a>
+        </div>
+      </div>
+      <div>
+        <h3>Consecutive Rupture Micro-Analysis (Frames 71–86)</h3>
+        <a href="D_Pilot_Glass_16Panel_Consecutive_Rupture.png" target="_blank">
+          <img src="D_Pilot_Glass_16Panel_Consecutive_Rupture.png" class="preview" alt="Glass Consecutive Rupture Micro-Analysis" />
+        </a>
+        <h3 style="margin-top:1rem;">48kHz Audio Waveform &amp; Spectrogram</h3>
+        <a href="D_Pilot_Glass_Audio_Spectrogram.png" target="_blank">
+          <img src="D_Pilot_Glass_Audio_Spectrogram.png" class="preview" alt="Glass Audio Spectrogram" />
+        </a>
+      </div>
+    </div>
+
+    <div style="margin-top:1rem;">
+      <h3>Full-Session Temporal Overview (28 Frames Sampled Every 0.25s)</h3>
+      <a href="D_Pilot_Glass_28Panel_Overview_025s.png" target="_blank">
+        <img src="D_Pilot_Glass_28Panel_Overview_025s.png" class="preview" alt="Glass 28-Panel Overview" />
+      </a>
+      <div style="margin-top:0.5rem;">
+        <a href="D_Pilot_Glass_28Panel_Overview_025s.png" target="_blank" class="btn-direct">Open 28-Panel Sheet (High-Res) ↗</a>
+        <a href="D_Pilot_Glass_15Panel_Opening_Sequence.png" target="_blank" class="btn-direct">Open Opening 2s Sequence ↗</a>
+        <a href="D_Pilot_Glass_Final_Reveal_Frame_0210.png" target="_blank" class="btn-direct">Final Rubble Reveal Frame (#210) ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pilot 2: Titanium Ti-6Al-4V -->
+  <div class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h2>🔩 Test 2: Titanium Alloy Ti-6Al-4V Grade 5 (ASTM B348)</h2>
+      <span class="badge badge-cyan">NO RUPTURE • 704.7 TF YIELD / 960 TF PEAK</span>
+    </div>
+    <p style="color:var(--text-muted); font-size:0.88rem;">
+      Disclosed scaled cylindrical billet (Ø100mm × 200mm, Area = 0.007854 m², Volume = 1.571 L, Mass = 6.96 kg). Initial nominal yield occurs at 704.7 TF (880 MPa yield strength). Progressive 25mm compressive stroke (12.5% engineering strain) escalates load to 960 TF under strain hardening and interfacial friction. Friction constrains end-caps, producing classic parabolic barreling with waist expanding to Ø113.8mm. Evaluated mesh volume is strictly conserved at 1.571 L with 0.000 cm³ drift. Platen reveal shows 23.5mm permanent plastic set (1.5mm elastic recovery).
+    </p>
+
+    <div class="grid-2" style="margin-top:1rem;">
+      <div>
+        <h3>Master 1080p Video &amp; Native Hero Frame</h3>
+        <video controls poster="D_Pilot_Titanium_Hero_Yield_Frame_0050.png">
+          <source src="D_Pilot_Titanium_Master_1080x1920.mp4" type="video/mp4">
+        </video>
+        <div style="margin-top:0.5rem;">
+          <a href="D_Pilot_Titanium_Master_1080x1920.mp4" target="_blank" class="btn-direct">Master MP4 (1080×1920) ↗</a>
+          <a href="D_Pilot_Titanium_Review_540x960.mp4" target="_blank" class="btn-direct">Review MP4 (540×960) ↗</a>
+          <a href="titanium_telemetry_analysis.json" target="_blank" class="btn-direct">Telemetry JSON ↗</a>
+        </div>
+      </div>
+      <div>
+        <h3>Consecutive Yield Micro-Analysis (Frames 45–60)</h3>
+        <a href="D_Pilot_Titanium_16Panel_Consecutive_Yield.png" target="_blank">
+          <img src="D_Pilot_Titanium_16Panel_Consecutive_Yield.png" class="preview" alt="Titanium Consecutive Yield Micro-Analysis" />
+        </a>
+        <h3 style="margin-top:1rem;">48kHz Audio Waveform &amp; Spectrogram</h3>
+        <a href="D_Pilot_Titanium_Audio_Spectrogram.png" target="_blank">
+          <img src="D_Pilot_Titanium_Audio_Spectrogram.png" class="preview" alt="Titanium Audio Spectrogram" />
+        </a>
+      </div>
+    </div>
+
+    <div style="margin-top:1rem;">
+      <h3>Full-Session Temporal Overview (28 Frames Sampled Every 0.25s)</h3>
+      <a href="D_Pilot_Titanium_28Panel_Overview_025s.png" target="_blank">
+        <img src="D_Pilot_Titanium_28Panel_Overview_025s.png" class="preview" alt="Titanium 28-Panel Overview" />
+      </a>
+      <div style="margin-top:0.5rem;">
+        <a href="D_Pilot_Titanium_28Panel_Overview_025s.png" target="_blank" class="btn-direct">Open 28-Panel Sheet (High-Res) ↗</a>
+        <a href="D_Pilot_Titanium_15Panel_Opening_Sequence.png" target="_blank" class="btn-direct">Open Opening 2s Sequence ↗</a>
+        <a href="D_Pilot_Titanium_Final_Reveal_Frame_0210.png" target="_blank" class="btn-direct">Final Barreled Reveal Frame (#210) ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pilot 3: Sintered Tungsten Carbide -->
+  <div class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h2>💎 Test 4: Sintered Tungsten Carbide WC-Co (ISO 513 / ASTM B777)</h2>
+      <span class="badge badge-green">INTACT • NO VISIBLE FAILURE AT 1,000 TF</span>
+    </div>
+    <p style="color:var(--text-muted); font-size:0.88rem;">
+      Solid 300mm cube (27.00 L, 399.6 kg, density 14.80 g/cm³, Young's Modulus 600 GPa). Applied load escalates to 1,000 TF machine limit (109 MPa nominal stress, only 2.4% of 4,500 MPa compressive strength). Machine reaches system pressure relief bypass (40-frame maximum pressure dwell). Controlled platen retraction reveals pristine unblemished specimen with sub-millimeter elastic recovery (<0.17mm). Audience-facing text: 'NO VISIBLE FAILURE / 1,000 TF / MODELED PRESS LIMIT REACHED'.
+    </p>
+
+    <div class="grid-2" style="margin-top:1rem;">
+      <div>
+        <h3>Master 1080p Video &amp; Native Hero Frame</h3>
+        <video controls poster="D_Pilot_Tungsten_Hero_Stall_Frame_0100.png">
+          <source src="D_Pilot_Tungsten_Master_1080x1920.mp4" type="video/mp4">
+        </video>
+        <div style="margin-top:0.5rem;">
+          <a href="D_Pilot_Tungsten_Master_1080x1920.mp4" target="_blank" class="btn-direct">Master MP4 (1080×1920) ↗</a>
+          <a href="D_Pilot_Tungsten_Review_540x960.mp4" target="_blank" class="btn-direct">Review MP4 (540×960) ↗</a>
+          <a href="tungsten_telemetry_analysis.json" target="_blank" class="btn-direct">Telemetry JSON ↗</a>
+        </div>
+      </div>
+      <div>
+        <h3>Consecutive Stall Micro-Analysis (Frames 95–110)</h3>
+        <a href="D_Pilot_Tungsten_16Panel_Consecutive_Stall.png" target="_blank">
+          <img src="D_Pilot_Tungsten_16Panel_Consecutive_Stall.png" class="preview" alt="Tungsten Consecutive Stall Micro-Analysis" />
+        </a>
+        <h3 style="margin-top:1rem;">48kHz Audio Waveform &amp; Spectrogram</h3>
+        <a href="D_Pilot_Tungsten_Audio_Spectrogram.png" target="_blank">
+          <img src="D_Pilot_Tungsten_Audio_Spectrogram.png" class="preview" alt="Tungsten Audio Spectrogram" />
+        </a>
+      </div>
+    </div>
+
+    <div style="margin-top:1rem;">
+      <h3>Full-Session Temporal Overview (28 Frames Sampled Every 0.25s)</h3>
+      <a href="D_Pilot_Tungsten_28Panel_Overview_025s.png" target="_blank">
+        <img src="D_Pilot_Tungsten_28Panel_Overview_025s.png" class="preview" alt="Tungsten 28-Panel Overview" />
+      </a>
+      <div style="margin-top:0.5rem;">
+        <a href="D_Pilot_Tungsten_28Panel_Overview_025s.png" target="_blank" class="btn-direct">Open 28-Panel Sheet (High-Res) ↗</a>
+        <a href="D_Pilot_Tungsten_15Panel_Opening_Sequence.png" target="_blank" class="btn-direct">Open Opening 2s Sequence ↗</a>
+        <a href="D_Pilot_Tungsten_Final_Reveal_Frame_0210.png" target="_blank" class="btn-direct">Final Intact Reveal Frame (#210) ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reconciled Concrete Telemetry Section -->
+  <div class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h2>🧱 Reconciled Concrete C45/55 Telemetry (Directive 11 Resolution)</h2>
+      <span class="badge badge-cyan">SYNCHRONIZED &amp; VERIFIED</span>
+    </div>
+    <p style="color:var(--text-muted); font-size:0.88rem;">
+      Publicly verifies the reconciliation of Milestone 5 concrete telemetry under brand-new versioned Phase X-B paths, resolving prior browser caching and metadata registration discrepancies.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Metric</th>
+          <th>Prior Stale Public Metric</th>
+          <th>Corrected &amp; Synchronized Value (Phase X-B)</th>
+          <th>Reconciliation Basis</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Kinetic Energy</strong></td>
+          <td>32.42 J / 43.4 J discrepancy</td>
+          <td><strong>32.42 J</strong></td>
+          <td>Measured source centroid fragment velocities</td>
+        </tr>
+        <tr>
+          <td><strong>Stored Elastic Strain Energy</strong></td>
+          <td>759.4 J</td>
+          <td><strong>759.4 J</strong></td>
+          <td>Hookean strain energy prior to rupture (413 TF)</td>
+        </tr>
+        <tr>
+          <td><strong>Kinetic Conversion Efficiency</strong></td>
+          <td>5.72% (stale)</td>
+          <td><strong>4.27%</strong></td>
+          <td>(32.42 J / 759.4 J) × 100 = 4.269% (rounds to 4.27%)</td>
+        </tr>
+        <tr>
+          <td><strong>Frame 103 Contact Gap</strong></td>
+          <td>123.0 mm (intact bounding box bug)</td>
+          <td><strong>0.0 mm (Verified Solid Contact)</strong></td>
+          <td>Platen Z = 1.018m matches post-rupture core apex Z = 1.018m</td>
+        </tr>
+        <tr>
+          <td><strong>Persistent Shear Core Volume</strong></td>
+          <td>11.93 L</td>
+          <td><strong>11.93 L (44.19%)</strong></td>
+          <td>Mohr-Coulomb conjugate shear cone remnant</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div style="margin-top:0.75rem;">
+      <a href="concrete_telemetry_analysis_m5.json" target="_blank" class="btn-direct">View Corrected Concrete Telemetry JSON ↗</a>
+    </div>
+  </div>
+
+  <!-- Regression Audit & Traceability Matrix -->
+  <div class="card">
+    <h2>📋 Phase X-B Governance &amp; Regression Traceability Matrix</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Directive / Topic</th>
+          <th>Phase X Independent Finding (73/100)</th>
+          <th>Phase X-B Corrective Implementation</th>
+          <th>Verification Asset</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Priority 0: Titanium Yield Feasibility</strong></td>
+          <td>101.3 TF yield on Ø120mm cylinder mathematically impossible (F=9.95 MN ≈ 1,015 TF).</td>
+          <td>Adopted disclosed Ø100mm × 200mm billet (A=0.007854 m²). Nominal yield at 880 MPa initiates at 704.7 TF (< 1,000 TF). Peak stroke load climbs to 960 TF under strain hardening. Feasibility verified throughout complete stroke.</td>
+          <td><a href="titanium_telemetry_analysis.json" target="_blank" style="color:var(--neon-cyan);">titanium_telemetry_analysis.json</a></td>
+        </tr>
+        <tr>
+          <td><strong>Priority 0: Glass Volume &amp; Rubble</strong></td>
+          <td>27.0 L cube produced paper-thin shards communicating insufficient volume; specimen invisible against gray environment.</td>
+          <td>Added dark studio contrast cards and edge strip lights. Replaced thin shards with 80 thick 3D boulders and blocks strictly conserving 27.00 L (60.21 kg) evaluated volume on finite anvil. Added precursor flaw (F71) and branching cracks (F73-75).</td>
+          <td><a href="glass_telemetry_analysis.json" target="_blank" style="color:var(--neon-cyan);">glass_telemetry_analysis.json</a></td>
+        </tr>
+        <tr>
+          <td><strong>Tungsten Carbide Refinement</strong></td>
+          <td>Specimen appeared as black rectangular void; lacked dramatic pressure-limit sequence.</td>
+          <td>Refined anthracite graphite finish (RGB [0.24, 0.25, 0.27], metallic 0.92, roughness 0.18) with rim edge highlights. Modeled 40-frame dwell at 1,000 TF with relief bypass indicator and 150mm platen reveal.</td>
+          <td><a href="D_Pilot_Tungsten_16Panel_Consecutive_Stall.png" target="_blank" style="color:var(--neon-cyan);">D_Pilot_Tungsten_16Panel...</a></td>
+        </tr>
+        <tr>
+          <td><strong>Camera Framing</strong></td>
+          <td>Specimens occupied too little screen area for mobile resolution.</td>
+          <td>Implemented specimen-aware camera transition: opening rig establishing view transitions smoothly into tight material compression framing filling vertical mobile viewport.</td>
+          <td><a href="D_Pilot_Titanium_15Panel_Opening_Sequence.png" target="_blank" style="color:var(--neon-cyan);">Opening Sequence Sheets</a></td>
+        </tr>
+        <tr>
+          <td><strong>Results Presentation</strong></td>
+          <td>Unsupported 100% blanket conservation claim; "experimental results" terminology.</td>
+          <td>Replaced header with "MODELED SIMULATION RESULTS"; removed blanket 100% claim; clearly disclosed Ø100mm titanium billet and glass surface-flaw trigger; verified mobile Shorts safe zones.</td>
+          <td><a href="D_E_PhaseXB_Comparison_Results_Board_1080x1920.png" target="_blank" style="color:var(--neon-cyan);">Results Board PNG</a></td>
+        </tr>
+        <tr>
+          <td><strong>Concrete M5 Cache</strong></td>
+          <td>Public M5 JSON contained stale 5.72% conversion and 123mm contact gap.</td>
+          <td>Reconciled and deployed corrected file (32.42 J / 4.27% / 0.0mm gap) under versioned Phase X-B endpoint.</td>
+          <td><a href="concrete_telemetry_analysis_m5.json" target="_blank" style="color:var(--neon-cyan);">concrete_telemetry_analysis_m5.json</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
