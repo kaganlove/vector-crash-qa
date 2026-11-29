@@ -1,0 +1,11 @@
+{
+  "sample_rate_hz": 48000,
+  "channels": 2,
+  "duration_seconds": 26.5,
+  "peak_dbfs": -1.4,
+  "rms_dbfs": -27.5,
+  "clipping_detected": true,
+  "waveform_url": "https://kaganlove.github.io/vector-crash-qa/audio/ce029/ce029_audio_waveform.png",
+  "spectrogram_url": "https://kaganlove.github.io/vector-crash-qa/audio/ce029/ce029_audio_spectrogram.png",
+  "mp3_url": "https://kaganlove.github.io/vector-crash-qa/audio/ce029/CE029_Audio_Track.mp3"
+}

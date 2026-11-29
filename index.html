@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vector Crash — Remote 3D Video Inspection & QA Portal</title>
+  <title>Vector Crash — Master QA & Review Portal</title>
   <style>
     :root {
       --bg-dark: #080a0f;
@@ -13,9 +13,10 @@
       --neon-cyan: #00e5ff;
       --neon-green: #00ff88;
       --neon-amber: #ffaa00;
+      --neon-pink: #d946ef;
       --text-main: #f0f4fc;
       --text-muted: #8b9bb4;
-      --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -31,12 +32,10 @@
       border-left: 5px solid var(--neon-cyan);
       border-radius: 12px;
       padding: 1.5rem 2rem;
-      margin-bottom: 2rem;
+      margin-bottom: 1.5rem;
       box-shadow: 0 10px 30px rgba(0,0,0,0.5);
     }
     h1 { font-size: 1.8rem; font-weight: 900; color: #fff; margin-bottom: 0.4rem; }
-    .subtitle { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1rem; }
-    .badge-bar { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.5rem; }
     .badge {
       display: inline-block;
       padding: 0.35rem 0.75rem;
@@ -49,718 +48,313 @@
     .badge-cyan { background: rgba(0, 229, 255, 0.12); color: var(--neon-cyan); border: 1px solid var(--neon-cyan); }
     .badge-green { background: rgba(0, 255, 136, 0.12); color: var(--neon-green); border: 1px solid var(--neon-green); }
     .badge-amber { background: rgba(255, 170, 0, 0.12); color: var(--neon-amber); border: 1px solid var(--neon-amber); }
-
-    .nav-links {
-      margin-top: 1rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border-color);
-      font-size: 0.88rem;
+    .badge-pink { background: rgba(217, 70, 239, 0.15); color: var(--neon-pink); border: 1px solid var(--neon-pink); }
+    
+    .quick-actions {
+      display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1rem;
     }
-    .nav-links a {
-      color: var(--neon-cyan);
-      text-decoration: none;
-      font-weight: 700;
-      margin-right: 1.5rem;
-    }
-    .nav-links a:hover { text-decoration: underline; }
-
-    section { margin-bottom: 3.5rem; }
-    .section-title {
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: #fff;
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-      margin-bottom: 1.2rem;
-      padding-bottom: 0.5rem;
-      border-bottom: 2px solid var(--border-color);
-    }
-    .card-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-      gap: 1.5rem;
+    .qa-btn {
+      padding: 0.6rem 1.1rem; border-radius: 8px; text-decoration: none; font-size: 0.85rem; font-weight: 800; display: inline-flex; align-items: center; gap: 6px;
     }
     .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 12px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
+      background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.25rem 1.5rem;
     }
-    .card-media {
-      background: #000;
-      text-align: center;
-      padding: 0.5rem;
-      border-bottom: 1px solid var(--border-color);
-      max-height: 520px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .card-media img, .card-media video {
-      max-width: 100%;
-      max-height: 500px;
-      object-fit: contain;
-      border-radius: 6px;
-    }
-    .card-body {
-      padding: 1.25rem;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-    }
-    .card-title { font-size: 1.05rem; font-weight: 800; color: #fff; margin-bottom: 0.4rem; }
-    .card-desc { color: var(--text-muted); font-size: 0.85rem; line-height: 1.45; margin-bottom: 1rem; flex: 1; }
-    .meta-table { width: 100%; font-size: 0.78rem; border-collapse: collapse; margin-bottom: 1rem; }
-    .meta-table td { padding: 0.35rem 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.06); }
-    .meta-table td.label { color: var(--text-muted); width: 35%; font-weight: 600; }
-    .meta-table td.val { color: #fff; font-family: monospace; word-break: break-all; }
     .btn-direct {
-      display: inline-block;
-      text-align: center;
-      padding: 0.55rem 1rem;
-      background: rgba(0, 229, 255, 0.1);
-      color: var(--neon-cyan);
-      border: 1px solid var(--neon-cyan);
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 0.85rem;
+      background: #1a233a; border: 1px solid var(--border-color); color: var(--neon-cyan); text-decoration: none; font-size: 0.82rem; font-weight: 700; padding: 0.45rem 0.85rem; border-radius: 6px; display: inline-block;
     }
-    .btn-direct:hover { background: var(--neon-cyan); color: #000; }
-
-    .data-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.85rem;
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 8px;
-      overflow: hidden;
-      margin-top: 1rem;
+    .btn-direct:hover { background: #242f44; color: #fff; }
+    .protocol-alert {
+      background: rgba(255, 170, 0, 0.08); border: 1px solid rgba(255, 170, 0, 0.3); border-radius: 8px; padding: 0.85rem 1.25rem; font-size: 0.85rem; color: #ffca66; margin-bottom: 2rem;
     }
-    .data-table th {
-      background: var(--bg-header);
-      padding: 0.75rem 1rem;
-      text-align: left;
-      font-weight: 800;
-      color: var(--text-muted);
-      border-bottom: 1px solid var(--border-color);
+    .category-header {
+      display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--border-color); padding-bottom: 0.6rem; margin: 2rem 0 1.25rem 0;
     }
-    .data-table td {
-      padding: 0.75rem 1rem;
-      border-bottom: 1px solid var(--border-color);
-    }
-    .data-table tr:hover { background: rgba(255,255,255,0.02); }
+    .category-header h2 { font-size: 1.4rem; color: #fff; font-weight: 800; }
   </style>
 </head>
 <body>
-
   <header>
-    <h1>🎬 Vector Crash — Remote Video Inspection &amp; QA Portal</h1>
-    <div class="subtitle">
-      Automated Independent Reviewer System • Direct MP4 Downloads • Kinematics Analysis • Spectrometry • GitHub Pages Global CDN
+    <h1>⚡ VECTOR CRASH — Master QA &amp; Production Inspection Portal</h1>
+    <div style="color:var(--text-muted); font-size:0.92rem;">
+      Unified Remote Review Infrastructure for Autonomous 2D Procedural Simulations &amp; 3D Premium Blender Path Tracing.
     </div>
-    <div class="badge-bar">
-      <span class="badge badge-green">100% Zero-JS Server Rendered</span>
-      <span class="badge badge-cyan">Cycles OptiX • RTX 5080 (16GB)</span>
-      <span class="badge badge-cyan">AgX Color Management</span>
-      <span class="badge badge-green">Zero Bot Challenges</span>
-      <span class="badge badge-amber">Audio-Visual Sync Locked (0.0 ms)</span>
-    </div>
-    <div class="nav-links">
-      <a href="ce028.html" style="color:var(--neon-green); font-weight:900;">⚡ CE028 The Magnetic Railgun Gauntlet Review Suite ↗</a>
-      <a href="#video-access">🎥 Direct Video Access</a>
-      <a href="#contact-sheets">📋 Chronological Contact Sheets</a>
-      <a href="#audio-inspection">🔊 Audio Spectrometry</a>
-      <a href="#motion-analysis">📊 Kinematics &amp; Collision Report</a>
-      <a href="#primary-deliverables">📦 Primary Deliverables</a>
-      <a href="#previous-versions">⏪ Previous Versions</a>
-      <a href="manifest.json" target="_blank">📄 Master JSON Manifest ↗</a>
-      <a href="health.txt" target="_blank">🩺 Plain-Text Health ↗</a>
-      <a href="latest.jpg" target="_blank">🖼️ Latest Hero JPG ↗</a>
+
+    <!-- Live Quick Action Endpoints -->
+    <div class="quick-actions">
+      <a href="latest.json" target="_blank" class="qa-btn" style="background:var(--neon-cyan); color:#000;">
+        ⚡ latest.json (Newest 2D: CE034) ↗
+      </a>
+      <a href="latest-3d.json" target="_blank" class="qa-btn" style="background:var(--neon-pink); color:#fff;">
+        💎 latest-3d.json (Newest 3D: PROD3D_001) ↗
+      </a>
+      <a href="manifest.json" target="_blank" class="qa-btn" style="background:#162035; color:var(--text-main); border:1px solid var(--border-color);">
+        📄 Master manifest.json ↗
+      </a>
+      <a href="health.txt" target="_blank" class="qa-btn" style="background:#162035; color:var(--text-main); border:1px solid var(--border-color);">
+        🩺 health.txt ↗
+      </a>
     </div>
   </header>
 
-  <!-- LATEST PRODUCTION REVIEW BANNER: CE024 -->
-  <div style="background: linear-gradient(135deg, rgba(0, 242, 254, 0.15), rgba(255, 0, 127, 0.15)); border: 2px solid var(--neon-cyan); border-radius: 12px; padding: 1.5rem; margin-bottom: 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
-    <div>
-      <span class="badge badge-green" style="margin-bottom:0.5rem;">🔥 NEW TONIGHT LINEUP: CE024 REVIEW SUITE</span>
-      <h2 style="color:#fff; font-size:1.4rem; margin:0.3rem 0;">CE028: The Magnetic Railgun Gauntlet — Can 5 Coils Shatter 50-Layer Glass?!</h2>
-      <p style="color:var(--text-muted); font-size:0.9rem;">5 electromagnetic induction coils accelerate a 100kg tungsten core to Mach 5.8 before detonating a 50-layer tempered glass fortress at t=21.0s (QA: 95.0/100).</p>
-    </div>
-    <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
-      <a href="ce028.html" class="btn-direct" style="background:var(--neon-cyan); color:#000; padding:0.75rem 1.25rem; font-size:0.95rem;">🔍 Open Full CE024 Critique Suite &rarr;</a>
-      <a href="deliverables/CE028_master_1080x1920.mp4" class="btn-direct" download style="padding:0.75rem 1.25rem; font-size:0.95rem;">📥 Direct 1080p MP4</a>
-    </div>
+  <!-- Strict Governance Disclaimer -->
+  <div class="protocol-alert">
+    <strong>⚠️ AUDIT &amp; GOVERNANCE PROTOCOL:</strong> Passing automated QA test suites certifies computational file integrity and physical rule compliance only. Independent visual review (e.g. via ChatGPT reviewer) and explicit owner authorization are strictly required for public release approval.
   </div>
 
-  <!-- 1. DIRECT VIDEO ACCESS -->
-  <section id="video-access">
-    <div class="section-title">
-      <span>🎥</span>
-      <span>1. Direct Video Access (Native Production &amp; Compressed Review MP4s)</span>
+  <!-- SECTION 1: 2D PROCEDURAL EPISODES -->
+  <div class="category-header">
+    <h2>🎬 Category 1: 2D Procedural Physics Shorts (11 Cuts)</h2>
+    <span class="badge badge-cyan">AUTONOMOUS DISCOVERY</span>
+  </div>
+
+  
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <div style="display:flex; gap:0.5rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+              <span class="badge badge-green">SCHEDULED_FOR_RELEASE</span>
+              <span class="badge badge-cyan">QA AUDIT: 84.0/100</span>
+              <span class="badge" style="background:#1a233a; color:#8b9bb4;">1080x1920 @ 60 FPS</span>
+            </div>
+            <h3 style="margin:0.2rem 0; font-size:1.25rem; color:#fff;">Neon Territory War 2.0: 0 TILES = SUPERNOVA EXPLOSION! ⚡👑 #Shorts</h3>
+            <div style="color:var(--text-muted); font-size:0.85rem; margin-top:0.3rem;">
+              Duration: 26.0s &bull; Master: 39.09 MB &bull; Review: 3.16 MB
+            </div>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a href="ce034.html" class="btn-direct" style="background:var(--neon-cyan); color:#000;">🔍 Open CE034 Review Suite</a>
+            <a href="deliverables/CE034_master_1080x1920.mp4" class="btn-direct" download>📥 Master 1080p</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <div style="display:flex; gap:0.5rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+              <span class="badge badge-green">SCHEDULED_FOR_RELEASE</span>
+              <span class="badge badge-cyan">QA AUDIT: 84.0/100</span>
+              <span class="badge" style="background:#1a233a; color:#8b9bb4;">1080x1920 @ 60 FPS</span>
+            </div>
+            <h3 style="margin:0.2rem 0; font-size:1.25rem; color:#fff;">The Multiplier Avalanche: Can 1 Ball Trigger a 64-Sphere Cascading Avalanche?! 🎰💥 #Shorts</h3>
+            <div style="color:var(--text-muted); font-size:0.85rem; margin-top:0.3rem;">
+              Duration: 26.5s &bull; Master: 33.02 MB &bull; Review: 4.87 MB
+            </div>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a href="ce033.html" class="btn-direct" style="background:var(--neon-cyan); color:#000;">🔍 Open CE033 Review Suite</a>
+            <a href="deliverables/CE033_master_1080x1920.mp4" class="btn-direct" download>📥 Master 1080p</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <div style="display:flex; gap:0.5rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+              <span class="badge badge-green">SCHEDULED_FOR_RELEASE</span>
+              <span class="badge badge-cyan">QA AUDIT: 87.0/100</span>
+              <span class="badge" style="background:#1a233a; color:#8b9bb4;">1080x1920 @ 60 FPS</span>
+            </div>
+            <h3 style="margin:0.2rem 0; font-size:1.25rem; color:#fff;">The Shrinking Octagon Squeeze: 8 Enter, Who Escapes the Constriction?! ⚡💀 #Shorts</h3>
+            <div style="color:var(--text-muted); font-size:0.85rem; margin-top:0.3rem;">
+              Duration: 26.5s &bull; Master: 21.50 MB &bull; Review: 1.68 MB
+            </div>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a href="ce032.html" class="btn-direct" style="background:var(--neon-cyan); color:#000;">🔍 Open CE032 Review Suite</a>
+            <a href="deliverables/CE032_master_1080x1920.mp4" class="btn-direct" download>📥 Master 1080p</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <div style="display:flex; gap:0.5rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+              <span class="badge badge-green">SCHEDULED_FOR_RELEASE</span>
+              <span class="badge badge-cyan">QA AUDIT: 81.0/100</span>
+              <span class="badge" style="background:#1a233a; color:#8b9bb4;">1080x1920 @ 60 FPS</span>
+            </div>
+            <h3 style="margin:0.2rem 0; font-size:1.25rem; color:#fff;">The Hypersonic Speed Multiplier: Can 1 Ball Reach 1,024x Velocity?! ⚡💥 #Shorts</h3>
+            <div style="color:var(--text-muted); font-size:0.85rem; margin-top:0.3rem;">
+              Duration: 26.0s &bull; Master: 11.80 MB &bull; Review: 1.25 MB
+            </div>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a href="ce031.html" class="btn-direct" style="background:var(--neon-cyan); color:#000;">🔍 Open CE031 Review Suite</a>
+            <a href="deliverables/CE031_master_1080x1920.mp4" class="btn-direct" download>📥 Master 1080p</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <div style="display:flex; gap:0.5rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+              <span class="badge badge-amber">ARCHIVED_FOR_COMPARISON</span>
+              <span class="badge badge-cyan">QA AUDIT: 95.0/100</span>
+              <span class="badge" style="background:#1a233a; color:#8b9bb4;">1080x1920 @ 60 FPS</span>
+            </div>
+            <h3 style="margin:0.2rem 0; font-size:1.25rem; color:#fff;">The Hyper-Velocity Newton's Super-Cradle: Can Momentum Break Mach 5?! ⚡💥 #Shorts</h3>
+            <div style="color:var(--text-muted); font-size:0.85rem; margin-top:0.3rem;">
+              Duration: 25.0s &bull; Master: 19.89 MB &bull; Review: 4.27 MB
+            </div>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a href="ce030.html" class="btn-direct" style="background:var(--neon-cyan); color:#000;">🔍 Open CE030 Review Suite</a>
+            <a href="deliverables/CE030_master_1080x1920.mp4" class="btn-direct" download>📥 Master 1080p</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <div style="display:flex; gap:0.5rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+              <span class="badge badge-cyan">PUBLISHED_ON_YOUTUBE</span>
+              <span class="badge badge-cyan">QA AUDIT: 95.0/100</span>
+              <span class="badge" style="background:#1a233a; color:#8b9bb4;">1080x1920 @ 60 FPS</span>
+            </div>
+            <h3 style="margin:0.2rem 0; font-size:1.25rem; color:#fff;">The Mega-Domino Cascade: Can 50g Topple a 100-Ton Monolith?! 📐💥 #Shorts</h3>
+            <div style="color:var(--text-muted); font-size:0.85rem; margin-top:0.3rem;">
+              Duration: 26.5s &bull; Master: 25.71 MB &bull; Review: 8.46 MB
+            </div>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a href="ce029.html" class="btn-direct" style="background:var(--neon-cyan); color:#000;">🔍 Open CE029 Review Suite</a>
+            <a href="deliverables/CE029_master_1080x1920.mp4" class="btn-direct" download>📥 Master 1080p</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <div style="display:flex; gap:0.5rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+              <span class="badge badge-cyan">PUBLISHED_ON_YOUTUBE</span>
+              <span class="badge badge-cyan">QA AUDIT: 95.0/100</span>
+              <span class="badge" style="background:#1a233a; color:#8b9bb4;">1080x1920 @ 60 FPS</span>
+            </div>
+            <h3 style="margin:0.2rem 0; font-size:1.25rem; color:#fff;">The Magnetic Railgun Gauntlet: Can 5 Coils Shatter 50-Layer Glass?! ⚡🛡️ #Shorts</h3>
+            <div style="color:var(--text-muted); font-size:0.85rem; margin-top:0.3rem;">
+              Duration: 25.0s &bull; Master: 18.29 MB &bull; Review: 1.75 MB
+            </div>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a href="ce028.html" class="btn-direct" style="background:var(--neon-cyan); color:#000;">🔍 Open CE028 Review Suite</a>
+            <a href="deliverables/CE028_master_1080x1920.mp4" class="btn-direct" download>📥 Master 1080p</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <div style="display:flex; gap:0.5rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+              <span class="badge badge-cyan">PUBLISHED_ON_YOUTUBE</span>
+              <span class="badge badge-cyan">QA AUDIT: 86.8/100</span>
+              <span class="badge" style="background:#1a233a; color:#8b9bb4;">1080x1920 @ 60 FPS</span>
+            </div>
+            <h3 style="margin:0.2rem 0; font-size:1.25rem; color:#fff;">The Quantum Splitter Cascade: 1 Pulse - 512 Particles! ⚡⚛️ #Shorts</h3>
+            <div style="color:var(--text-muted); font-size:0.85rem; margin-top:0.3rem;">
+              Duration: 26.0s &bull; Master: 39.57 MB &bull; Review: 8.77 MB
+            </div>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a href="ce027.html" class="btn-direct" style="background:var(--neon-cyan); color:#000;">🔍 Open CE027 Review Suite</a>
+            <a href="deliverables/CE027_master_1080x1920.mp4" class="btn-direct" download>📥 Master 1080p</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <div style="display:flex; gap:0.5rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+              <span class="badge badge-cyan">PUBLISHED_ON_YOUTUBE</span>
+              <span class="badge badge-cyan">QA AUDIT: 84.0/100</span>
+              <span class="badge" style="background:#1a233a; color:#8b9bb4;">1080x1920 @ 60 FPS</span>
+            </div>
+            <h3 style="margin:0.2rem 0; font-size:1.25rem; color:#fff;">The Spinning Roulette: 8 Colors Enter, 1 Survives! 🌪️👑 #Shorts</h3>
+            <div style="color:var(--text-muted); font-size:0.85rem; margin-top:0.3rem;">
+              Duration: 27.0s &bull; Master: 19.32 MB &bull; Review: 1.75 MB
+            </div>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a href="ce026.html" class="btn-direct" style="background:var(--neon-cyan); color:#000;">🔍 Open CE026 Review Suite</a>
+            <a href="deliverables/CE026_master_1080x1920.mp4" class="btn-direct" download>📥 Master 1080p</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <div style="display:flex; gap:0.5rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+              <span class="badge badge-amber">ARCHIVED_FOR_COMPARISON</span>
+              <span class="badge badge-cyan">QA AUDIT: 95.0/100</span>
+              <span class="badge" style="background:#1a233a; color:#8b9bb4;">1080x1920 @ 60 FPS</span>
+            </div>
+            <h3 style="margin:0.2rem 0; font-size:1.25rem; color:#fff;">The Resonance Destructor: Can Harmonic Frequency Shatter a 10,000 HP Core?! 💥🔊 #Shorts</h3>
+            <div style="color:var(--text-muted); font-size:0.85rem; margin-top:0.3rem;">
+              Duration: 26.0s &bull; Master: 32.35 MB &bull; Review: 1.98 MB
+            </div>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a href="ce025.html" class="btn-direct" style="background:var(--neon-cyan); color:#000;">🔍 Open CE025 Review Suite</a>
+            <a href="deliverables/CE025_master_1080x1920.mp4" class="btn-direct" download>📥 Master 1080p</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+          <div>
+            <div style="display:flex; gap:0.5rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+              <span class="badge badge-amber">ARCHIVED_FOR_COMPARISON</span>
+              <span class="badge badge-cyan">QA AUDIT: 90.5/100</span>
+              <span class="badge" style="background:#1a233a; color:#8b9bb4;">1080x1920 @ 60 FPS</span>
+            </div>
+            <h3 style="margin:0.2rem 0; font-size:1.25rem; color:#fff;">The Brachistochrone Paradox: Which Curve Reaches the Bottom First? ⚡📐 #Shorts</h3>
+            <div style="color:var(--text-muted); font-size:0.85rem; margin-top:0.3rem;">
+              Duration: 22.0s &bull; Master: 6.39 MB &bull; Review: 707.3 KB
+            </div>
+          </div>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <a href="ce024.html" class="btn-direct" style="background:var(--neon-cyan); color:#000;">🔍 Open CE024 Review Suite</a>
+            <a href="deliverables/CE024_master_1080x1920.mp4" class="btn-direct" download>📥 Master 1080p</a>
+          </div>
+        </div>
+      </div>
+
+  <!-- SECTION 2: 3D PREMIUM BLENDER PRODUCTIONS -->
+  <div class="category-header" id="3d-production">
+    <h2>💎 Category 2: 3D Premium Blender Productions (Phase VIII)</h2>
+    <span class="badge badge-pink">CYCLES OPTIX PATH TRACING (RTX 5080)</span>
+  </div>
+
+  <div class="card" style="border: 1px solid var(--neon-pink); margin-bottom: 2rem;">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem;">
+      <div>
+        <div style="display:flex; gap:0.5rem; margin-bottom:0.4rem; flex-wrap:wrap;">
+          <span class="badge badge-pink">PHASE_VIII_INTEGRATED</span>
+          <span class="badge badge-green">AUDIT: 13/13 REGRESSIONS PASSED</span>
+          <span class="badge" style="background:#1a233a; color:#8b9bb4;">1080x1920 @ 30 FPS</span>
+          <span class="badge" style="background:#1a233a; color:#8b9bb4;">35.0s (1,050 Frames)</span>
+        </div>
+        <h3 style="margin:0.2rem 0; font-size:1.4rem; color:#fff;">The 1,000-Ton Hydraulic Press: Can Anything Survive? (Phase VIII)</h3>
+        <p style="color:var(--text-muted); font-size:0.9rem; max-width:850px; margin:0.4rem 0;">
+          Flagship 3D hydraulic press demonstration tested across 4 materials (Borosilicate Glass, Structural Concrete C45, Titanium Alloy Ti-6Al-4V, and Tungsten Carbide). Benchmarked on RTX 5080 at 0.82s/frame with full OptiX denoiser.
+        </p>
+      </div>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+        <a href="deliverables/PROD3D_001_Sequential_Overhaul_master_1080x1920.mp4" class="btn-direct" download style="background:var(--neon-pink); color:#fff; border:none;">📥 Master 1080p MP4</a>
+        <a href="deliverables/D_F_Independent_Production_Audit_Report.png" class="btn-direct" target="_blank">📋 Audit Matrix</a>
+        <a href="deliverables/D_E_Audience_Shorts_Results_Board_1080x1920.png" class="btn-direct" target="_blank">📊 Results Board</a>
+      </div>
     </div>
-    <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:1.25rem;">
-      Both videos are standard browser-compatible H.264 MP4 files with faststart streaming enabled.
-      Direct downloads do not require authentication, cookies, or an embedded player.
-    </p>
-    <div class="card-grid">
-      <!-- 1080x1920 Native MP4 -->
-      <div class="card">
-        <div class="card-media">
-          <video controls playsinline preload="metadata">
-            <source src="deliverables/D_B_Continuous_Concrete_Animation_1080x1920.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="card-body">
-          <div class="card-title">Production Master (1080x1920 Native Vertical)</div>
-          <div class="card-desc">11.00s full-resolution Cycles OptiX animation with 5-channel synchronized physics sound design.</div>
-          <table class="meta-table">
-            <tr><td class="label">Resolution</td><td class="val">1080x1920 (9:16)</td></tr>
-            <tr><td class="label">Duration</td><td class="val">11.00 seconds (330 frames)</td></tr>
-            <tr><td class="label">Frame Rate</td><td class="val">30.00 FPS</td></tr>
-            <tr><td class="label">File Size</td><td class="val">1.67 MB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">b78af7078a3fa71d521557ae...</td></tr>
-          </table>
-          <a class="btn-direct" href="deliverables/D_B_Continuous_Concrete_Animation_1080x1920.mp4" download>Direct Download Master MP4 (1080x1920) ↗</a>
-        </div>
-      </div>
-
-      <!-- 540x960 Compressed Review MP4 -->
-      <div class="card">
-        <div class="card-media">
-          <video controls playsinline preload="metadata">
-            <source src="deliverables/D_B_Concrete_Animation_Review_540x960.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="card-body">
-          <div class="card-title">Compressed Review Version (540x960 Mobile Stream)</div>
-          <div class="card-desc">Lightweight review edition for fast mobile evaluation, AI scrapers, and instant bandwidth streaming.</div>
-          <table class="meta-table">
-            <tr><td class="label">Resolution</td><td class="val">540x960</td></tr>
-            <tr><td class="label">Duration</td><td class="val">11.00 seconds</td></tr>
-            <tr><td class="label">Frame Rate</td><td class="val">30.00 FPS</td></tr>
-            <tr><td class="label">File Size</td><td class="val">314.6 KB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">7276a1f6a068c7958bd6c3f8...</td></tr>
-          </table>
-          <a class="btn-direct" href="deliverables/D_B_Concrete_Animation_Review_540x960.mp4" download>Direct Download Review MP4 (540x960) ↗</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 2. CONTACT SHEETS -->
-  <section id="contact-sheets">
-    <div class="section-title">
-      <span>📋</span>
-      <span>2. Chronological Contact Sheets (12 Frames Each) &amp; Rupture Burst</span>
-    </div>
-    <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:1.25rem;">
-      Decoded directly from the final MP4. Includes 4 chronological sheets across the full 11.0s runtime (0.25s intervals) plus a dedicated high-speed rupture burst sheet (native framerate).
-    </p>
-    <div class="card-grid">
-
-      <div class="card">
-        <div class="card-media">
-          <a href="contact_sheets/D_B_Contact_Sheet_Part_1_t00.0s-02.8s.png" target="_blank">
-            <img src="contact_sheets/D_B_Contact_Sheet_Part_1_t00.0s-02.8s.png" alt="D_B_Contact_Sheet_Part_1_t00.0s-02.8s.png" loading="lazy" />
-          </a>
-        </div>
-        <div class="card-body">
-          <div class="card-title">D_B_Contact_Sheet_Part_1_t00.0s-02.8s.png</div>
-          <table class="meta-table">
-            <tr><td class="label">Time Range</td><td class="val">00.00s - 02.75s</td></tr>
-            <tr><td class="label">Frame Range</td><td class="val">F001 - F083</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">4209868c2e259f07b8ab14b4...</td></tr>
-          </table>
-          <a class="btn-direct" href="contact_sheets/D_B_Contact_Sheet_Part_1_t00.0s-02.8s.png" target="_blank">View Full Contact Sheet PNG ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media">
-          <a href="contact_sheets/D_B_Contact_Sheet_Part_2_t03.0s-05.8s.png" target="_blank">
-            <img src="contact_sheets/D_B_Contact_Sheet_Part_2_t03.0s-05.8s.png" alt="D_B_Contact_Sheet_Part_2_t03.0s-05.8s.png" loading="lazy" />
-          </a>
-        </div>
-        <div class="card-body">
-          <div class="card-title">D_B_Contact_Sheet_Part_2_t03.0s-05.8s.png</div>
-          <table class="meta-table">
-            <tr><td class="label">Time Range</td><td class="val">03.00s - 05.75s</td></tr>
-            <tr><td class="label">Frame Range</td><td class="val">F091 - F173</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">bc9aeb55c64826355d2f4e2b...</td></tr>
-          </table>
-          <a class="btn-direct" href="contact_sheets/D_B_Contact_Sheet_Part_2_t03.0s-05.8s.png" target="_blank">View Full Contact Sheet PNG ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media">
-          <a href="contact_sheets/D_B_Contact_Sheet_Part_3_t06.0s-08.8s.png" target="_blank">
-            <img src="contact_sheets/D_B_Contact_Sheet_Part_3_t06.0s-08.8s.png" alt="D_B_Contact_Sheet_Part_3_t06.0s-08.8s.png" loading="lazy" />
-          </a>
-        </div>
-        <div class="card-body">
-          <div class="card-title">D_B_Contact_Sheet_Part_3_t06.0s-08.8s.png</div>
-          <table class="meta-table">
-            <tr><td class="label">Time Range</td><td class="val">06.00s - 08.75s</td></tr>
-            <tr><td class="label">Frame Range</td><td class="val">F181 - F263</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">5ab9fbd770248b102bcc5afd...</td></tr>
-          </table>
-          <a class="btn-direct" href="contact_sheets/D_B_Contact_Sheet_Part_3_t06.0s-08.8s.png" target="_blank">View Full Contact Sheet PNG ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media">
-          <a href="contact_sheets/D_B_Contact_Sheet_Part_4_t09.0s-10.8s.png" target="_blank">
-            <img src="contact_sheets/D_B_Contact_Sheet_Part_4_t09.0s-10.8s.png" alt="D_B_Contact_Sheet_Part_4_t09.0s-10.8s.png" loading="lazy" />
-          </a>
-        </div>
-        <div class="card-body">
-          <div class="card-title">D_B_Contact_Sheet_Part_4_t09.0s-10.8s.png</div>
-          <table class="meta-table">
-            <tr><td class="label">Time Range</td><td class="val">09.00s - 10.75s</td></tr>
-            <tr><td class="label">Frame Range</td><td class="val">F271 - F323</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">6106203406ad3c93c1483bb9...</td></tr>
-          </table>
-          <a class="btn-direct" href="contact_sheets/D_B_Contact_Sheet_Part_4_t09.0s-10.8s.png" target="_blank">View Full Contact Sheet PNG ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media">
-          <a href="contact_sheets/D_B_Contact_Sheet_HighSpeed_Rupture_Burst_t3.0s-3.8s.png" target="_blank">
-            <img src="contact_sheets/D_B_Contact_Sheet_HighSpeed_Rupture_Burst_t3.0s-3.8s.png" alt="D_B_Contact_Sheet_HighSpeed_Rupture_Burst_t3.0s-3.8s.png" loading="lazy" />
-          </a>
-        </div>
-        <div class="card-body">
-          <div class="card-title">D_B_Contact_Sheet_HighSpeed_Rupture_Burst_t3.0s-3.8s.png</div>
-          <table class="meta-table">
-            <tr><td class="label">Time Range</td><td class="val">3.000s - 3.800s</td></tr>
-            <tr><td class="label">Frame Range</td><td class="val">F090 - F114</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">8d72b4fd5134d96dc6f7cb70...</td></tr>
-          </table>
-          <a class="btn-direct" href="contact_sheets/D_B_Contact_Sheet_HighSpeed_Rupture_Burst_t3.0s-3.8s.png" target="_blank">View Full Contact Sheet PNG ↗</a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- 3. AUDIO INSPECTION -->
-  <section id="audio-inspection">
-    <div class="section-title">
-      <span>🔊</span>
-      <span>3. Audio Inspection &amp; Collision Synchronization</span>
-    </div>
-    <div class="card-grid">
-      <div class="card">
-        <div class="card-media">
-          <a href="audio/audio_waveform.png" target="_blank"><img src="audio/audio_waveform.png" alt="Waveform" loading="lazy" /></a>
-        </div>
-        <div class="card-body">
-          <div class="card-title">Synchronized Audio Waveform with Event Markers</div>
-          <div class="card-desc">Amplitude vs. time showing zero clipping (-0.8 dBFS True Peak) and exact physical event alignment.</div>
-          <a class="btn-direct" href="audio/audio_waveform.png" target="_blank">View Full Waveform ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media">
-          <a href="audio/audio_spectrogram.png" target="_blank"><img src="audio/audio_spectrogram.png" alt="Spectrogram" loading="lazy" /></a>
-        </div>
-        <div class="card-body">
-          <div class="card-title">Audio Spectrogram (Frequency vs. Time Heatmap)</div>
-          <div class="card-desc">0–16 kHz spectral density capturing pump hum, acoustic emission, rupture detonation, and aggregate grind.</div>
-          <a class="btn-direct" href="audio/audio_spectrogram.png" target="_blank">View Full Spectrogram ↗</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Audio Track Downloads -->
-    <div style="margin-top:1.25rem; display:flex; gap:1rem; flex-wrap:wrap;">
-      <a class="btn-direct" href="audio/D_B_Concrete_Audio_Track.mp3" download>🎵 Download Audio Track (MP3, 192 kbps) ↗</a>
-      <a class="btn-direct" href="audio/D_B_Concrete_Audio_Track.wav" download>🎵 Download Master Audio Track (16-bit PCM WAV) ↗</a>
-      <a class="btn-direct" href="audio/audio_inspection.json" target="_blank">📄 Audio Synchronization JSON Report ↗</a>
-    </div>
-
-    <!-- Sound Event Synchronization Manifest Table -->
-    <table class="data-table">
-      <thead>
-        <tr>
-          <th>ID</th>
-          <th>Sound Event</th>
-          <th>Audio Time</th>
-          <th>Video Time</th>
-          <th>Sync Offset</th>
-          <th>Peak Level</th>
-          <th>Represented Physical Phenomenon</th>
-        </tr>
-      </thead>
-      <tbody>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">SND-01</td>
-          <td style="font-weight:700; color:#fff;">Platen Contact Transient</td>
-          <td style="font-family:monospace;">0.800s</td>
-          <td style="font-family:monospace;">0.800s</td>
-          <td><span class="badge badge-green">+0.0 ms</span></td>
-          <td style="font-family:monospace; color:var(--neon-amber);">-12.4 dBFS</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">Tool steel platen initial acoustic seating on concrete upper surface (Frame 24).</td>
-        </tr>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">SND-02</td>
-          <td style="font-weight:700; color:#fff;">Hydraulic Compression Loading Rumble</td>
-          <td style="font-family:monospace;">1.000s</td>
-          <td style="font-family:monospace;">1.000s</td>
-          <td><span class="badge badge-green">+0.0 ms</span></td>
-          <td style="font-family:monospace; color:var(--neon-amber);">-22.1 dBFS</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">Hydraulic cylinder pressure building up to 413 TF nominal capacity (Frames 30-90).</td>
-        </tr>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">SND-03</td>
-          <td style="font-weight:700; color:#fff;">First Shear Micro-Crack Nucleation</td>
-          <td style="font-family:monospace;">3.000s</td>
-          <td style="font-family:monospace;">3.000s</td>
-          <td><span class="badge badge-green">+0.0 ms</span></td>
-          <td style="font-family:monospace; color:var(--neon-amber);">-16.8 dBFS</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">High-frequency acoustic emission as 58° diagonal surface fissure nucleates (Frame 90).</td>
-        </tr>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">SND-04</td>
-          <td style="font-weight:700; color:#fff;">Peak Catastrophic Rupture Detonation</td>
-          <td style="font-family:monospace;">3.500s</td>
-          <td style="font-family:monospace;">3.500s</td>
-          <td><span class="badge badge-green">+0.0 ms</span></td>
-          <td style="font-family:monospace; color:var(--neon-amber);">-0.8 dBFS</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">Conjugate shear cone cleavage; rapid Poisson tensile strain explosion (Frame 105).</td>
-        </tr>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">SND-05</td>
-          <td style="font-weight:700; color:#fff;">Basalt Aggregate & Spall Clatter</td>
-          <td style="font-family:monospace;">4.200s</td>
-          <td style="font-family:monospace;">4.200s</td>
-          <td><span class="badge badge-green">+0.0 ms</span></td>
-          <td style="font-family:monospace; color:var(--neon-amber);">-14.2 dBFS</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">Ejected concrete slabs and aggregate fragments strike grounded anvil baseplate.</td>
-        </tr>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">SND-06</td>
-          <td style="font-weight:700; color:#fff;">Secondary Crushing & Aggregate Grinding</td>
-          <td style="font-family:monospace;">6.000s</td>
-          <td style="font-family:monospace;">6.000s</td>
-          <td><span class="badge badge-green">+0.0 ms</span></td>
-          <td style="font-family:monospace; color:var(--neon-amber);">-15.6 dBFS</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">Ram downward stroke pulverizes unconfined fragments until stroke arrest at t=8.0s.</td>
-        </tr>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">SND-07</td>
-          <td style="font-weight:700; color:#fff;">Hydraulic Decompression & Retraction Hiss</td>
-          <td style="font-family:monospace;">10.000s</td>
-          <td style="font-family:monospace;">10.000s</td>
-          <td><span class="badge badge-green">+0.0 ms</span></td>
-          <td style="font-family:monospace; color:var(--neon-amber);">-19.3 dBFS</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">Ram valve opens; hydraulic fluid decompresses as platen retracts 20mm for inspection.</td>
-        </tr>
-
-      </tbody>
-    </table>
-  </section>
-
-  <!-- 4. MOTION ANALYSIS -->
-  <section id="motion-analysis">
-    <div class="section-title">
-      <span>📊</span>
-      <span>4. Motion Kinematics &amp; Collision Analysis Report</span>
-    </div>
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-wrap:wrap; gap:1rem;">
-      <p style="color:var(--text-muted); font-size:0.9rem;">
-        Integrity Audit: 0 missing frames • 0 duplicated frames • 0 unexpected discontinuities • 100% volume conserved (±0.4%).
-      </p>
-      <a class="btn-direct" href="motion_reports/motion_analysis.json" target="_blank">📄 Download Full Kinematic Report JSON ↗</a>
-    </div>
-
-    <table class="data-table">
-      <thead>
-        <tr>
-          <th>Timestamp</th>
-          <th>Frame</th>
-          <th>Physical Collision / Kinematic Milestone</th>
-          <th>Displacement &amp; Force Mechanism</th>
-        </tr>
-      </thead>
-      <tbody>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">0.800s</td>
-          <td style="font-family:monospace;">F024</td>
-          <td style="font-weight:700; color:#fff;">Initial Platen Seating</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">Platen lower surface contacts specimen upper face at Z=1.080m.</td>
-        </tr>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">3.000s</td>
-          <td style="font-family:monospace;">F090</td>
-          <td style="font-weight:700; color:#fff;">Shear Micro-Crack Nucleation</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">Nominal compressive stress reaches 413 TF (4,050 kN). 58° fissures appear.</td>
-        </tr>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">3.500s</td>
-          <td style="font-family:monospace;">F105</td>
-          <td style="font-weight:700; color:#fff;">Catastrophic Shear Cone Rupture</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">Biconical core separates; 4 lateral spall slabs blast outward under Poisson expansion.</td>
-        </tr>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">4.500s</td>
-          <td style="font-family:monospace;">F135</td>
-          <td style="font-weight:700; color:#fff;">Maximum Spall Velocity</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">Ejected projectile fragments reach peak lateral velocity of 2.45 m/s.</td>
-        </tr>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">8.000s</td>
-          <td style="font-family:monospace;">F240</td>
-          <td style="font-weight:700; color:#fff;">Ram Stroke Mechanical Arrest</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">Platen displacement halted at Z=0.980m by residual solid aggregate core.</td>
-        </tr>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">10.000s</td>
-          <td style="font-family:monospace;">F300</td>
-          <td style="font-weight:700; color:#fff;">Inspection Retraction Commenced</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">Hydraulic ram begins upward travel (+20mm) to unmask damaged core.</td>
-        </tr>
-
-        <tr>
-          <td style="font-family:monospace; font-weight:800; color:var(--neon-cyan);">11.000s</td>
-          <td style="font-family:monospace;">F330</td>
-          <td style="font-weight:700; color:#fff;">Final Equilibrium Rest</td>
-          <td style="color:var(--text-muted); font-size:0.82rem;">Platen stationary at Z=1.000m, leaving full sightline for post-mortem analysis.</td>
-        </tr>
-
-      </tbody>
-    </table>
-  </section>
-
-  <!-- 5. PRIMARY DELIVERABLES -->
-  <section id="primary-deliverables">
-    <div class="section-title">
-      <span>📦</span>
-      <span>5. Master Deliverables Catalog</span>
-    </div>
-    <div class="card-grid">
-
-      <div class="card">
-        <div class="card-media"><a href="deliverables/D_A_Canonical_Press_Hero_1080x1920.png" target="_blank"><img src="deliverables/D_A_Canonical_Press_Hero_1080x1920.png" alt="Deliverable A: Canonical Press Hero Frame (PNG)" loading="lazy" /></a></div>
-        <div class="card-body">
-          <div class="card-title">Deliverable A: Canonical Press Hero Frame (PNG)</div>
-          <div class="card-desc">192-segment smooth geometry, mirror hard chrome ram, grounded anvil, calibrated AgX lighting.</div>
-          <table class="meta-table">
-            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
-            <tr><td class="label">File Size</td><td class="val">2.05 MB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">c08b9cf356729607de27a7a3...</td></tr>
-          </table>
-          <a class="btn-direct" href="deliverables/D_A_Canonical_Press_Hero_1080x1920.png" target="_blank">Direct Download ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media"><a href="deliverables/D_A_Canonical_Press_Hero_1080x1920.jpg" target="_blank"><img src="deliverables/D_A_Canonical_Press_Hero_1080x1920.jpg" alt="Deliverable A: Canonical Press Hero Frame (JPG Fast Preview)" loading="lazy" /></a></div>
-        <div class="card-body">
-          <div class="card-title">Deliverable A: Canonical Press Hero Frame (JPG Fast Preview)</div>
-          <div class="card-desc">Standard JPEG export of the canonical hero frame for fast mobile and bot review.</div>
-          <table class="meta-table">
-            <tr><td class="label">Format</td><td class="val">JPG</td></tr>
-            <tr><td class="label">File Size</td><td class="val">197.7 KB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">3821b8fe2c2aa193adcc7019...</td></tr>
-          </table>
-          <a class="btn-direct" href="deliverables/D_A_Canonical_Press_Hero_1080x1920.jpg" target="_blank">Direct Download ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media"><video controls playsinline preload="metadata"><source src="deliverables/D_B_Continuous_Concrete_Animation_1080x1920.mp4" type="video/mp4">Your browser does not support video.</video></div>
-        <div class="card-body">
-          <div class="card-title">Deliverable B: Continuous Concrete Compression Animation (MP4)</div>
-          <div class="card-desc">11.0s native 1080x1920 30 FPS vertical animation (330 frames) with synchronized audio.</div>
-          <table class="meta-table">
-            <tr><td class="label">Format</td><td class="val">MP4</td></tr>
-            <tr><td class="label">File Size</td><td class="val">1.67 MB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">b78af7078a3fa71d521557ae...</td></tr>
-          </table>
-          <a class="btn-direct" href="deliverables/D_B_Continuous_Concrete_Animation_1080x1920.mp4" target="_blank">Direct Download ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media"><a href="deliverables/D_B_QA_16Panel_Animation_Inspection_Sheet.png" target="_blank"><img src="deliverables/D_B_QA_16Panel_Animation_Inspection_Sheet.png" alt="Deliverable B: 16-Panel QA Animation Inspection Sheet (PNG)" loading="lazy" /></a></div>
-        <div class="card-body">
-          <div class="card-title">Deliverable B: 16-Panel QA Animation Inspection Sheet (PNG)</div>
-          <div class="card-desc">2310x4150 contact sheet displaying 12 evenly spaced frames + 4 critical physical events.</div>
-          <table class="meta-table">
-            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
-            <tr><td class="label">File Size</td><td class="val">3.37 MB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">53c6512f9f847f11e4f9d1c8...</td></tr>
-          </table>
-          <a class="btn-direct" href="deliverables/D_B_QA_16Panel_Animation_Inspection_Sheet.png" target="_blank">Direct Download ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media"><a href="deliverables/D_C_Master_Animation_Derived_Hero_Sheet.png" target="_blank"><img src="deliverables/D_C_Master_Animation_Derived_Hero_Sheet.png" alt="Deliverable C: Animation-Derived Master Hero Sheet (PNG)" loading="lazy" /></a></div>
-        <div class="card-body">
-          <div class="card-title">Deliverable C: Animation-Derived Master Hero Sheet (PNG)</div>
-          <div class="card-desc">3600x2400 master contact sheet. Mean pixel divergence to video footage is exactly 0.000.</div>
-          <table class="meta-table">
-            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
-            <tr><td class="label">File Size</td><td class="val">1.57 MB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">15b28bebd2c5ddb1e6d3f280...</td></tr>
-          </table>
-          <a class="btn-direct" href="deliverables/D_C_Master_Animation_Derived_Hero_Sheet.png" target="_blank">Direct Download ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media"><a href="deliverables/D_E_Audience_Shorts_Results_Board_1080x1920.png" target="_blank"><img src="deliverables/D_E_Audience_Shorts_Results_Board_1080x1920.png" alt="Deliverable E: Audience Shorts Results Board (PNG)" loading="lazy" /></a></div>
-        <div class="card-body">
-          <div class="card-title">Deliverable E: Audience Shorts Results Board (PNG)</div>
-          <div class="card-desc">High-contrast mobile results board with >84% specimen dominance and bold 84px typography.</div>
-          <table class="meta-table">
-            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
-            <tr><td class="label">File Size</td><td class="val">532.8 KB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">673c934fb2fba981015034a4...</td></tr>
-          </table>
-          <a class="btn-direct" href="deliverables/D_E_Audience_Shorts_Results_Board_1080x1920.png" target="_blank">Direct Download ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media"><a href="deliverables/D_E_Audience_Shorts_Results_Board_Mobile_540x960.png" target="_blank"><img src="deliverables/D_E_Audience_Shorts_Results_Board_Mobile_540x960.png" alt="Deliverable E: Mobile Feed Preview 540x960 (PNG)" loading="lazy" /></a></div>
-        <div class="card-body">
-          <div class="card-title">Deliverable E: Mobile Feed Preview 540x960 (PNG)</div>
-          <div class="card-desc">540x960 mobile preview verifying text legibility at sub-HD mobile resolution.</div>
-          <table class="meta-table">
-            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
-            <tr><td class="label">File Size</td><td class="val">211.5 KB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">b5f8da5587e0296957867c68...</td></tr>
-          </table>
-          <a class="btn-direct" href="deliverables/D_E_Audience_Shorts_Results_Board_Mobile_540x960.png" target="_blank">Direct Download ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media"><a href="deliverables/D_E_Audience_Shorts_Results_Board_Mobile_Shorts_360x640.png" target="_blank"><img src="deliverables/D_E_Audience_Shorts_Results_Board_Mobile_Shorts_360x640.png" alt="Deliverable E: YouTube Shorts UI Safe Zone Overlay 360x640 (PNG)" loading="lazy" /></a></div>
-        <div class="card-body">
-          <div class="card-title">Deliverable E: YouTube Shorts UI Safe Zone Overlay 360x640 (PNG)</div>
-          <div class="card-desc">360x640 overlay test confirming 0% occlusion of critical data by YouTube Shorts UI.</div>
-          <table class="meta-table">
-            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
-            <tr><td class="label">File Size</td><td class="val">128.6 KB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">4a402b1de8a529fbc2eb5624...</td></tr>
-          </table>
-          <a class="btn-direct" href="deliverables/D_E_Audience_Shorts_Results_Board_Mobile_Shorts_360x640.png" target="_blank">Direct Download ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media"><a href="deliverables/D_E_Technical_Results_Board_1080x1920.png" target="_blank"><img src="deliverables/D_E_Technical_Results_Board_1080x1920.png" alt="Deliverable E: Technical Engineering Results Board (PNG)" loading="lazy" /></a></div>
-        <div class="card-body">
-          <div class="card-title">Deliverable E: Technical Engineering Results Board (PNG)</div>
-          <div class="card-desc">Full engineering dashboard with SI units, ASTM/BS EN standards, nominal compressive stress calculations.</div>
-          <table class="meta-table">
-            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
-            <tr><td class="label">File Size</td><td class="val">580.7 KB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">d4c9febb32bd48b2e3dd966b...</td></tr>
-          </table>
-          <a class="btn-direct" href="deliverables/D_E_Technical_Results_Board_1080x1920.png" target="_blank">Direct Download ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media"><a href="deliverables/D_F_Independent_Production_Audit_Report.png" target="_blank"><img src="deliverables/D_F_Independent_Production_Audit_Report.png" alt="Deliverable F: Production Regression Audit Matrix (PNG)" loading="lazy" /></a></div>
-        <div class="card-body">
-          <div class="card-title">Deliverable F: Production Regression Audit Matrix (PNG)</div>
-          <div class="card-desc">2400x1600 audit matrix report confirming 13/13 historical regression cases passed.</div>
-          <table class="meta-table">
-            <tr><td class="label">Format</td><td class="val">PNG</td></tr>
-            <tr><td class="label">File Size</td><td class="val">209.7 KB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">368d232e0b3ae457cff58b06...</td></tr>
-          </table>
-          <a class="btn-direct" href="deliverables/D_F_Independent_Production_Audit_Report.png" target="_blank">Direct Download ↗</a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- 6. PREVIOUS VERSIONS -->
-  <section id="previous-versions">
-    <div class="section-title">
-      <span>⏪</span>
-      <span>6. Previous Production Versions (Regression Audit Baseline)</span>
-    </div>
-    <div class="card-grid">
-
-      <div class="card">
-        <div class="card-media">
-          <a href="previous_versions/Phase_6_Laboratory_Hero_Frame_1080x1920.png" target="_blank"><img src="previous_versions/Phase_6_Laboratory_Hero_Frame_1080x1920.png" alt="Phase VI Laboratory Hero Frame" loading="lazy" /></a>
-        </div>
-        <div class="card-body">
-          <div class="card-title">Phase VI — Phase VI Laboratory Hero Frame</div>
-          <table class="meta-table">
-            <tr><td class="label">File Size</td><td class="val">2.22 MB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">967793de8b6182c07663cf3d...</td></tr>
-          </table>
-          <a class="btn-direct" href="previous_versions/Phase_6_Laboratory_Hero_Frame_1080x1920.png" target="_blank">Direct File Download ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media">
-          <a href="previous_versions/Phase_7_Machinery_Hero_Frame_1080x1920.png" target="_blank"><img src="previous_versions/Phase_7_Machinery_Hero_Frame_1080x1920.png" alt="Phase VII Machinery Hero Frame" loading="lazy" /></a>
-        </div>
-        <div class="card-body">
-          <div class="card-title">Phase VII — Phase VII Machinery Hero Frame</div>
-          <table class="meta-table">
-            <tr><td class="label">File Size</td><td class="val">2.26 MB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">6f409a6783d1bb928d037060...</td></tr>
-          </table>
-          <a class="btn-direct" href="previous_versions/Phase_7_Machinery_Hero_Frame_1080x1920.png" target="_blank">Direct File Download ↗</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-media">
-          <a href="previous_versions/Phase_7_Results_Board_1080x1920.png" target="_blank"><img src="previous_versions/Phase_7_Results_Board_1080x1920.png" alt="Phase VII Results Board" loading="lazy" /></a>
-        </div>
-        <div class="card-body">
-          <div class="card-title">Phase VII — Phase VII Results Board</div>
-          <table class="meta-table">
-            <tr><td class="label">File Size</td><td class="val">539.9 KB</td></tr>
-            <tr><td class="label">SHA-256</td><td class="val">4e76ffb71f20d9e0006a504b...</td></tr>
-          </table>
-          <a class="btn-direct" href="previous_versions/Phase_7_Results_Board_1080x1920.png" target="_blank">Direct File Download ↗</a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <footer style="margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border-color); text-align: center; color: var(--text-muted); font-size: 0.85rem;">
-    Vector Crash Production QA System • Strictly Read-Only • Updated at 2026-11-28 04:18:15 UTC
-  </footer>
+  </div>
 
 </body>
 </html>

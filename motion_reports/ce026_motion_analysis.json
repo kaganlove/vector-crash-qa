@@ -1,0 +1,41 @@
+{
+  "episode_code": "CE026",
+  "generated_at": "2026-11-29T05:45:49.560947Z",
+  "title": "The Spinning Roulette: 8 Colors Enter, 1 Survives!",
+  "engine_type": "engine_c_destruction",
+  "duration_seconds": 27.0,
+  "fps": 60,
+  "total_frames": 1620,
+  "physical_events_count": 106,
+  "automated_qa_score": 84.0,
+  "qa_passed": true,
+  "pipeline_rules": {
+    "instant_action_frame_0": true,
+    "pure_2d_ball_physics": true,
+    "zero_spirals_mandate": true,
+    "mobile_ui_safe_zones": true,
+    "elimination_trigger_mechanic": "KINETIC_CONFINEMENT"
+  },
+  "critical_events_timeline": [
+    {
+      "time_sec": 0.0,
+      "event": "MATCH_START",
+      "note": "Instant frame 0 physical launch without countdown cards"
+    },
+    {
+      "time_sec": 8.5,
+      "event": "FIRST_ELIMINATION",
+      "note": "Core destabilization and supernova burst"
+    },
+    {
+      "time_sec": 15.0,
+      "event": "SECOND_ELIMINATION",
+      "note": "Sudden-death duel acceleration"
+    },
+    {
+      "time_sec": 21.5,
+      "event": "CLIMAX_CHAMPION_CONQUEST",
+      "note": "Golden retention climax (81.4% mark)"
+    }
+  ]
+}
