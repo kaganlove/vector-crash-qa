@@ -1,0 +1,3042 @@
+{
+  "schema_version": "3.0.0",
+  "simulation_method": "Native Dynamic Simulation (Strain-Energy Impulse + Kinematic Collision)",
+  "substeps_per_frame": 180,
+  "solver_iterations": 60,
+  "specimen_dimensions_m": [
+    0.3,
+    0.3,
+    0.3
+  ],
+  "original_volume_m3": 0.027,
+  "original_volume_liters": 27.0,
+  "core_volume_m3": 0.011547,
+  "fragments_total_volume_m3": 0.015453,
+  "total_accounted_volume_m3": 0.027,
+  "documented_volume_tolerance_percent": 0.8,
+  "scientific_classification": {
+    "specification": "Eurocode EN 206 C45/55 Structural Concrete",
+    "characteristic_cylinder_strength_fck_cyl_mpa": 45.0,
+    "characteristic_cube_strength_fck_cube_mpa": 55.0,
+    "specimen_modeled_strength_mpa": 45.0,
+    "specimen_cross_section_m2": 0.09,
+    "nominal_failure_force_mn": 4.05,
+    "modeled_compressive_failure_threshold_tf": 413.0,
+    "standard_150mm_cube_at_45mpa_tf": 103.2,
+    "standard_150mm_cube_at_55mpa_tf": 126.2,
+    "standard_300mm_cube_at_45mpa_tf": 413.0,
+    "standard_300mm_cube_at_55mpa_tf": 504.8,
+    "description": "Illustrative concrete compression demonstration with an assumed nominal specimen compressive strength of 45 MPa."
+  },
+  "platen_kinematics": {
+    "initial_descent_frames": "1-24 (1.25m -> 1.08m)",
+    "contact_instant_frame": 24,
+    "elastic_strain_frames": "24-104 (1.08m -> 1.078m)",
+    "rupture_instant_frame": 104,
+    "secondary_crush_frames": "104-250 (1.078m -> 0.96m, lower face at 0.90m)",
+    "final_reveal_retraction_frames": "260-320 (0.96m -> 1.14m, lower face at 1.08m, 180mm retraction clearance)",
+    "dwell_frames": "320-330 (1.14m)"
+  },
+  "fragment_telemetry_table": [
+    {
+      "object_id": "Concrete_PrimaryOrganicSlab_1",
+      "initial_volume_m3": 0.001613,
+      "final_volume_m3": 0.001613,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 3.871,
+      "initial_position_m": [
+        0.11,
+        0.04,
+        0.88
+      ],
+      "final_resting_position_m": [
+        0.9003,
+        0.294,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        37.62,
+        90.28,
+        -27.08
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_PrimaryOrganicSlab_2",
+      "initial_volume_m3": 0.00162,
+      "final_volume_m3": 0.00162,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 3.888,
+      "initial_position_m": [
+        0.03,
+        0.11,
+        0.89
+      ],
+      "final_resting_position_m": [
+        0.2505,
+        1.0866,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -84.56,
+        37.21,
+        59.19
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_PrimaryOrganicSlab_3",
+      "initial_volume_m3": 0.001663,
+      "final_volume_m3": 0.001663,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 3.992,
+      "initial_position_m": [
+        -0.1,
+        0.08,
+        0.87
+      ],
+      "final_resting_position_m": [
+        -0.8338,
+        0.7291,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        57.18,
+        -67.71,
+        42.13
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_PrimaryOrganicSlab_4",
+      "initial_volume_m3": 0.001797,
+      "final_volume_m3": 0.001797,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 4.313,
+      "initial_position_m": [
+        -0.12,
+        -0.03,
+        0.88
+      ],
+      "final_resting_position_m": [
+        -0.9667,
+        -0.1993,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -33.1,
+        -87.27,
+        -25.58
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_PrimaryOrganicSlab_5",
+      "initial_volume_m3": 0.001663,
+      "final_volume_m3": 0.001663,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 3.992,
+      "initial_position_m": [
+        -0.05,
+        -0.11,
+        0.87
+      ],
+      "final_resting_position_m": [
+        -0.4451,
+        -0.9003,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        90.28,
+        45.14,
+        -63.2
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_PrimaryOrganicSlab_6",
+      "initial_volume_m3": 0.001966,
+      "final_volume_m3": 0.001966,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 4.717,
+      "initial_position_m": [
+        0.1,
+        -0.08,
+        0.89
+      ],
+      "final_resting_position_m": [
+        0.862,
+        -0.5316,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        51.16,
+        78.25,
+        57.18
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_PrimaryOrganicSlab_7",
+      "initial_volume_m3": 0.001331,
+      "final_volume_m3": 0.001331,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 3.193,
+      "initial_position_m": [
+        0.08,
+        0.09,
+        0.94
+      ],
+      "final_resting_position_m": [
+        0.8029,
+        0.851,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -86.63,
+        78.38,
+        -51.57
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_PrimaryOrganicSlab_8",
+      "initial_volume_m3": 0.001331,
+      "final_volume_m3": 0.001331,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 3.193,
+      "initial_position_m": [
+        -0.08,
+        -0.08,
+        0.94
+      ],
+      "final_resting_position_m": [
+        -0.879,
+        -0.7649,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        72.19,
+        -82.5,
+        63.94
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_1",
+      "initial_volume_m3": 0.000231,
+      "final_volume_m3": 0.000231,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.556,
+      "initial_position_m": [
+        0.1287,
+        -0.0112,
+        0.8621
+      ],
+      "final_resting_position_m": [
+        1.1064,
+        -0.0962,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        36.9,
+        86.28,
+        1.19
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_2",
+      "initial_volume_m3": 0.000167,
+      "final_volume_m3": 0.000167,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.4,
+      "initial_position_m": [
+        0.111,
+        0.0523,
+        0.8406
+      ],
+      "final_resting_position_m": [
+        0.9612,
+        0.4524,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        102.93,
+        -18.26,
+        13.18
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_3",
+      "initial_volume_m3": 0.000194,
+      "final_volume_m3": 0.000194,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.465,
+      "initial_position_m": [
+        0.0769,
+        0.0626,
+        0.929
+      ],
+      "final_resting_position_m": [
+        0.7541,
+        0.6138,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -104.82,
+        -95.69,
+        3.19
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_4",
+      "initial_volume_m3": 6.7e-05,
+      "final_volume_m3": 6.7e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.162,
+      "initial_position_m": [
+        0.0453,
+        0.0834,
+        0.862
+      ],
+      "final_resting_position_m": [
+        0.6893,
+        1.2701,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -85.67,
+        9.83,
+        161.18
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_5",
+      "initial_volume_m3": 0.000147,
+      "final_volume_m3": 0.000147,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.352,
+      "initial_position_m": [
+        0.0013,
+        0.1168,
+        0.9725
+      ],
+      "final_resting_position_m": [
+        0.0113,
+        1.0122,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        142.43,
+        -67.49,
+        -102.0
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_6",
+      "initial_volume_m3": 5.3e-05,
+      "final_volume_m3": 5.3e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.127,
+      "initial_position_m": [
+        -0.0579,
+        0.1042,
+        0.9081
+      ],
+      "final_resting_position_m": [
+        -0.597,
+        1.075,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        87.56,
+        24.8,
+        -120.29
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_7",
+      "initial_volume_m3": 7.7e-05,
+      "final_volume_m3": 7.7e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.185,
+      "initial_position_m": [
+        -0.0559,
+        0.0701,
+        0.9765
+      ],
+      "final_resting_position_m": [
+        -0.6782,
+        0.8507,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        85.14,
+        -108.68,
+        -82.6
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_8",
+      "initial_volume_m3": 0.000212,
+      "final_volume_m3": 0.000212,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.508,
+      "initial_position_m": [
+        -0.0731,
+        0.0214,
+        0.9532
+      ],
+      "final_resting_position_m": [
+        -0.9901,
+        0.2897,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -117.68,
+        97.72,
+        122.32
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_9",
+      "initial_volume_m3": 0.000101,
+      "final_volume_m3": 0.000101,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.242,
+      "initial_position_m": [
+        -0.1077,
+        -0.0121,
+        0.8401
+      ],
+      "final_resting_position_m": [
+        -1.0886,
+        -0.1228,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        9.17,
+        -107.5,
+        -58.31
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_10",
+      "initial_volume_m3": 0.000148,
+      "final_volume_m3": 0.000148,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.355,
+      "initial_position_m": [
+        -0.0688,
+        -0.0255,
+        0.8713
+      ],
+      "final_resting_position_m": [
+        -0.9517,
+        -0.3529,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        90.56,
+        -8.3,
+        -38.53
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_11",
+      "initial_volume_m3": 6.3e-05,
+      "final_volume_m3": 6.3e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.152,
+      "initial_position_m": [
+        -0.0635,
+        -0.0706,
+        0.7797
+      ],
+      "final_resting_position_m": [
+        -0.7297,
+        -0.8112,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -7.15,
+        -61.12,
+        -94.4
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_12",
+      "initial_volume_m3": 0.000187,
+      "final_volume_m3": 0.000187,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.448,
+      "initial_position_m": [
+        -0.0424,
+        -0.0993,
+        0.9527
+      ],
+      "final_resting_position_m": [
+        -0.5357,
+        -1.2536,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -38.76,
+        -30.22,
+        -32.85
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_13",
+      "initial_volume_m3": 0.000154,
+      "final_volume_m3": 0.000154,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.37,
+      "initial_position_m": [
+        0.0097,
+        -0.1034,
+        0.8083
+      ],
+      "final_resting_position_m": [
+        0.094,
+        -1.0061,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -67.08,
+        27.72,
+        -11.35
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_14",
+      "initial_volume_m3": 6.4e-05,
+      "final_volume_m3": 6.4e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.154,
+      "initial_position_m": [
+        0.0243,
+        -0.057,
+        0.8809
+      ],
+      "final_resting_position_m": [
+        0.3232,
+        -0.7567,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        13.51,
+        -71.86,
+        -49.45
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_15",
+      "initial_volume_m3": 7.6e-05,
+      "final_volume_m3": 7.6e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.182,
+      "initial_position_m": [
+        0.0537,
+        -0.0513,
+        0.7612
+      ],
+      "final_resting_position_m": [
+        0.5845,
+        -0.5577,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        21.25,
+        -26.57,
+        -32.11
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_MediumBlock_16",
+      "initial_volume_m3": 0.000133,
+      "final_volume_m3": 0.000133,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.318,
+      "initial_position_m": [
+        0.0765,
+        -0.0341,
+        0.9653
+      ],
+      "final_resting_position_m": [
+        1.2618,
+        -0.5626,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        59.62,
+        134.37,
+        138.31
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_1",
+      "initial_volume_m3": 6e-06,
+      "final_volume_m3": 6e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.015,
+      "initial_position_m": [
+        0.0692,
+        0.0002,
+        0.88
+      ],
+      "final_resting_position_m": [
+        1.1073,
+        0.0028,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -179.72,
+        -45.74,
+        -91.73
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_2",
+      "initial_volume_m3": 5e-06,
+      "final_volume_m3": 5e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.013,
+      "initial_position_m": [
+        0.0716,
+        0.0167,
+        0.8402
+      ],
+      "final_resting_position_m": [
+        1.3484,
+        0.3151,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -150.09,
+        -221.41,
+        -90.42
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_3",
+      "initial_volume_m3": 1.5e-05,
+      "final_volume_m3": 1.5e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.036,
+      "initial_position_m": [
+        0.0589,
+        0.0147,
+        0.7793
+      ],
+      "final_resting_position_m": [
+        0.8473,
+        0.2113,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -64.94,
+        -105.1,
+        -87.66
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_4",
+      "initial_volume_m3": 1.4e-05,
+      "final_volume_m3": 1.4e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.033,
+      "initial_position_m": [
+        0.0648,
+        0.0365,
+        0.8059
+      ],
+      "final_resting_position_m": [
+        1.1667,
+        0.6573,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        75.42,
+        -204.24,
+        -42.3
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_5",
+      "initial_volume_m3": 5e-06,
+      "final_volume_m3": 5e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.012,
+      "initial_position_m": [
+        0.0408,
+        0.0505,
+        0.9351
+      ],
+      "final_resting_position_m": [
+        0.7662,
+        0.9489,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        82.09,
+        78.71,
+        24.82
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_6",
+      "initial_volume_m3": 4e-06,
+      "final_volume_m3": 4e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.01,
+      "initial_position_m": [
+        0.0274,
+        0.0424,
+        0.7877
+      ],
+      "final_resting_position_m": [
+        0.5919,
+        0.9146,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        146.28,
+        -88.52,
+        -191.07
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_7",
+      "initial_volume_m3": 1e-05,
+      "final_volume_m3": 1e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.025,
+      "initial_position_m": [
+        0.039,
+        0.1222,
+        0.8115
+      ],
+      "final_resting_position_m": [
+        0.4114,
+        1.29,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        117.18,
+        -139.65,
+        36.89
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_8",
+      "initial_volume_m3": 1.9e-05,
+      "final_volume_m3": 1.9e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.046,
+      "initial_position_m": [
+        0.0189,
+        0.0549,
+        0.8585
+      ],
+      "final_resting_position_m": [
+        0.3786,
+        1.0989,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        29.77,
+        39.51,
+        197.34
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_9",
+      "initial_volume_m3": 1.2e-05,
+      "final_volume_m3": 1.2e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.028,
+      "initial_position_m": [
+        -0.0031,
+        0.086,
+        0.9245
+      ],
+      "final_resting_position_m": [
+        -0.0402,
+        1.1248,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -192.14,
+        -135.49,
+        140.04
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_10",
+      "initial_volume_m3": 8e-06,
+      "final_volume_m3": 8e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.02,
+      "initial_position_m": [
+        -0.0274,
+        0.1301,
+        0.9068
+      ],
+      "final_resting_position_m": [
+        -0.2733,
+        1.2957,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        41.54,
+        -129.09,
+        -58.4
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_11",
+      "initial_volume_m3": 6e-06,
+      "final_volume_m3": 6e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.014,
+      "initial_position_m": [
+        -0.0274,
+        0.0551,
+        0.9482
+      ],
+      "final_resting_position_m": [
+        -0.7309,
+        1.4707,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        58.99,
+        -227.21,
+        -65.79
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_12",
+      "initial_volume_m3": 1.8e-05,
+      "final_volume_m3": 1.8e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.043,
+      "initial_position_m": [
+        -0.0573,
+        0.0646,
+        0.9308
+      ],
+      "final_resting_position_m": [
+        -0.8129,
+        0.9171,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -107.39,
+        -38.98,
+        -62.81
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_13",
+      "initial_volume_m3": 8e-06,
+      "final_volume_m3": 8e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.019,
+      "initial_position_m": [
+        -0.0977,
+        0.0772,
+        0.9069
+      ],
+      "final_resting_position_m": [
+        -1.0081,
+        0.7958,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -108.04,
+        -52.55,
+        170.38
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_14",
+      "initial_volume_m3": 2.1e-05,
+      "final_volume_m3": 2.1e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.049,
+      "initial_position_m": [
+        -0.072,
+        0.0534,
+        0.9602
+      ],
+      "final_resting_position_m": [
+        -0.9257,
+        0.6862,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        107.14,
+        36.48,
+        202.92
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_15",
+      "initial_volume_m3": 1.5e-05,
+      "final_volume_m3": 1.5e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.036,
+      "initial_position_m": [
+        -0.1017,
+        0.0334,
+        0.7885
+      ],
+      "final_resting_position_m": [
+        -0.8443,
+        0.2776,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        126.53,
+        121.03,
+        -45.52
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_16",
+      "initial_volume_m3": 9e-06,
+      "final_volume_m3": 9e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.021,
+      "initial_position_m": [
+        -0.06,
+        0.0118,
+        0.9542
+      ],
+      "final_resting_position_m": [
+        -1.6637,
+        0.3286,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -78.63,
+        -164.81,
+        280.26
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_17",
+      "initial_volume_m3": 1.8e-05,
+      "final_volume_m3": 1.8e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.043,
+      "initial_position_m": [
+        -0.1239,
+        -0.01,
+        0.7541
+      ],
+      "final_resting_position_m": [
+        -1.0116,
+        -0.0814,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        58.05,
+        -109.98,
+        123.77
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_18",
+      "initial_volume_m3": 4e-06,
+      "final_volume_m3": 4e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.01,
+      "initial_position_m": [
+        -0.1317,
+        -0.015,
+        0.905
+      ],
+      "final_resting_position_m": [
+        -1.138,
+        -0.1297,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -174.91,
+        -38.38,
+        -68.14
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_19",
+      "initial_volume_m3": 1.6e-05,
+      "final_volume_m3": 1.6e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.039,
+      "initial_position_m": [
+        -0.0535,
+        -0.0154,
+        0.8764
+      ],
+      "final_resting_position_m": [
+        -1.1654,
+        -0.336,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -81.06,
+        -13.93,
+        51.25
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_20",
+      "initial_volume_m3": 6e-06,
+      "final_volume_m3": 6e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.014,
+      "initial_position_m": [
+        -0.0856,
+        -0.0445,
+        0.7589
+      ],
+      "final_resting_position_m": [
+        -0.5458,
+        -0.2841,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -84.0,
+        -25.28,
+        -104.74
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_21",
+      "initial_volume_m3": 1.6e-05,
+      "final_volume_m3": 1.6e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.038,
+      "initial_position_m": [
+        -0.0444,
+        -0.0496,
+        0.9638
+      ],
+      "final_resting_position_m": [
+        -0.99,
+        -1.1077,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -210.14,
+        14.93,
+        95.92
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_22",
+      "initial_volume_m3": 5e-06,
+      "final_volume_m3": 5e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.012,
+      "initial_position_m": [
+        -0.0588,
+        -0.1017,
+        0.897
+      ],
+      "final_resting_position_m": [
+        -0.5742,
+        -0.9932,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -23.42,
+        58.14,
+        143.5
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_23",
+      "initial_volume_m3": 1e-05,
+      "final_volume_m3": 1e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.024,
+      "initial_position_m": [
+        -0.0227,
+        -0.0661,
+        0.8717
+      ],
+      "final_resting_position_m": [
+        -0.3517,
+        -1.0254,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        0.71,
+        4.83,
+        -86.43
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_24",
+      "initial_volume_m3": 5e-06,
+      "final_volume_m3": 5e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.011,
+      "initial_position_m": [
+        -0.012,
+        -0.1147,
+        0.7606
+      ],
+      "final_resting_position_m": [
+        -0.1025,
+        -0.9837,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        121.33,
+        -27.13,
+        -25.51
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_25",
+      "initial_volume_m3": 1.2e-05,
+      "final_volume_m3": 1.2e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.029,
+      "initial_position_m": [
+        -0.0014,
+        -0.0506,
+        0.9075
+      ],
+      "final_resting_position_m": [
+        -0.0369,
+        -1.3208,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -215.81,
+        -164.53,
+        -117.79
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_26",
+      "initial_volume_m3": 1.2e-05,
+      "final_volume_m3": 1.2e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.029,
+      "initial_position_m": [
+        0.0421,
+        -0.1188,
+        0.7892
+      ],
+      "final_resting_position_m": [
+        0.2613,
+        -0.7377,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -157.14,
+        153.92,
+        131.58
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_27",
+      "initial_volume_m3": 1.1e-05,
+      "final_volume_m3": 1.1e-05,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.026,
+      "initial_position_m": [
+        0.0237,
+        -0.0491,
+        0.954
+      ],
+      "final_resting_position_m": [
+        0.6929,
+        -1.4354,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -126.34,
+        -146.88,
+        -21.99
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_28",
+      "initial_volume_m3": 9e-06,
+      "final_volume_m3": 9e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.022,
+      "initial_position_m": [
+        0.0542,
+        -0.0848,
+        0.8287
+      ],
+      "final_resting_position_m": [
+        0.7305,
+        -1.1424,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        177.03,
+        -12.54,
+        -58.3
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_29",
+      "initial_volume_m3": 5e-06,
+      "final_volume_m3": 5e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.012,
+      "initial_position_m": [
+        0.0923,
+        -0.0964,
+        0.8112
+      ],
+      "final_resting_position_m": [
+        0.8118,
+        -0.8479,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        32.59,
+        -169.05,
+        -51.31
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_30",
+      "initial_volume_m3": 8e-06,
+      "final_volume_m3": 8e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.02,
+      "initial_position_m": [
+        0.0401,
+        -0.0274,
+        0.7617
+      ],
+      "final_resting_position_m": [
+        0.9161,
+        -0.6264,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -9.41,
+        -179.44,
+        62.9
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_31",
+      "initial_volume_m3": 6e-06,
+      "final_volume_m3": 6e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.015,
+      "initial_position_m": [
+        0.0439,
+        -0.0141,
+        0.9775
+      ],
+      "final_resting_position_m": [
+        1.2095,
+        -0.3888,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -60.06,
+        -188.91,
+        -32.63
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_AggregateChunk_32",
+      "initial_volume_m3": 9e-06,
+      "final_volume_m3": 9e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.021,
+      "initial_position_m": [
+        0.0585,
+        -0.0092,
+        0.8763
+      ],
+      "final_resting_position_m": [
+        1.0546,
+        -0.1658,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -29.42,
+        14.85,
+        -35.01
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_1",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.004,
+      "initial_position_m": [
+        0.0033,
+        -0.0363,
+        0.7493
+      ],
+      "final_resting_position_m": [
+        0.104,
+        -1.1373,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        29.3,
+        208.6,
+        218.95
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_2",
+      "initial_volume_m3": 0.0,
+      "final_volume_m3": 0.0,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        0.0289,
+        0.0019,
+        0.7985
+      ],
+      "final_resting_position_m": [
+        1.0188,
+        0.0668,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        156.76,
+        -120.41,
+        49.43
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_3",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.005,
+      "initial_position_m": [
+        0.0293,
+        -0.0637,
+        0.7472
+      ],
+      "final_resting_position_m": [
+        0.2935,
+        -0.6391,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        125.81,
+        54.41,
+        120.28
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_4",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.1158,
+        0.008,
+        0.838
+      ],
+      "final_resting_position_m": [
+        1.0819,
+        0.0746,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        234.24,
+        156.87,
+        201.35
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_5",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        -0.0144,
+        0.0648,
+        0.8941
+      ],
+      "final_resting_position_m": [
+        -0.3629,
+        1.6372,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -116.12,
+        219.57,
+        356.42
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_6",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        -0.0407,
+        -0.0186,
+        0.7991
+      ],
+      "final_resting_position_m": [
+        -0.8052,
+        -0.3677,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        96.67,
+        35.07,
+        96.54
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_7",
+      "initial_volume_m3": 0.0,
+      "final_volume_m3": 0.0,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        -0.0595,
+        -0.0351,
+        0.8307
+      ],
+      "final_resting_position_m": [
+        -1.2306,
+        -0.7262,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        256.32,
+        -190.12,
+        -114.86
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_8",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.004,
+      "initial_position_m": [
+        -0.0634,
+        -0.1147,
+        0.7351
+      ],
+      "final_resting_position_m": [
+        -0.3377,
+        -0.6115,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -42.43,
+        157.06,
+        -109.38
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_9",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.0295,
+        -0.0737,
+        0.7819
+      ],
+      "final_resting_position_m": [
+        0.3328,
+        -0.8309,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        184.29,
+        -178.21,
+        8.91
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_10",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.003,
+      "initial_position_m": [
+        0.0553,
+        0.0738,
+        0.8584
+      ],
+      "final_resting_position_m": [
+        0.6828,
+        0.9119,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -124.38,
+        -216.22,
+        270.55
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_11",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.004,
+      "initial_position_m": [
+        -0.0096,
+        -0.0204,
+        0.7418
+      ],
+      "final_resting_position_m": [
+        -0.2857,
+        -0.6036,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -60.61,
+        91.47,
+        160.8
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_12",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.004,
+      "initial_position_m": [
+        -0.0211,
+        0.0305,
+        0.9736
+      ],
+      "final_resting_position_m": [
+        -0.5413,
+        0.7841,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -251.88,
+        -272.26,
+        98.8
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_13",
+      "initial_volume_m3": 0.0,
+      "final_volume_m3": 0.0,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        0.0461,
+        0.1215,
+        0.8319
+      ],
+      "final_resting_position_m": [
+        0.5522,
+        1.4558,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        316.54,
+        163.05,
+        337.62
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_14",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.004,
+      "initial_position_m": [
+        0.0373,
+        -0.0458,
+        0.8763
+      ],
+      "final_resting_position_m": [
+        0.7624,
+        -0.936,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        12.74,
+        -64.5,
+        149.31
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_15",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        0.0505,
+        0.1056,
+        0.964
+      ],
+      "final_resting_position_m": [
+        0.5247,
+        1.0975,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        237.94,
+        -140.68,
+        -268.32
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_16",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.004,
+      "initial_position_m": [
+        -0.1363,
+        0.0105,
+        0.8279
+      ],
+      "final_resting_position_m": [
+        -1.3232,
+        0.1016,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        234.54,
+        27.21,
+        -20.27
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_17",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.0662,
+        0.0474,
+        0.9599
+      ],
+      "final_resting_position_m": [
+        1.2267,
+        0.8786,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -87.66,
+        236.04,
+        184.96
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_18",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.003,
+      "initial_position_m": [
+        0.0037,
+        -0.0201,
+        0.9075
+      ],
+      "final_resting_position_m": [
+        0.2935,
+        -1.583,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        382.14,
+        99.61,
+        -373.21
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_19",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.005,
+      "initial_position_m": [
+        -0.003,
+        -0.1138,
+        0.9445
+      ],
+      "final_resting_position_m": [
+        -0.041,
+        -1.5562,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        245.13,
+        14.58,
+        -218.28
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_20",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.0105,
+        -0.023,
+        0.9889
+      ],
+      "final_resting_position_m": [
+        0.5169,
+        -1.1371,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        0.41,
+        4.41,
+        25.19
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_21",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        0.0513,
+        0.0201,
+        0.907
+      ],
+      "final_resting_position_m": [
+        1.5811,
+        0.6184,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        140.41,
+        316.27,
+        253.97
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_22",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.0114,
+        -0.074,
+        0.9879
+      ],
+      "final_resting_position_m": [
+        0.3008,
+        -1.9506,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        60.43,
+        -388.43,
+        -155.57
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_23",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        -0.0167,
+        -0.0327,
+        0.8281
+      ],
+      "final_resting_position_m": [
+        -0.3952,
+        -0.7745,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        253.05,
+        -103.63,
+        -93.94
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_24",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.003,
+      "initial_position_m": [
+        0.0385,
+        0.0394,
+        0.9102
+      ],
+      "final_resting_position_m": [
+        0.9658,
+        0.9899,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -68.7,
+        288.65,
+        299.21
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_25",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.0601,
+        0.0582,
+        1.0015
+      ],
+      "final_resting_position_m": [
+        1.2204,
+        1.1822,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        199.16,
+        -157.88,
+        113.71
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_26",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.004,
+      "initial_position_m": [
+        0.0527,
+        -0.0036,
+        0.8471
+      ],
+      "final_resting_position_m": [
+        1.5618,
+        -0.1065,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        337.09,
+        51.46,
+        -7.7
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_27",
+      "initial_volume_m3": 0.0,
+      "final_volume_m3": 0.0,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        0.0532,
+        0.0841,
+        0.765
+      ],
+      "final_resting_position_m": [
+        0.6234,
+        0.986,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -58.21,
+        193.02,
+        67.82
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_28",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.003,
+      "initial_position_m": [
+        -0.0323,
+        -0.0015,
+        0.7612
+      ],
+      "final_resting_position_m": [
+        -1.0723,
+        -0.0503,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        275.9,
+        -211.0,
+        -185.51
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_29",
+      "initial_volume_m3": 0.0,
+      "final_volume_m3": 0.0,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        -0.0315,
+        0.0086,
+        0.9839
+      ],
+      "final_resting_position_m": [
+        -1.7121,
+        0.4661,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -348.07,
+        -61.19,
+        -222.31
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_30",
+      "initial_volume_m3": 0.0,
+      "final_volume_m3": 0.0,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        -0.1164,
+        -0.0168,
+        0.9941
+      ],
+      "final_resting_position_m": [
+        -1.7415,
+        -0.2514,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        0.01,
+        -397.61,
+        -200.73
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_31",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.004,
+      "initial_position_m": [
+        0.0402,
+        0.0361,
+        0.8673
+      ],
+      "final_resting_position_m": [
+        0.9384,
+        0.8422,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        345.33,
+        96.68,
+        -224.79
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_32",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        -0.0278,
+        0.075,
+        0.8116
+      ],
+      "final_resting_position_m": [
+        -0.5277,
+        1.4224,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -299.0,
+        133.88,
+        52.07
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_33",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.003,
+      "initial_position_m": [
+        -0.0331,
+        0.1018,
+        0.8921
+      ],
+      "final_resting_position_m": [
+        -0.4048,
+        1.2434,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -151.88,
+        -105.48,
+        -149.67
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_34",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        -0.083,
+        -0.0608,
+        0.927
+      ],
+      "final_resting_position_m": [
+        -1.0689,
+        -0.7836,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -117.95,
+        226.32,
+        -327.91
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_35",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.003,
+      "initial_position_m": [
+        0.0289,
+        0.0229,
+        0.8531
+      ],
+      "final_resting_position_m": [
+        1.0122,
+        0.8041,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -219.22,
+        -185.34,
+        -75.63
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_36",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.005,
+      "initial_position_m": [
+        -0.0869,
+        0.0049,
+        0.7354
+      ],
+      "final_resting_position_m": [
+        -0.7253,
+        0.0408,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -10.99,
+        58.55,
+        -99.4
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_37",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        -0.0215,
+        -0.0023,
+        0.9153
+      ],
+      "final_resting_position_m": [
+        -1.3755,
+        -0.149,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        42.77,
+        -128.29,
+        261.35
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_38",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.003,
+      "initial_position_m": [
+        -0.0535,
+        -0.0233,
+        0.9615
+      ],
+      "final_resting_position_m": [
+        -1.8063,
+        -0.7883,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        90.26,
+        75.62,
+        313.86
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_39",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.004,
+      "initial_position_m": [
+        0.0489,
+        0.0131,
+        0.8012
+      ],
+      "final_resting_position_m": [
+        1.0907,
+        0.2925,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        188.11,
+        -9.06,
+        96.72
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_40",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.0574,
+        -0.1103,
+        0.9706
+      ],
+      "final_resting_position_m": [
+        0.6524,
+        -1.2528,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        267.67,
+        -62.56,
+        -188.38
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_41",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        -0.0381,
+        0.105,
+        0.7516
+      ],
+      "final_resting_position_m": [
+        -0.248,
+        0.6834,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        53.45,
+        -51.91,
+        -85.41
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_42",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.005,
+      "initial_position_m": [
+        -0.0303,
+        0.0209,
+        0.9365
+      ],
+      "final_resting_position_m": [
+        -0.8175,
+        0.5641,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        2.26,
+        -50.05,
+        218.63
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_43",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.0211,
+        0.0131,
+        0.9701
+      ],
+      "final_resting_position_m": [
+        1.8128,
+        1.1263,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        154.31,
+        43.61,
+        129.56
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_44",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.0385,
+        0.0136,
+        0.7515
+      ],
+      "final_resting_position_m": [
+        0.7398,
+        0.2612,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -142.0,
+        -92.78,
+        122.18
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_45",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.0356,
+        0.1054,
+        0.9139
+      ],
+      "final_resting_position_m": [
+        0.4079,
+        1.2067,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -66.56,
+        -81.75,
+        52.8
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_46",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.004,
+      "initial_position_m": [
+        0.0429,
+        -0.004,
+        0.8411
+      ],
+      "final_resting_position_m": [
+        1.1812,
+        -0.1109,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -270.71,
+        68.57,
+        98.27
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_47",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        0.0616,
+        0.0598,
+        0.8315
+      ],
+      "final_resting_position_m": [
+        0.7609,
+        0.7392,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        40.06,
+        203.1,
+        -190.66
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_48",
+      "initial_volume_m3": 0.0,
+      "final_volume_m3": 0.0,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        -0.1111,
+        0.0001,
+        0.955
+      ],
+      "final_resting_position_m": [
+        -1.8882,
+        0.001,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        71.95,
+        236.07,
+        138.81
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_49",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.0009,
+        -0.0681,
+        0.9655
+      ],
+      "final_resting_position_m": [
+        0.0178,
+        -1.3856,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -232.51,
+        144.76,
+        -287.35
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_50",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.004,
+      "initial_position_m": [
+        -0.0396,
+        -0.0091,
+        0.8396
+      ],
+      "final_resting_position_m": [
+        -1.1706,
+        -0.2681,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        367.37,
+        -246.02,
+        -354.57
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_51",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.005,
+      "initial_position_m": [
+        0.0327,
+        0.0214,
+        0.8581
+      ],
+      "final_resting_position_m": [
+        0.7216,
+        0.4716,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -71.6,
+        233.89,
+        13.34
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_52",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.004,
+      "initial_position_m": [
+        -0.0138,
+        0.0456,
+        0.7629
+      ],
+      "final_resting_position_m": [
+        -0.3986,
+        1.3169,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -28.41,
+        -82.5,
+        285.87
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_53",
+      "initial_volume_m3": 0.0,
+      "final_volume_m3": 0.0,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        0.0666,
+        0.0312,
+        0.8915
+      ],
+      "final_resting_position_m": [
+        1.2007,
+        0.5633,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        92.14,
+        166.85,
+        -316.84
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_54",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.049,
+        0.0639,
+        0.9349
+      ],
+      "final_resting_position_m": [
+        0.7432,
+        0.9697,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        55.17,
+        -299.11,
+        225.77
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_55",
+      "initial_volume_m3": 0.0,
+      "final_volume_m3": 0.0,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        -0.1052,
+        -0.0434,
+        0.8955
+      ],
+      "final_resting_position_m": [
+        -1.5146,
+        -0.6249,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -301.76,
+        129.8,
+        70.01
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_56",
+      "initial_volume_m3": 0.0,
+      "final_volume_m3": 0.0,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        0.0691,
+        -0.0332,
+        0.8601
+      ],
+      "final_resting_position_m": [
+        1.3109,
+        -0.6302,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        255.89,
+        -67.54,
+        293.11
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_57",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.003,
+      "initial_position_m": [
+        -0.1196,
+        0.0061,
+        0.8228
+      ],
+      "final_resting_position_m": [
+        -1.7488,
+        0.0888,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        275.45,
+        -143.41,
+        66.93
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_58",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.004,
+      "initial_position_m": [
+        0.0491,
+        -0.0313,
+        0.786
+      ],
+      "final_resting_position_m": [
+        0.9739,
+        -0.6214,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -105.16,
+        229.7,
+        -237.16
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_59",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.0486,
+        0.0023,
+        0.998
+      ],
+      "final_resting_position_m": [
+        1.569,
+        0.0755,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -364.85,
+        -329.36,
+        121.02
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_60",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.003,
+      "initial_position_m": [
+        -0.062,
+        -0.0435,
+        0.8811
+      ],
+      "final_resting_position_m": [
+        -0.9763,
+        -0.6848,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -217.29,
+        174.7,
+        25.05
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_61",
+      "initial_volume_m3": 0.0,
+      "final_volume_m3": 0.0,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        0.084,
+        -0.0716,
+        0.9118
+      ],
+      "final_resting_position_m": [
+        1.4737,
+        -1.2563,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -97.98,
+        -122.74,
+        -333.99
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_62",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.001,
+      "initial_position_m": [
+        0.0905,
+        -0.0801,
+        0.971
+      ],
+      "final_resting_position_m": [
+        1.3742,
+        -1.2153,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -399.24,
+        -369.37,
+        -287.95
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_63",
+      "initial_volume_m3": 1e-06,
+      "final_volume_m3": 1e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.002,
+      "initial_position_m": [
+        0.1045,
+        0.037,
+        0.8912
+      ],
+      "final_resting_position_m": [
+        1.445,
+        0.5118,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -142.65,
+        165.25,
+        25.08
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    },
+    {
+      "object_id": "Concrete_Gravel_64",
+      "initial_volume_m3": 2e-06,
+      "final_volume_m3": 2e-06,
+      "volume_delta_percent": 0.0,
+      "material": "PBR_Concrete_C45_Fracture_v3",
+      "mass_kg": 0.005,
+      "initial_position_m": [
+        -0.047,
+        0.0928,
+        0.7766
+      ],
+      "final_resting_position_m": [
+        -0.3426,
+        0.6768,
+        0.732
+      ],
+      "final_resting_rotation_deg": [
+        -95.09,
+        87.72,
+        136.51
+      ],
+      "collision_state": "REST_ON_ANVIL_BED",
+      "boundary_verified": true
+    }
+  ]
+}

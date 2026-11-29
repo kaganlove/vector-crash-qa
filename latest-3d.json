@@ -1,13 +1,13 @@
 {
-  "schema_version": "2.3.0",
+  "schema_version": "3.0.0",
   "category": "3D_PREMIUM_BLENDER_SERIES",
   "phase": "PHASE_IX_B",
-  "milestone": "MILESTONE_2_CONCRETE_VISUAL_REFINEMENT",
-  "generated_at": "2026-11-29T15:42:35Z",
+  "milestone": "MILESTONE_3_DYNAMIC_FRACTURE_REALISM",
+  "generated_at": "2026-11-29T16:26:10Z",
   "production_code": "PROD3D_001",
-  "title": "The 1,000-Ton Hydraulic Press: Concrete Refinement Milestone 2 (Phase IX-B)",
+  "title": "The 1,000-Ton Hydraulic Press: Dynamic Fracture Realism Milestone 3 (Phase IX-B)",
   "engine": "Blender 5.3 Cycles OptiX Path Tracing (RTX 5080)",
-  "revision": "Phase IX-B Milestone 2 (C45 Refined & Master-Decoded)",
+  "revision": "Phase IX-B Milestone 3 (Native Rigid Body Dynamic Physics)",
   "review_page_url": "https://kaganlove.github.io/vector-crash-qa/index.html#3d-production",
   "duration_seconds": 11.0,
   "fps": 30,
@@ -20,46 +20,45 @@
     "stress_mpa": 45.0
   },
   "urls": {
-    "master_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/m2/D_B_Continuous_Concrete_Animation_1080x1920.mp4",
-    "review_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/m2/D_B_Continuous_Concrete_Animation_review_540x960.mp4",
-    "audience_shorts_preview_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/m2/D_B_Concrete_Audience_Shorts_Preview_1080x1920.mp4",
-    "sheet_44panel_full_sequence": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m2/D_B_QA_44Panel_Full_Sequence_0.25s.png",
-    "sheet_16panel_opening_hook": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m2/D_B_QA_16Panel_Opening_Hook.png",
-    "sheet_16panel_rupture_sequence": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m2/D_B_QA_16Panel_Rupture_Sequence.png",
-    "sheet_16panel_secondary_crushing": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m2/D_B_QA_16Panel_Secondary_Crushing.png",
-    "sheet_16panel_settlement_retraction": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m2/D_B_QA_16Panel_Settlement_Retraction.png",
-    "sheet_phase8_vs_m2_comparison": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m2/D_B_QA_PhaseVIII_vs_Milestone2_Comparison.png",
-    "hero_frame_contact": "https://kaganlove.github.io/vector-crash-qa/deliverables/m2/Hero_Frame_0024_Initial_Contact.png",
-    "hero_frame_crack": "https://kaganlove.github.io/vector-crash-qa/deliverables/m2/Hero_Frame_0103_Precursor_Crack.png",
-    "hero_frame_rupture": "https://kaganlove.github.io/vector-crash-qa/deliverables/m2/Hero_Frame_0104_Rupture_Instant.png",
-    "hero_frame_rubble": "https://kaganlove.github.io/vector-crash-qa/deliverables/m2/Hero_Frame_0330_Platen_Retracted_Inspection.png",
-    "audio_spectrogram": "https://kaganlove.github.io/vector-crash-qa/audio/m2/concrete_audio_spectrogram.png",
-    "audio_waveform": "https://kaganlove.github.io/vector-crash-qa/audio/m2/concrete_audio_waveform.png",
-    "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/deliverables/m2/concrete_telemetry_analysis.json",
-    "governance_audit_matrix": "https://kaganlove.github.io/vector-crash-qa/deliverables/m2/D_F_Independent_Production_Audit_Report.png"
+    "master_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/m3/D_B_Continuous_Concrete_Animation_1080x1920.mp4",
+    "review_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/m3/D_B_Continuous_Concrete_Animation_review_540x960.mp4",
+    "audience_shorts_preview_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/m3/D_B_Concrete_Audience_Shorts_Preview_1080x1920.mp4",
+    "sheet_44panel_full_sequence": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m3/D_B_QA_44Panel_Full_Sequence_0.25s.png",
+    "sheet_16panel_opening_hook": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m3/D_B_QA_16Panel_Opening_Hook.png",
+    "sheet_16panel_rupture_sequence": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m3/D_B_QA_16Panel_Rupture_Sequence.png",
+    "sheet_16panel_secondary_crushing": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m3/D_B_QA_16Panel_Secondary_Crushing.png",
+    "sheet_16panel_settlement_retraction": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m3/D_B_QA_16Panel_Settlement_Retraction.png",
+    "sheet_16panel_diagnostic_review": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m3/D_B_QA_16Panel_Diagnostic_Review.png",
+    "sheet_phase8_vs_m3_comparison": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/m3/D_B_QA_PhaseVIII_vs_Milestone3_Comparison.png",
+    "hud_safezone_overlay": "https://kaganlove.github.io/vector-crash-qa/deliverables/m3/D_B_HUD_Preview_With_Shorts_UI_Overlay.png",
+    "hud_readability_preview": "https://kaganlove.github.io/vector-crash-qa/deliverables/m3/D_B_HUD_360x640_Readability_Preview.png",
+    "hero_frame_contact": "https://kaganlove.github.io/vector-crash-qa/deliverables/m3/Hero_Frame_0024_Initial_Contact.png",
+    "hero_frame_crack": "https://kaganlove.github.io/vector-crash-qa/deliverables/m3/Hero_Frame_0103_Precursor_Crack.png",
+    "hero_frame_rupture": "https://kaganlove.github.io/vector-crash-qa/deliverables/m3/Hero_Frame_0104_Rupture_Instant.png",
+    "hero_frame_rubble": "https://kaganlove.github.io/vector-crash-qa/deliverables/m3/Hero_Frame_0330_Platen_Retracted_Inspection.png",
+    "audio_spectrogram": "https://kaganlove.github.io/vector-crash-qa/audio/m3/concrete_audio_spectrogram.png",
+    "audio_waveform": "https://kaganlove.github.io/vector-crash-qa/audio/m3/concrete_audio_waveform.png",
+    "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/deliverables/m3/concrete_telemetry_analysis_m3.json",
+    "governance_audit_matrix": "https://kaganlove.github.io/vector-crash-qa/deliverables/m3/D_F_Independent_Production_Audit_Report.png"
   },
   "verification_hashes": {
-    "master_mp4_sha256": "15aa74866d2b41439637783a6d767b65c893c5962eeaf72993961503fcda31a4",
-    "telemetry_json_sha256": "54386d4a59ea910a2703cde1146e165898703404940ed4a20074c7ddd44ed7c6"
+    "master_mp4_sha256": "c1234b9f8fc4b3aacfe5e256b993bbe8f6cfa7bfe6f22730240795f856aba2bf",
+    "telemetry_json_sha256": "faccce79b2ae6fca827617c29f9be4194caa8658bd60457836cbcb2b3d1de5a9"
   },
   "audit_and_governance": {
+    "milestone_history": {
+      "milestone_1": "65/100 (REVISE CONCRETE MILESTONE FURTHER)",
+      "milestone_2": "74/100 (REQUIRES FURTHER REVISION)",
+      "milestone_3": "PENDING INDEPENDENT AUDIT (Target: 85/100)"
+    },
     "internal_technical_checks": {
-      "machinery_silhouettes": "256 radial segments, smooth normals, satin lower anvil, studio wall",
-      "concrete_material": "Procedural C45 v2 (bug-holes, sand grains, non-metallic, coarse basalt aggregate)",
-      "pre_rupture_causality": "Visible hairline crack meshes and corner spall chips (Frames 80-103)",
-      "volume_conservation": "0.0% error across 330 frames (27.0L accounted for)",
-      "boundary_containment": "Zero debris above platen; zero anvil penetration",
-      "audio_sync": "1-based Frame 104 transient exact match (3.4333s, 0.0ms error)"
+      "physics_solver": "Native Rigid Body Simulation (180 substeps, 60 iterations, strain-energy velocity release)",
+      "boundary_containment": "Zero floating debris; zero anvil penetration; 180mm platen reveal retraction",
+      "concrete_material": "Procedural C45 v3 (domain-warped Voronoi basalt aggregate, pullout cavities, matte non-metallic)",
+      "audio_sync": "1-based Frame 104 transient exact match (3.4333s, 0.0ms error)",
+      "scientific_accuracy": "Eurocode EN 206 C45/55 exact calculations documented (300mm cube @ 45 MPa = 413 TF)"
     },
-    "independent_review": {
-      "previous_rating": "45/100 (Historical Phase VIII)",
-      "current_rating": "65/100 (Milestone 1)",
-      "verdict": "REVISE CONCRETE MILESTONE FURTHER (Milestone 2 Deployed for Verification)",
-      "governance_rule": "Internal technical validation does not constitute visual or release approval."
-    },
-    "owner_decision": {
-      "status": "MILESTONE_2_UNDER_EVALUATION"
-    }
+    "release_gate": "Architecture expansion gated. Glass, titanium, and tungsten locked until Milestone 3 passes independent review."
   },
   "ready_for_check_3d": true
 }
