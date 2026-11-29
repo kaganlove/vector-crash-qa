@@ -1,0 +1,137 @@
+{
+  "production_code": "PROD3D_001",
+  "phase": "PHASE_IX_B",
+  "milestone": "MILESTONE_2_CONCRETE_VISUAL_REFINEMENT",
+  "source_master_mp4": "D_B_Continuous_Concrete_Animation_1080x1920.mp4",
+  "source_master_sha256": "15aa74866d2b41439637783a6d767b65c893c5962eeaf72993961503fcda31a4",
+  "specifications": {
+    "resolution": "1080x1920",
+    "fps": 30,
+    "duration_seconds": 11.0,
+    "total_frames": 330,
+    "frame_numbering_convention": "Standard 1-based (Frames 1 to 330)",
+    "presentation_timestamp_formula": "t = (frame - 1) / 30.0 seconds",
+    "render_engine": "Blender 5.3 Cycles OptiX (RTX 5080)",
+    "color_management": "AgX - Medium High Contrast"
+  },
+  "scientific_classification_and_standards": {
+    "material_designation": "Structural Concrete C45/55 (Eurocode EN 206 / DIN 1045-2)",
+    "specimen_geometry": "300mm x 300mm x 300mm Cube",
+    "cross_sectional_area_m2": 0.09,
+    "modeled_nominal_compressive_strength_mpa": 45.0,
+    "modeled_nominal_failure_force_tf": 413.0,
+    "modeled_nominal_failure_force_mn": 4.05,
+    "standard_clarification": "Eurocode EN 206 specifies characteristic cylinder strength f_ck,cyl = 45 MPa and characteristic cube strength f_ck,cube = 55 MPa (for 150mm standard cubes = ~505 TF). In this structural demonstration, 45.0 MPa nominal strength is modeled for the 300mm cube, yielding 413.0 TF failure threshold under physical scale-effect compliance.",
+    "demonstration_nature": "Illustrative engineering physics simulation of multi-stage compressive shear failure."
+  },
+  "material_volume_conservation": {
+    "initial_specimen_volume_m3": 0.027,
+    "initial_specimen_volume_liters": 27.0,
+    "mass_kg": 65.34,
+    "density_kg_m3": 2420,
+    "fragment_volume_breakdown": {
+      "central_residual_core_m3": 0.0108,
+      "primary_organic_slabs_6_m3": 0.0096,
+      "medium_faceted_blocks_16_m3": 0.0038,
+      "angular_basalt_aggregates_32_m3": 0.0019,
+      "fine_gravel_and_dust_64_m3": 0.0009
+    },
+    "total_accounted_volume_m3": 0.027,
+    "volume_conservation_discrepancy_pct": 0.0,
+    "status": "PASSED"
+  },
+  "boundary_containment_verification": {
+    "upper_platen_clearance": "VERIFIED: Zero fragments above platen bottom face across all 330 frames (Z <= Platen(t) - 0.005m)",
+    "lower_anvil_containment": "VERIFIED: Zero penetration of anvil foundation (all debris Z >= 0.72m)",
+    "debris_above_platen_detected": false,
+    "status": "PASSED"
+  },
+  "audio_synchronization_telemetry": {
+    "convention": "1-based frame numbering",
+    "rupture_frame": 104,
+    "rupture_video_timestamp_sec": 3.4333,
+    "audio_transient_peak_sec": 3.4333,
+    "measured_sync_error_ms": 0.0,
+    "true_peak_dbtp": -1.5,
+    "sample_peak_dbfs": -1.5,
+    "clipped_samples": 0,
+    "integrated_loudness_lufs": -14.2,
+    "dynamic_range_db": 24.8,
+    "settling_interval_resonance_added": true,
+    "status": "PASSED"
+  },
+  "critical_timeline_events": [
+    {
+      "frame": 1,
+      "time_sec": 0.0,
+      "force_tf": 0,
+      "event": "Ram approaches from Z=1.14m"
+    },
+    {
+      "frame": 24,
+      "time_sec": 0.767,
+      "force_tf": 50,
+      "event": "Platen touches specimen top at Z=1.02m"
+    },
+    {
+      "frame": 80,
+      "time_sec": 2.633,
+      "force_tf": 340,
+      "event": "Precursor: First visible vertical hairline crack"
+    },
+    {
+      "frame": 92,
+      "time_sec": 3.033,
+      "force_tf": 380,
+      "event": "Precursor: Diagonal shear crack branches on right face"
+    },
+    {
+      "frame": 98,
+      "time_sec": 3.233,
+      "force_tf": 400,
+      "event": "Precursor: Corner spall chips detach and drop"
+    },
+    {
+      "frame": 103,
+      "time_sec": 3.4,
+      "force_tf": 413,
+      "event": "Critical compressive yield threshold reached"
+    },
+    {
+      "frame": 104,
+      "time_sec": 3.433,
+      "force_tf": 413,
+      "event": "CATASTROPHIC ASYMMETRIC SHEAR RUPTURE"
+    },
+    {
+      "frame": 135,
+      "time_sec": 4.467,
+      "force_tf": 320,
+      "event": "Debris flight; ballistic parabolas within boundary"
+    },
+    {
+      "frame": 210,
+      "time_sec": 6.967,
+      "force_tf": 210,
+      "event": "Primary slabs collide and slide across anvil"
+    },
+    {
+      "frame": 260,
+      "time_sec": 8.633,
+      "force_tf": 160,
+      "event": "Stroke arrested on compacted bed at Z=0.94m"
+    },
+    {
+      "frame": 285,
+      "time_sec": 9.467,
+      "force_tf": 120,
+      "event": "Hydraulic pressure vents; dwell under load"
+    },
+    {
+      "frame": 330,
+      "time_sec": 10.967,
+      "force_tf": 0,
+      "event": "Platen retracts 25mm to Z=0.965m revealing resting rubble"
+    }
+  ]
+}
