@@ -1,0 +1,51 @@
+{
+  "schema_version": "5.1.0",
+  "phase": "PHASE_X",
+  "pilot_id": "PILOT_TITANIUM_001",
+  "material_name": "Titanium Alloy Ti-6Al-4V (Grade 5)",
+  "engineering_standard": "ASTM B348 / ASTM E9",
+  "response_category": "Ductile Compressive Plastic Deformation",
+  "specimen_geometry": {
+    "shape": "Solid Cylindrical Billet (Disclosed Scaled Test Geometry)",
+    "dimensions_mm": {
+      "diameter": 120.0,
+      "height": 240.0
+    },
+    "volume_liters": 2.714,
+    "density_g_cm3": 4.43,
+    "mass_kg": 12.02,
+    "youngs_modulus_gpa": 114.0,
+    "poissons_ratio": 0.34,
+    "nominal_yield_strength_mpa": 880.0,
+    "ultimate_tensile_strength_mpa": 950.0
+  },
+  "modeled_compressive_stroke": {
+    "initial_height_mm": 240.0,
+    "compressed_final_height_mm": 205.0,
+    "compressive_stroke_depth_mm": 35.0,
+    "engineering_strain_percent": 14.58,
+    "initial_waist_diameter_mm": 120.0,
+    "deformed_barreled_waist_diameter_mm": 135.0,
+    "radial_expansion_percent": 12.5,
+    "platen_contact_ends_slip_constraint": "High friction platen-billet interface restricts end-cap lateral expansion, producing classic parabolic barreling",
+    "volume_conservation_status": "100% Volume Conserved (2.714 L, zero mass loss)"
+  },
+  "applied_force_and_stress": {
+    "press_load_limit_tf": 1000.0,
+    "press_load_limit_mn": 9.81,
+    "initial_cross_section_m2": 0.01131,
+    "nominal_compressive_stress_mpa": 868.0,
+    "yield_onset_load_tf": 101.3,
+    "yield_onset_stress_mpa": 880.0,
+    "rupture_occurred": false
+  },
+  "platen_kinematics": {
+    "approach_contact_frame": 30,
+    "contact_elevation_z_m": 0.96,
+    "contact_separation_during_compression_mm": 0.0,
+    "post_yield_retraction_stroke_mm": 120.0,
+    "platen_final_z_m": 1.045
+  },
+  "audience_facing_outcome": "PLASTIC BARRELING | 1,000 TF | NO RUPTURE \u2022 DUCTILE YIELD",
+  "dimensional_comparison_disclosure": "A standard 300mm cube of Ti-6Al-4V under 1,000 TF experiences only 109 MPa nominal stress, insufficient to cause macroscopic plastic yield. A scaled \u00d8120mm x 240mm billet was tested to demonstrate actual ASTM E9 ductile barreling within the press's 1,000 TF capacity."
+}

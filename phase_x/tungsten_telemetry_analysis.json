@@ -1,0 +1,45 @@
+{
+  "schema_version": "5.1.0",
+  "phase": "PHASE_X",
+  "pilot_id": "PILOT_TUNGSTEN_001",
+  "material_name": "Sintered Tungsten Carbide (WC-Co 6-10%)",
+  "engineering_standard": "ISO 513 / ASTM B777",
+  "response_category": "High-Stiffness Extreme Resistance",
+  "specimen_geometry": {
+    "shape": "Solid Cube",
+    "dimensions_mm": {
+      "width": 300.0,
+      "depth": 300.0,
+      "height": 300.0
+    },
+    "volume_liters": 27.0,
+    "density_g_cm3": 14.8,
+    "mass_kg": 399.6,
+    "youngs_modulus_gpa": 600.0,
+    "poissons_ratio": 0.22,
+    "ultimate_compressive_strength_mpa": 4500.0
+  },
+  "loading_and_machine_response": {
+    "press_capacity_limit_tf": 1000.0,
+    "nominal_compressive_stress_mpa": 109.0,
+    "stress_to_strength_ratio_percent": 2.42,
+    "modeled_elastic_strain_mm": 0.0545,
+    "visible_plastic_deformation": false,
+    "crack_initiation_observed": false,
+    "hydraulic_bypass_activated_frame": 140,
+    "machine_response": "1,000 TF system relief valve bypass dump; hydraulic motor stall"
+  },
+  "platen_kinematics": {
+    "approach_contact_frame": 30,
+    "contact_elevation_z_m": 1.02,
+    "stall_dwell_frames": "140 to 170",
+    "retraction_stroke_mm": 150.0,
+    "platen_final_z_m": 1.17
+  },
+  "audience_facing_outcome": "NO VISIBLE FAILURE | 1,000 TF | MACHINE STALL \u2022 ZERO CRACKING",
+  "scientific_disclosures": [
+    "Tungsten carbide exhibits extreme compressive resistance (~4,500 MPa), allowing a 300mm cube to withstand 1,000 TF with negligible elastic deformation.",
+    "Tungsten carbide is not indestructible; its low fracture toughness (K_IC ~ 10-15 MPa\u00b7m^0.5) makes it susceptible to catastrophic brittle shattering under concentrated point loads or tensile bending.",
+    "Audience outcome accurately states 'NO VISIBLE FAILURE AT 1,000 TF' rather than asserting universal invulnerability."
+  ]
+}

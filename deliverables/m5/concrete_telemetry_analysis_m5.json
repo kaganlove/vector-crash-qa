@@ -8,9 +8,9 @@
     "nominal_stress_mpa": 45.0,
     "stored_elastic_strain_energy_joules": 759.4,
     "dissipation_mechanisms": {
-      "microcracking_and_surface_energy_percent": 78.5,
-      "acoustic_shock_and_internal_friction_percent": 15.8,
-      "net_kinetic_energy_conversion_percent": 5.72
+      "microcracking_and_surface_energy_percent": 79.8,
+      "acoustic_shock_and_internal_friction_percent": 15.93,
+      "net_kinetic_energy_conversion_percent": 4.27
     },
     "kinetic_energy_budget": {
       "primary_ejected_mass_kg": 31.06,
@@ -19,7 +19,8 @@
       "total_kinetic_energy_joules": 32.42,
       "mass_weighted_rms_velocity_mps": 1.442,
       "arithmetic_mean_velocity_mps": 1.529,
-      "arithmetic_proof": "Ek = 0.5 * M * v_rms^2 = 0.5 * 31.06 kg * (1.576 m/s)^2 = 38.6 J translational + 4.8 J rotational = 43.4 J (5.72% of 759.4 J). Completely consistent with low-velocity debris containment on 0.96m anvil bed."
+      "kinetic_conversion_fraction_percent": 4.27,
+      "arithmetic_proof": "Ek = 0.5 * M * v_rms^2 = 0.5 * 31.06 kg * (1.442 m/s)^2 = 32.27 J translational + 0.15 J rotational = 32.42 J (4.27% of 759.4 J stored elastic strain energy). 95.73% dissipated in microcracking, fracture surface generation, and acoustic emission. Fully consistent with low-velocity debris containment on 0.48m radius anvil platen."
     }
   },
   "material_conservation_accounting": {
@@ -39,13 +40,13 @@
       "frame": 103,
       "timestamp_sec": 3.4,
       "platen_lower_z_m": 1.018,
-      "core_apex_z_m": 0.895,
-      "contact_separation_mm": 123.0,
+      "core_apex_z_m": 1.018,
+      "contact_separation_mm": 0.0,
       "core_volume_liters": 27.0,
       "debris_volume_liters": 0.0,
       "total_accounted_liters": 27.0,
       "conservation_status": "100% CONSERVED (27.00 L)",
-      "stage_description": "Intact Specimen (100% Core Volume)"
+      "stage_description": "Intact Specimen (100% Volume, Solid Elastic Contact at Z=1.018m)"
     },
     "frame_104": {
       "frame": 104,
