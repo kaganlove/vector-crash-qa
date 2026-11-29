@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "last_synchronized_at": "2026-11-29T07:41:29.114297Z",
+  "last_synchronized_at": "2026-11-29T07:42:49.912722Z",
   "disclaimer": "ATTENTION: Passing automated QA test suites certifies computational and physical integrity only. Independent visual review and owner authorization are strictly required for release approval.",
   "portal_urls": {
     "portal_index": "https://kaganlove.github.io/vector-crash-qa/index.html",
@@ -683,9 +683,32 @@
             "size_formatted": "3.77 MB",
             "sha256": "9a7e39f04b57b1e2b33c7af1581e484c838270cd653cb9b19bc2f2d4ea9413b8"
           },
+          "concrete_animation_review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_B_Continuous_Concrete_Animation_review_540x960.mp4",
+            "size_formatted": "454.8 KB",
+            "sha256": "f188b2315256343d7379756123b58cd6bc4c8c188d2c42ea075bb7e11ab86bf5"
+          },
           "concrete_inspection_sheet": {
             "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_B_QA_16Panel_Animation_Inspection_Sheet.png",
             "sha256": "ea494e8699e5d74612f7cb2e25d2c2a7f25ac634cb749bb2a9408e2c92fae574"
+          },
+          "concrete_rupture_sequence_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_B_QA_16Panel_Rupture_Sequence.png",
+            "sha256": "e7b34b33d052fd75b89a5b59f9989e51d269ed9e8c665e7f24ceda0345e32c60"
+          },
+          "concrete_opening_hook_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_B_QA_16Panel_Opening_Hook.png",
+            "sha256": "40579ad2626be1b567a478898d6dfeb23a4050d1927f4975ee1878509a57c019"
+          },
+          "concrete_telemetry_json": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/concrete_telemetry_analysis.json",
+            "sha256": "5bae1e6e9f88aed22c0c877930ef8f22ebb4a2abbe114d3223e5b4fd063ebed0"
+          },
+          "concrete_audio_spectrogram": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/prod3d_001/concrete_audio_spectrogram.png"
+          },
+          "concrete_audio_waveform": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/prod3d_001/concrete_audio_waveform.png"
           },
           "results_board": {
             "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_E_Audience_Shorts_Results_Board_1080x1920.png",

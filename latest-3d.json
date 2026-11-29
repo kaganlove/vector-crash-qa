@@ -1,7 +1,7 @@
 {
   "schema_version": "2.1.0",
   "category": "3D_PREMIUM_BLENDER_SERIES",
-  "generated_at": "2026-11-29T07:41:29.114012Z",
+  "generated_at": "2026-11-29T07:42:49.912423Z",
   "production_code": "PROD3D_001",
   "title": "The 1,000-Ton Hydraulic Press: Can Anything Survive? (Phase VIII)",
   "engine": "Blender Cycles OptiX Path Tracing (RTX 5080)",
@@ -26,7 +26,13 @@
     "full_episode_master_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/PROD3D_001_Sequential_Overhaul_master_1080x1920.mp4",
     "full_episode_review_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/PROD3D_001_review_540x960.mp4",
     "concrete_animation_master_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_B_Continuous_Concrete_Animation_1080x1920.mp4",
-    "concrete_inspection_sheet": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_B_QA_16Panel_Animation_Inspection_Sheet.png",
+    "concrete_animation_review_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_B_Continuous_Concrete_Animation_review_540x960.mp4",
+    "concrete_full_sequence_sheet": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_B_QA_16Panel_Animation_Inspection_Sheet.png",
+    "concrete_rupture_sequence_sheet": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_B_QA_16Panel_Rupture_Sequence.png",
+    "concrete_opening_hook_sheet": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_B_QA_16Panel_Opening_Hook.png",
+    "concrete_telemetry_json": "https://kaganlove.github.io/vector-crash-qa/deliverables/concrete_telemetry_analysis.json",
+    "concrete_audio_spectrogram": "https://kaganlove.github.io/vector-crash-qa/audio/prod3d_001/concrete_audio_spectrogram.png",
+    "concrete_audio_waveform": "https://kaganlove.github.io/vector-crash-qa/audio/prod3d_001/concrete_audio_waveform.png",
     "results_board": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_E_Audience_Shorts_Results_Board_1080x1920.png",
     "audit_matrix_report": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_F_Independent_Production_Audit_Report.png"
   },
