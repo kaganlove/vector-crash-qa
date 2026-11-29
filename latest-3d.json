@@ -104,5 +104,60 @@
       "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/concrete_telemetry_analysis_m5.json"
     }
   },
-  "updated_at": "2026-11-29T13:30:00-06:00"
+  "updated_at": "2026-11-29T13:30:00-06:00",
+  "production_code": "PROD3D_001",
+  "engine": "Blender 5.3.0 Cycles OptiX (GPU RTX 5080)",
+  "revision": "Phase X-B (Multi-Material Pilot Recovery & Scientific Refinement)",
+  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/index.html",
+  "audit_and_governance": {
+    "milestone_history": {
+      "phase_8": 45,
+      "milestone_1": 65,
+      "milestone_2": 74,
+      "milestone_3": 78,
+      "milestone_4": 82,
+      "milestone_5": 87,
+      "phase_x": 73
+    },
+    "phase_x_b_target": 85,
+    "release_gate": "GATED_PENDING_PILOT_APPROVAL"
+  },
+  "audit_and_approval": {
+    "milestone_history": {
+      "phase_8": 45,
+      "milestone_1": 65,
+      "milestone_2": 74,
+      "milestone_3": 78,
+      "milestone_4": 82,
+      "milestone_5": 87,
+      "phase_x": 73
+    },
+    "phase_x_b_target": 85,
+    "release_gate": "GATED_PENDING_PILOT_APPROVAL"
+  },
+  "phase_x_pilots": {
+    "comparison_results_board_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_E_PhaseXB_Comparison_Results_Board_1080x1920.png",
+    "comparison_results_board_mobile_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_E_PhaseXB_Results_Board_Mobile_360x640.png",
+    "glass": {
+      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Master_1080x1920.mp4",
+      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Review_540x960.mp4",
+      "contact_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_16Panel_Consecutive_Rupture.png",
+      "contact_sheet_28panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_28Panel_Overview_025s.png",
+      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/glass_telemetry_analysis.json"
+    },
+    "titanium": {
+      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Master_1080x1920.mp4",
+      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Review_540x960.mp4",
+      "contact_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_16Panel_Consecutive_Yield.png",
+      "contact_sheet_28panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_28Panel_Overview_025s.png",
+      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/titanium_telemetry_analysis.json"
+    },
+    "tungsten": {
+      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Master_1080x1920.mp4",
+      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Review_540x960.mp4",
+      "contact_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_16Panel_Consecutive_Stall.png",
+      "contact_sheet_28panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_28Panel_Overview_025s.png",
+      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/tungsten_telemetry_analysis.json"
+    }
+  }
 }
