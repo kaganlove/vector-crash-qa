@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "last_synchronized_at": "2026-11-30T22:47:17.604034+00:00",
+  "last_synchronized_at": "2026-11-30T23:16:08.954474+00:00",
   "disclaimer": "ATTENTION: Passing automated QA test suites certifies computational and physical integrity only. Independent visual review and owner authorization are strictly required for release approval.",
   "portal_urls": {
     "portal_index": "https://kaganlove.github.io/vector-crash-qa/index.html",
@@ -10,8 +10,33 @@
   },
   "category_2d_procedural": {
     "description": "Short-form procedural 2D physics simulations optimized for YouTube Shorts native vertical feeds.",
-    "latest_episode_code": "CE035",
+    "latest_episode_code": "CE036",
     "episodes": [
+      {
+        "episode_code": "CE036",
+        "title": "It Grows Every Bounce. Can It Still Escape? \ud83d\udca5 #Shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce036.html",
+        "duration_seconds": 25.5,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE036_master_1080x1920.mp4"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE036_review_540x960.mp4"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE036_contact_sheet.png"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "entertainment_score": 90.8,
+          "owner_approval": "PENDING"
+        }
+      },
       {
         "episode_code": "CE035",
         "title": "Every Bounce Adds a Ball. Can They Break the Ring? \ud83d\udca5 #Shorts",
@@ -34,7 +59,9 @@
         "audit_and_approval": {
           "qa_passed": true,
           "entertainment_score": 81.0,
-          "owner_approval": "PENDING"
+          "owner_approval": "APPROVED",
+          "youtube_video_id": "ZQH4jCvT8JE",
+          "scheduled_publish_at": "2026-12-01T00:00:00Z"
         }
       },
       {
