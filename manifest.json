@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "last_synchronized_at": "2026-11-30T21:24:49.888143+00:00",
+  "last_synchronized_at": "2026-11-30T22:47:17.604034+00:00",
   "disclaimer": "ATTENTION: Passing automated QA test suites certifies computational and physical integrity only. Independent visual review and owner authorization are strictly required for release approval.",
   "portal_urls": {
     "portal_index": "https://kaganlove.github.io/vector-crash-qa/index.html",
@@ -33,7 +33,7 @@
         },
         "audit_and_approval": {
           "qa_passed": true,
-          "entertainment_score": 84.0,
+          "entertainment_score": 81.0,
           "owner_approval": "PENDING"
         }
       },
