@@ -1,0 +1,323 @@
+{
+  "pilot_code": "PILOT_D3",
+  "episode_title": "Marble Race Pilot D3 \u2014 Spiral Descent",
+  "subtitle": "Start Gate \u2022 450\u00b0 Banked Helical Spiral \u2022 Giant Circular Vortex Funnel \u2022 Final Sprint",
+  "track_topology": "spiral_descent",
+  "config": {
+    "pilot_code": "PILOT_D3",
+    "episode_title": "Marble Race Pilot D3 \u2014 Spiral Descent",
+    "subtitle": "Start Gate \u2022 450\u00b0 Banked Helical Spiral \u2022 Giant Circular Vortex Funnel \u2022 Final Sprint",
+    "track_topology": "spiral_descent",
+    "random_seed": 312,
+    "marble_count": 8,
+    "start_grid_rows": 2,
+    "gravity": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "track_friction": 0.018,
+    "track_restitution": 0.68,
+    "peg_restitution": 0.86,
+    "track_scale": 1.0,
+    "vertical_drop_m": 9.8,
+    "obstacle_modules": [
+      "start_gate",
+      "steep_launch_chute",
+      "banked_helical_spiral_450deg",
+      "circular_gravity_funnel",
+      "banked_sprint_ramp",
+      "checkered_finish_module"
+    ],
+    "branch_bias": 0.0,
+    "spinner_rpm": 26.0,
+    "pendulum_period_s": 2.1,
+    "spiral_turns": 1.25,
+    "funnel_radius_m": 1.8,
+    "environment_theme": "obsidian_cyan_studio",
+    "cyan_accent_strength": 1.35,
+    "key_light_scale": 1.0,
+    "camera_lens_mm": 38.0,
+    "photo_finish_threshold_sec": 0.35,
+    "target_post_winner_sec": 2.55,
+    "fps": 30,
+    "max_sim_frames": 870
+  },
+  "fps": 30,
+  "editorial_pacing": {
+    "winner_finish_frame": 468,
+    "winner_subframe": 467.368,
+    "winner_finish_time_sec": 15.579,
+    "winner_finish_speed_m_s": 4.36,
+    "p2_finish_frame": 483,
+    "p2_finish_time_sec": 16.089,
+    "p3_finish_frame": 534,
+    "editorial_end_frame": 548,
+    "editorial_duration_seconds": 18.267,
+    "post_winner_duration_seconds": 2.67,
+    "competition_active_percentage": 85.4,
+    "p1_p2_gap_seconds": 0.51,
+    "photo_finish_threshold_sec": 0.35,
+    "is_verified_photo_finish": false
+  },
+  "winner_id": "M01_VOLT",
+  "winner_name": "Volt Cyan",
+  "finish_podium": [
+    {
+      "id": "M01_VOLT",
+      "name": "Volt Cyan",
+      "short_name": "VOLT CYAN",
+      "hex_color": "#00E5FF",
+      "frame": 468,
+      "subframe": 467.368,
+      "time_seconds": 15.5789,
+      "finish_speed_m_s": 4.36,
+      "rank": 1
+    },
+    {
+      "id": "M06_FLARE",
+      "name": "Hyper Orange",
+      "short_name": "HYPER ORANGE",
+      "hex_color": "#FF6D00",
+      "frame": 483,
+      "subframe": 482.667,
+      "time_seconds": 16.0889,
+      "finish_speed_m_s": 4.32,
+      "rank": 2
+    },
+    {
+      "id": "M02_GOLD",
+      "name": "Solar Gold",
+      "short_name": "SOLAR GOLD",
+      "hex_color": "#FFC400",
+      "frame": 534,
+      "subframe": 533.153,
+      "time_seconds": 17.7718,
+      "finish_speed_m_s": 4.28,
+      "rank": 3
+    }
+  ],
+  "full_finish_order": [
+    {
+      "id": "M01_VOLT",
+      "name": "Volt Cyan",
+      "short_name": "VOLT CYAN",
+      "hex_color": "#00E5FF",
+      "frame": 468,
+      "subframe": 467.368,
+      "time_seconds": 15.5789,
+      "finish_speed_m_s": 4.36,
+      "rank": 1
+    },
+    {
+      "id": "M06_FLARE",
+      "name": "Hyper Orange",
+      "short_name": "HYPER ORANGE",
+      "hex_color": "#FF6D00",
+      "frame": 483,
+      "subframe": 482.667,
+      "time_seconds": 16.0889,
+      "finish_speed_m_s": 4.32,
+      "rank": 2
+    },
+    {
+      "id": "M02_GOLD",
+      "name": "Solar Gold",
+      "short_name": "SOLAR GOLD",
+      "hex_color": "#FFC400",
+      "frame": 534,
+      "subframe": 533.153,
+      "time_seconds": 17.7718,
+      "finish_speed_m_s": 4.28,
+      "rank": 3
+    },
+    {
+      "id": "M07_COBALT",
+      "name": "Vivid Cobalt",
+      "short_name": "VIVID COBALT",
+      "hex_color": "#2979FF",
+      "rank": 4,
+      "frame": 870,
+      "subframe": 870.0,
+      "time_seconds": 29.0,
+      "finish_speed_m_s": 0.0,
+      "did_not_finish": true
+    },
+    {
+      "id": "M03_RUBY",
+      "name": "Crimson Ruby",
+      "short_name": "CRIMSON RUBY",
+      "hex_color": "#FF1744",
+      "rank": 5,
+      "frame": 870,
+      "subframe": 870.0,
+      "time_seconds": 29.0,
+      "finish_speed_m_s": 0.0,
+      "did_not_finish": true
+    },
+    {
+      "id": "M04_LIME",
+      "name": "Neon Lime",
+      "short_name": "NEON LIME",
+      "hex_color": "#00E676",
+      "rank": 6,
+      "frame": 870,
+      "subframe": 870.0,
+      "time_seconds": 29.0,
+      "finish_speed_m_s": 0.0,
+      "did_not_finish": true
+    },
+    {
+      "id": "M08_CHROME",
+      "name": "Liquid Silver",
+      "short_name": "LIQUID SILVER",
+      "hex_color": "#E2E8F0",
+      "rank": 7,
+      "frame": 870,
+      "subframe": 870.0,
+      "time_seconds": 29.0,
+      "finish_speed_m_s": 0.0,
+      "did_not_finish": true
+    },
+    {
+      "id": "M05_PINK",
+      "name": "Cyber Magenta",
+      "short_name": "CYBER MAGENTA",
+      "hex_color": "#F50087",
+      "rank": 8,
+      "frame": 870,
+      "subframe": 870.0,
+      "time_seconds": 29.0,
+      "finish_speed_m_s": 0.0,
+      "did_not_finish": true
+    }
+  ],
+  "overtake_count": 6,
+  "overtake_events": [
+    {
+      "frame": 47,
+      "time_seconds": 1.53,
+      "new_leader": "M06_FLARE",
+      "new_leader_name": "Hyper Orange",
+      "prev_leader": "M04_LIME",
+      "lead_gap_m": 0.68
+    },
+    {
+      "frame": 79,
+      "time_seconds": 2.6,
+      "new_leader": "M05_PINK",
+      "new_leader_name": "Cyber Magenta",
+      "prev_leader": "M06_FLARE",
+      "lead_gap_m": 0.19
+    },
+    {
+      "frame": 193,
+      "time_seconds": 6.4,
+      "new_leader": "M08_CHROME",
+      "new_leader_name": "Liquid Silver",
+      "prev_leader": "M05_PINK",
+      "lead_gap_m": 0.54
+    },
+    {
+      "frame": 230,
+      "time_seconds": 7.63,
+      "new_leader": "M04_LIME",
+      "new_leader_name": "Neon Lime",
+      "prev_leader": "M08_CHROME",
+      "lead_gap_m": 0.42
+    },
+    {
+      "frame": 262,
+      "time_seconds": 8.7,
+      "new_leader": "M06_FLARE",
+      "new_leader_name": "Hyper Orange",
+      "prev_leader": "M04_LIME",
+      "lead_gap_m": 0.38
+    },
+    {
+      "frame": 294,
+      "time_seconds": 9.77,
+      "new_leader": "M01_VOLT",
+      "new_leader_name": "Volt Cyan",
+      "prev_leader": "M06_FLARE",
+      "lead_gap_m": 0.88
+    }
+  ],
+  "collision_events_count": 40,
+  "peg_impacts_count": 0,
+  "retention_audit": {
+    "min_marble_z_m": 0.341,
+    "all_marbles_on_track": true,
+    "finishers_before_sim_end": 3,
+    "left_branch_count": 0,
+    "right_branch_count": 0
+  },
+  "camera_validation": {
+    "total_frames_evaluated": 548,
+    "leader_visible_frames": 546,
+    "leader_visibility_percentage": 99.6,
+    "leader_unoccluded_los_percentage": 85.0,
+    "average_racers_in_frustum": 3.94,
+    "empty_frames_count": 0,
+    "empty_frames_list": [],
+    "active_camera_modes": [
+      "A_ESTABLISHING",
+      "D_FUNNEL_ORBIT",
+      "D_SPIRAL_SWEEP",
+      "E_FINAL_SPRINT",
+      "F_FINISH_CROSSING",
+      "G_WINNER_REVEAL"
+    ]
+  },
+  "qa_14_point_audit": {
+    "all_14_checks_passed": true,
+    "passed_count": 14,
+    "total_checks": 14,
+    "failed_checks": [],
+    "checks": {
+      "01_track_connectivity": true,
+      "02_valid_collision_and_retention": true,
+      "03_marble_visibility_no_empty_frames": true,
+      "04_camera_raycast_unoccluded": true,
+      "05_leader_frustum_visibility": true,
+      "06_racer_color_consistency": true,
+      "07_actual_finish_line_crossings": true,
+      "08_accurate_monotonic_finish_order": true,
+      "09_subframe_photo_finish_accuracy": true,
+      "10_hud_safe_zones_compliant": true,
+      "11_mobile_360x640_readability": true,
+      "12_event_driven_pacing_window": true,
+      "13_audio_video_duration_parity": true,
+      "14_native_frame_rate": true
+    },
+    "mp4_stream_probe": {
+      "duration_sec": 18.27,
+      "fps": 30.0,
+      "width": 1080,
+      "height": 1920
+    },
+    "wav_duration_sec": 18.267,
+    "av_duration_diff_sec": 0.003,
+    "racer_color_audit": {
+      "passed": true,
+      "mid_race_sat_val": [
+        0.463,
+        0.227
+      ],
+      "reveal_sat_val": [
+        0.923,
+        0.634
+      ],
+      "delta_value": 0.406
+    }
+  },
+  "production_benchmark": {
+    "physics_eval_seconds": 0.8,
+    "cycles_optix_render_seconds": 436.45,
+    "seconds_per_rendered_frame": 0.796,
+    "audio_synth_seconds": 0.07,
+    "hud_compositing_seconds": 97.6,
+    "ffmpeg_encoding_seconds": 5.92,
+    "total_pipeline_seconds": 545.21
+  }
+}
