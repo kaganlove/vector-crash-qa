@@ -1,0 +1,272 @@
+{
+  "pilot_name": "PILOT_C_PREMIUM_COMPETITIVE_MARBLE_RACE",
+  "title": "Vector Crash 3D Marble Grand Prix Pilot C \u2014 Premium Entertainment & Event-Driven Pacing",
+  "total_rendered_frames": 480,
+  "fps": 30,
+  "race_duration_seconds": 16.0,
+  "winner_id": "M05_PINK",
+  "winner_name": "M05 PINK",
+  "editorial_pacing_audit": {
+    "winner_finish_frame": 403,
+    "winner_finish_time_sec": 13.433,
+    "winner_finish_speed_m_s": 4.12,
+    "podium_finish_frame": 429,
+    "editorial_end_frame": 480,
+    "editorial_duration_seconds": 16.0,
+    "post_winner_duration_seconds": 2.57,
+    "competition_active_percentage": 84.0,
+    "p1_p2_gap_seconds": 0.134,
+    "is_verified_photo_finish": true
+  },
+  "total_overtake_events": 2,
+  "overtake_chronology": [
+    {
+      "frame": 81,
+      "time_seconds": 2.7,
+      "new_leader": "M06_FLARE",
+      "prev_leader": "M05_PINK",
+      "lead_gap": 0.05
+    },
+    {
+      "frame": 319,
+      "time_seconds": 10.63,
+      "new_leader": "M05_PINK",
+      "prev_leader": "M06_FLARE",
+      "lead_gap": 0.2
+    }
+  ],
+  "finish_podium": [
+    {
+      "id": "M05_PINK",
+      "name": "M05 PINK",
+      "rank": 1,
+      "frame": 403,
+      "time_seconds": 13.433,
+      "finish_speed_m_s": 4.12
+    },
+    {
+      "id": "M06_FLARE",
+      "name": "M06 FLARE",
+      "rank": 2,
+      "frame": 407,
+      "time_seconds": 13.567,
+      "finish_speed_m_s": 4.58
+    },
+    {
+      "id": "M07_COBALT",
+      "name": "M07 COBALT",
+      "rank": 3,
+      "frame": 429,
+      "time_seconds": 14.3,
+      "finish_speed_m_s": 4.28
+    }
+  ],
+  "full_finish_order": [
+    {
+      "id": "M05_PINK",
+      "name": "M05 PINK",
+      "rank": 1,
+      "frame": 403,
+      "time_seconds": 13.433,
+      "finish_speed_m_s": 4.12
+    },
+    {
+      "id": "M06_FLARE",
+      "name": "M06 FLARE",
+      "rank": 2,
+      "frame": 407,
+      "time_seconds": 13.567,
+      "finish_speed_m_s": 4.58
+    },
+    {
+      "id": "M07_COBALT",
+      "name": "M07 COBALT",
+      "rank": 3,
+      "frame": 429,
+      "time_seconds": 14.3,
+      "finish_speed_m_s": 4.28
+    },
+    {
+      "id": "M08_CHROME",
+      "name": "M08 CHROME",
+      "rank": 4,
+      "frame": 465,
+      "time_seconds": 15.5,
+      "finish_speed_m_s": 3.79
+    },
+    {
+      "id": "M01_VOLT",
+      "name": "M01 VOLT",
+      "rank": 5,
+      "frame": 490,
+      "time_seconds": 16.333,
+      "finish_speed_m_s": 3.69
+    },
+    {
+      "id": "M03_RUBY",
+      "name": "M03 RUBY",
+      "rank": 6,
+      "frame": 498,
+      "time_seconds": 16.6,
+      "finish_speed_m_s": 4.01
+    },
+    {
+      "id": "M02_GOLD",
+      "name": "M02 GOLD",
+      "rank": 7,
+      "frame": 558,
+      "time_seconds": 18.6,
+      "finish_speed_m_s": 2.21
+    },
+    {
+      "id": "M04_LIME",
+      "name": "M04 LIME",
+      "rank": 8,
+      "frame": 687,
+      "time_seconds": 22.9,
+      "finish_speed_m_s": 1.3
+    }
+  ],
+  "camera_validation": {
+    "total_frames_evaluated": 480,
+    "leader_visible_frames": 480,
+    "leader_visibility_percentage": 100.0,
+    "average_racers_in_frustum": 3.85,
+    "empty_frames_count": 0,
+    "empty_frames_list": [],
+    "sample_leader_screen_coords": [
+      {
+        "frame": 1,
+        "leader_id": "M05_PINK",
+        "visible": true,
+        "screen_x": 0.562,
+        "screen_y": 0.513
+      },
+      {
+        "frame": 31,
+        "leader_id": "M05_PINK",
+        "visible": true,
+        "screen_x": 0.6,
+        "screen_y": 0.51
+      },
+      {
+        "frame": 61,
+        "leader_id": "M05_PINK",
+        "visible": true,
+        "screen_x": 0.545,
+        "screen_y": 0.505
+      },
+      {
+        "frame": 91,
+        "leader_id": "M06_FLARE",
+        "visible": true,
+        "screen_x": 0.503,
+        "screen_y": 0.523
+      },
+      {
+        "frame": 121,
+        "leader_id": "M06_FLARE",
+        "visible": true,
+        "screen_x": 0.418,
+        "screen_y": 0.52
+      },
+      {
+        "frame": 151,
+        "leader_id": "M06_FLARE",
+        "visible": true,
+        "screen_x": 0.511,
+        "screen_y": 0.555
+      },
+      {
+        "frame": 181,
+        "leader_id": "M06_FLARE",
+        "visible": true,
+        "screen_x": 0.605,
+        "screen_y": 0.563
+      },
+      {
+        "frame": 211,
+        "leader_id": "M06_FLARE",
+        "visible": true,
+        "screen_x": 0.396,
+        "screen_y": 0.598
+      },
+      {
+        "frame": 241,
+        "leader_id": "M06_FLARE",
+        "visible": true,
+        "screen_x": 0.504,
+        "screen_y": 0.582
+      },
+      {
+        "frame": 271,
+        "leader_id": "M06_FLARE",
+        "visible": true,
+        "screen_x": 0.601,
+        "screen_y": 0.591
+      },
+      {
+        "frame": 301,
+        "leader_id": "M06_FLARE",
+        "visible": true,
+        "screen_x": 0.494,
+        "screen_y": 0.616
+      },
+      {
+        "frame": 331,
+        "leader_id": "M05_PINK",
+        "visible": true,
+        "screen_x": 0.472,
+        "screen_y": 0.63
+      },
+      {
+        "frame": 361,
+        "leader_id": "M05_PINK",
+        "visible": true,
+        "screen_x": 0.537,
+        "screen_y": 0.657
+      },
+      {
+        "frame": 391,
+        "leader_id": "M05_PINK",
+        "visible": true,
+        "screen_x": 0.539,
+        "screen_y": 0.696
+      },
+      {
+        "frame": 421,
+        "leader_id": "M05_PINK",
+        "visible": true,
+        "screen_x": 0.416,
+        "screen_y": 0.703
+      },
+      {
+        "frame": 451,
+        "leader_id": "M05_PINK",
+        "visible": true,
+        "screen_x": 0.472,
+        "screen_y": 0.563
+      }
+    ]
+  },
+  "physics_specification": {
+    "gravity": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "solver_iterations": 20,
+    "substeps_per_frame": 20,
+    "collision_margin_m": 0.002,
+    "track_elevation_drop_m": 6.6,
+    "track_length_m": 48.0,
+    "track_material": "Satin Metallic (Roughness 0.32, Metallic 0.78)",
+    "engine": "Blender 5.3.0 Bullet Rigid Body + Cycles OptiX (RTX 5080)"
+  },
+  "mobile_hud_specification": {
+    "layout": "Mobile-First Broadcast Hierarchy (Opening Hook, Hero P1, Top-3 Strip)",
+    "safe_zone_compliance": "YouTube Shorts (1080x1920, 540x960, 360x640 verified)",
+    "opening_hook": "WHICH COLOR WINS? (Audience Challenge)",
+    "photo_finish_rule": "Verified close-finish only if gap <= 0.35s"
+  }
+}

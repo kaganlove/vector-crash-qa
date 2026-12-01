@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "last_synchronized_at": "2026-12-01T01:16:41.769627+00:00",
+  "last_synchronized_at": "2026-12-01T02:22:46.132692+00:00",
   "disclaimer": "ATTENTION: Passing automated QA test suites certifies computational and physical integrity only. Independent visual review and owner authorization are strictly required for release approval.",
   "portal_urls": {
     "portal_index": "https://kaganlove.github.io/vector-crash-qa/index.html",
@@ -749,8 +749,44 @@
   },
   "category_3d_premium_blender": {
     "description": "Cinematic 3D physics experiments rendered with Blender Cycles OptiX path tracing on RTX 5080 hardware.",
-    "latest_production_code": "PROD3D_001",
+    "latest_production_code": "PILOT_C_MARBLE_RACE",
     "productions": [
+      {
+        "production_code": "PILOT_C_MARBLE_RACE",
+        "title": "Vector Crash 3D Marble Grand Prix \u2014 Pilot C Broadcast Master",
+        "category": "3D_PREMIUM_BLENDER_SERIES",
+        "engine": "Blender 5.3.0 Bullet + Cycles OptiX (RTX 5080)",
+        "revision": "Pilot C Production Master (480 Frames @ 30 FPS)",
+        "duration_seconds": 16.0,
+        "fps": 30,
+        "resolution": "1080x1920",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/pilot_c_marble_race.html",
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_Pilot_C_Marble_Race_Master_1080x1920.mp4"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/D_Pilot_C_Marble_Race_Review_540x960.mp4"
+          },
+          "contact_sheet_28panel": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/D_Pilot_C_Marble_Race_28Panel_Overview.png"
+          },
+          "mobile_360x640_proof": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/D_Pilot_C_Mobile_360x640_Verification.png"
+          },
+          "telemetry_json": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/marble_race_pilot_c_telemetry.json"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "leader_visibility_percentage": 100.0,
+          "empty_frames_count": 0,
+          "competition_active_percentage": 84.0,
+          "post_winner_duration_seconds": 2.57,
+          "owner_approval": "PENDING"
+        }
+      },
       {
         "production_code": "PROD3D_001",
         "title": "The 1,000-Ton Hydraulic Press: Can Anything Survive? (Phase VIII)",
