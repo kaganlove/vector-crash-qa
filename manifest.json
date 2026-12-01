@@ -1,6 +1,6 @@
 {
   "schema_version": "2.1.0",
-  "last_synchronized_at": "2026-12-01T07:56:29.487775+00:00",
+  "last_synchronized_at": "2026-12-01T15:16:49.603950+00:00",
   "disclaimer": "ATTENTION: Passing automated QA test suites certifies computational and physical integrity only. Independent visual review and owner authorization are strictly required for release approval.",
   "portal_urls": {
     "portal_index": "https://kaganlove.github.io/vector-crash-qa/index.html",
@@ -754,86 +754,6 @@
     "latest_production_code": "PILOT_E_MARBLE_RACE_SUITE",
     "productions": [
       {
-        "production_code": "PILOT_E1_MARBLE_RACE",
-        "title": "Pilot E1 \u2014 Extended Mechanical Gauntlet",
-        "category": "3D_PREMIUM_BLENDER_SERIES",
-        "engine": "Blender 5.3.0 720Hz Bullet + Cycles OptiX (RTX 5080)",
-        "topology": "extended_gauntlet",
-        "course_length_m": 102.28,
-        "duration_seconds": 29.8,
-        "fps": 30,
-        "resolution": "1080x1920",
-        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/pilot_e_marble_race.html",
-        "files": {
-          "master_mp4": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E1_Marble_Race_Master_1080x1920.mp4"
-          },
-          "review_mp4": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E1_Marble_Race_Review_540x960.mp4"
-          },
-          "contact_sheet_28panel": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_28Panel_MasterDecoded.png"
-          },
-          "finish_crossing_8frame": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_FinishCrossing_8Frame.png"
-          },
-          "mobile_360x640_shorts_ui": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_Mobile_360x640_ShortsUI.png"
-          },
-          "mobile_360x640_clean": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_Mobile_360x640.png"
-          },
-          "telemetry_json": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/marble_race_pilot_e1_telemetry.json"
-          }
-        },
-        "audit_and_approval": {
-          "automated_qa_16_checks_passed": true,
-          "independent_review_status": "READY_FOR_INDEPENDENT_REVIEW",
-          "owner_approval": "PENDING_REVIEW"
-        }
-      },
-      {
-        "production_code": "PILOT_E1_60FPS_MARBLE_RACE",
-        "title": "Pilot E1 \u2014 Extended Mechanical Gauntlet (Native 60 FPS)",
-        "category": "3D_PREMIUM_BLENDER_SERIES",
-        "engine": "Blender 5.3.0 720Hz Bullet + Cycles OptiX (RTX 5080)",
-        "topology": "extended_gauntlet",
-        "course_length_m": 102.28,
-        "duration_seconds": 27.467,
-        "fps": 60,
-        "resolution": "1080x1920",
-        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/pilot_e_marble_race.html",
-        "files": {
-          "master_mp4": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E1_60FPS_Marble_Race_Master_1080x1920.mp4"
-          },
-          "review_mp4": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E1_60FPS_Marble_Race_Review_540x960.mp4"
-          },
-          "contact_sheet_28panel": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_60FPS_28Panel_MasterDecoded.png"
-          },
-          "finish_crossing_8frame": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_60FPS_FinishCrossing_8Frame.png"
-          },
-          "mobile_360x640_shorts_ui": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_60FPS_Mobile_360x640_ShortsUI.png"
-          },
-          "mobile_360x640_clean": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_60FPS_Mobile_360x640.png"
-          },
-          "telemetry_json": {
-            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/marble_race_pilot_e1_60fps_telemetry.json"
-          }
-        },
-        "audit_and_approval": {
-          "automated_qa_16_checks_passed": true,
-          "independent_review_status": "READY_FOR_INDEPENDENT_REVIEW",
-          "owner_approval": "PENDING_REVIEW"
-        }
-      },
-      {
         "production_code": "PILOT_E2_MARBLE_RACE",
         "title": "Pilot E2 \u2014 Multi-Route Showdown",
         "category": "3D_PREMIUM_BLENDER_SERIES",
@@ -869,8 +789,11 @@
         },
         "audit_and_approval": {
           "automated_qa_16_checks_passed": true,
-          "independent_review_status": "READY_FOR_INDEPENDENT_REVIEW",
-          "owner_approval": "PENDING_REVIEW"
+          "pre_publish_7_gates_passed": true,
+          "owner_approval": "APPROVED_FOR_DAILY_PRODUCTION",
+          "scheduled_episode_code": "MR3D_001",
+          "youtube_video_id": "BEYC8pDHjhI",
+          "scheduled_publish_at": "2026-12-01T23:00:00Z"
         }
       },
       {
@@ -909,8 +832,140 @@
         },
         "audit_and_approval": {
           "automated_qa_16_checks_passed": true,
-          "independent_review_status": "READY_FOR_INDEPENDENT_REVIEW",
-          "owner_approval": "PENDING_REVIEW"
+          "pre_publish_7_gates_passed": true,
+          "owner_approval": "APPROVED_FOR_DAILY_PRODUCTION",
+          "scheduled_episode_code": "MR3D_002",
+          "youtube_video_id": "UrkbUe--N_Y",
+          "scheduled_publish_at": "2026-12-02T23:00:00Z"
+        }
+      },
+      {
+        "production_code": "PILOT_E1_MARBLE_RACE",
+        "title": "Pilot E1 \u2014 Extended Mechanical Gauntlet",
+        "category": "3D_PREMIUM_BLENDER_SERIES",
+        "engine": "Blender 5.3.0 720Hz Bullet + Cycles OptiX (RTX 5080)",
+        "topology": "extended_gauntlet",
+        "course_length_m": 102.28,
+        "duration_seconds": 29.8,
+        "fps": 30,
+        "resolution": "1080x1920",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/pilot_e_marble_race.html",
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E1_Marble_Race_Master_1080x1920.mp4"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E1_Marble_Race_Review_540x960.mp4"
+          },
+          "contact_sheet_28panel": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_28Panel_MasterDecoded.png"
+          },
+          "finish_crossing_8frame": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_FinishCrossing_8Frame.png"
+          },
+          "mobile_360x640_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_Mobile_360x640_ShortsUI.png"
+          },
+          "mobile_360x640_clean": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_Mobile_360x640.png"
+          },
+          "telemetry_json": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/marble_race_pilot_e1_telemetry.json"
+          }
+        },
+        "audit_and_approval": {
+          "automated_qa_16_checks_passed": true,
+          "pre_publish_7_gates_passed": true,
+          "owner_approval": "APPROVED_FOR_DAILY_PRODUCTION",
+          "scheduled_episode_code": "MR3D_003",
+          "youtube_video_id": "NbuYXQMrf78",
+          "scheduled_publish_at": "2026-12-03T23:00:00Z"
+        }
+      },
+      {
+        "production_code": "PILOT_MR3D_004_MARBLE_RACE",
+        "title": "3D Marble Race #4 \u2014 Championship Gauntlet",
+        "category": "3D_PREMIUM_BLENDER_SERIES",
+        "engine": "Blender 5.3.0 720Hz Bullet + Cycles OptiX (RTX 5080)",
+        "topology": "extended_gauntlet",
+        "course_length_m": 102.28,
+        "duration_seconds": 33.333,
+        "fps": 30,
+        "resolution": "1080x1920",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/pilot_e_marble_race.html",
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_MR3D_004_Marble_Race_Master_1080x1920.mp4"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_MR3D_004_Marble_Race_Review_540x960.mp4"
+          },
+          "contact_sheet_28panel": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_MR3D_004_28Panel_MasterDecoded.png"
+          },
+          "finish_crossing_8frame": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_MR3D_004_FinishCrossing_8Frame.png"
+          },
+          "mobile_360x640_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_MR3D_004_Mobile_360x640_ShortsUI.png"
+          },
+          "mobile_360x640_clean": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_MR3D_004_Mobile_360x640.png"
+          },
+          "telemetry_json": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/marble_race_pilot_mr3d_004_telemetry.json"
+          }
+        },
+        "audit_and_approval": {
+          "automated_qa_16_checks_passed": true,
+          "pre_publish_7_gates_passed": true,
+          "owner_approval": "APPROVED_FOR_DAILY_PRODUCTION",
+          "scheduled_episode_code": "MR3D_004",
+          "youtube_video_id": "_F2d2tnQ7Qc",
+          "scheduled_publish_at": "2026-12-04T23:00:00Z"
+        }
+      },
+      {
+        "production_code": "PILOT_E1_60FPS_MARBLE_RACE",
+        "title": "Pilot E1 \u2014 Extended Mechanical Gauntlet (Native 60 FPS)",
+        "category": "3D_PREMIUM_BLENDER_SERIES",
+        "engine": "Blender 5.3.0 720Hz Bullet + Cycles OptiX (RTX 5080)",
+        "topology": "extended_gauntlet",
+        "course_length_m": 102.28,
+        "duration_seconds": 27.467,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/pilot_e_marble_race.html",
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E1_60FPS_Marble_Race_Master_1080x1920.mp4"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E1_60FPS_Marble_Race_Review_540x960.mp4"
+          },
+          "contact_sheet_28panel": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_60FPS_28Panel_MasterDecoded.png"
+          },
+          "finish_crossing_8frame": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_60FPS_FinishCrossing_8Frame.png"
+          },
+          "mobile_360x640_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_60FPS_Mobile_360x640_ShortsUI.png"
+          },
+          "mobile_360x640_clean": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_60FPS_Mobile_360x640.png"
+          },
+          "telemetry_json": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/marble_race_pilot_e1_60fps_telemetry.json"
+          }
+        },
+        "audit_and_approval": {
+          "automated_qa_16_checks_passed": true,
+          "pre_publish_7_gates_passed": true,
+          "owner_approval": "BENCHMARK_REFERENCE",
+          "scheduled_episode_code": null,
+          "youtube_video_id": null,
+          "scheduled_publish_at": null
         }
       },
       {
