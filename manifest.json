@@ -69,8 +69,10 @@
         "audit_and_approval": {
           "qa_passed": true,
           "qa_checks_passed": "17/17",
-          "owner_approval": "STAGED_FOR_REVIEW",
-          "proposed_schedule_chicago": "2026-12-03 06:00 PM CST"
+          "owner_approval": "APPROVED",
+          "proposed_schedule_chicago": "2026-12-03 06:00 PM CST",
+          "scheduled_publish_at": "2026-12-04T00:00:00Z",
+          "scheduled_chicago": "2026-12-03 06:00 PM CST"
         }
       },
       {
@@ -130,8 +132,10 @@
         "audit_and_approval": {
           "qa_passed": true,
           "qa_checks_passed": "17/17",
-          "owner_approval": "STAGED_FOR_REVIEW",
-          "proposed_schedule_chicago": "2026-12-02 07:00 PM CST"
+          "owner_approval": "APPROVED",
+          "proposed_schedule_chicago": "2026-12-02 07:00 PM CST",
+          "scheduled_publish_at": "2026-12-03T01:00:00Z",
+          "scheduled_chicago": "2026-12-02 07:00 PM CST"
         }
       },
       {
@@ -191,8 +195,10 @@
         "audit_and_approval": {
           "qa_passed": true,
           "qa_checks_passed": "17/17",
-          "owner_approval": "STAGED_FOR_REVIEW",
-          "proposed_schedule_chicago": "2026-12-03 09:00 PM CST"
+          "owner_approval": "APPROVED",
+          "proposed_schedule_chicago": "2026-12-03 09:00 PM CST",
+          "scheduled_publish_at": "2026-12-04T03:00:00Z",
+          "scheduled_chicago": "2026-12-03 09:00 PM CST"
         }
       },
       {
@@ -252,8 +258,11 @@
         "audit_and_approval": {
           "qa_passed": true,
           "qa_checks_passed": "17/17",
-          "owner_approval": "STAGED_FOR_REVIEW",
-          "proposed_schedule_chicago": "2026-12-01 08:00 PM CST"
+          "owner_approval": "APPROVED",
+          "proposed_schedule_chicago": "2026-12-01 08:00 PM CST",
+          "scheduled_publish_at": "2026-12-02T02:00:00Z",
+          "scheduled_chicago": "2026-12-01 08:00 PM CST",
+          "youtube_video_id": "M1UYkTAdMQE"
         }
       },
       {
@@ -313,8 +322,10 @@
         "audit_and_approval": {
           "qa_passed": true,
           "qa_checks_passed": "17/17",
-          "owner_approval": "STAGED_FOR_REVIEW",
-          "proposed_schedule_chicago": "2026-12-03 08:00 PM CST"
+          "owner_approval": "APPROVED",
+          "proposed_schedule_chicago": "2026-12-03 08:00 PM CST",
+          "scheduled_publish_at": "2026-12-04T02:00:00Z",
+          "scheduled_chicago": "2026-12-03 08:00 PM CST"
         }
       },
       {
@@ -374,8 +385,10 @@
         "audit_and_approval": {
           "qa_passed": true,
           "qa_checks_passed": "17/17",
-          "owner_approval": "STAGED_FOR_REVIEW",
-          "proposed_schedule_chicago": "2026-12-02 09:00 PM CST"
+          "owner_approval": "APPROVED",
+          "proposed_schedule_chicago": "2026-12-02 09:00 PM CST",
+          "scheduled_publish_at": "2026-12-03T03:00:00Z",
+          "scheduled_chicago": "2026-12-02 09:00 PM CST"
         }
       },
       {
@@ -435,8 +448,11 @@
         "audit_and_approval": {
           "qa_passed": true,
           "qa_checks_passed": "17/17",
-          "owner_approval": "STAGED_FOR_REVIEW",
-          "proposed_schedule_chicago": "2026-12-02 06:00 PM CST"
+          "owner_approval": "APPROVED",
+          "proposed_schedule_chicago": "2026-12-02 06:00 PM CST",
+          "scheduled_publish_at": "2026-12-03T00:00:00Z",
+          "scheduled_chicago": "2026-12-02 06:00 PM CST",
+          "youtube_video_id": "hZN4dDStbC0"
         }
       },
       {
@@ -496,8 +512,11 @@
         "audit_and_approval": {
           "qa_passed": true,
           "qa_checks_passed": "17/17",
-          "owner_approval": "STAGED_FOR_REVIEW",
-          "proposed_schedule_chicago": "2026-12-01 07:00 PM CST"
+          "owner_approval": "APPROVED",
+          "proposed_schedule_chicago": "2026-12-01 07:00 PM CST",
+          "scheduled_publish_at": "2026-12-02T01:00:00Z",
+          "scheduled_chicago": "2026-12-01 07:00 PM CST",
+          "youtube_video_id": "HKxoBrBkxXw"
         }
       },
       {
@@ -557,8 +576,10 @@
         "audit_and_approval": {
           "qa_passed": true,
           "qa_checks_passed": "17/17",
-          "owner_approval": "STAGED_FOR_REVIEW",
-          "proposed_schedule_chicago": "2026-12-03 07:00 PM CST"
+          "owner_approval": "APPROVED",
+          "proposed_schedule_chicago": "2026-12-03 07:00 PM CST",
+          "scheduled_publish_at": "2026-12-04T01:00:00Z",
+          "scheduled_chicago": "2026-12-03 07:00 PM CST"
         }
       },
       {
@@ -618,8 +639,11 @@
         "audit_and_approval": {
           "qa_passed": true,
           "qa_checks_passed": "17/17",
-          "owner_approval": "STAGED_FOR_REVIEW",
-          "proposed_schedule_chicago": "2026-12-01 09:00 PM CST"
+          "owner_approval": "APPROVED",
+          "proposed_schedule_chicago": "2026-12-01 09:00 PM CST",
+          "scheduled_publish_at": "2026-12-02T03:00:00Z",
+          "scheduled_chicago": "2026-12-01 09:00 PM CST",
+          "youtube_video_id": "dLXhviU-lSg"
         }
       },
       {
@@ -679,8 +703,10 @@
         "audit_and_approval": {
           "qa_passed": true,
           "qa_checks_passed": "17/17",
-          "owner_approval": "STAGED_FOR_REVIEW",
-          "proposed_schedule_chicago": "2026-12-02 08:00 PM CST"
+          "owner_approval": "APPROVED",
+          "proposed_schedule_chicago": "2026-12-02 08:00 PM CST",
+          "scheduled_publish_at": "2026-12-03T02:00:00Z",
+          "scheduled_chicago": "2026-12-02 08:00 PM CST"
         }
       },
       {
@@ -740,8 +766,11 @@
         "audit_and_approval": {
           "qa_passed": true,
           "qa_checks_passed": "17/17",
-          "owner_approval": "STAGED_FOR_REVIEW",
-          "proposed_schedule_chicago": "2026-12-01 06:00 PM CST"
+          "owner_approval": "APPROVED",
+          "proposed_schedule_chicago": "2026-12-01 06:00 PM CST",
+          "scheduled_publish_at": "2026-12-02T00:00:00Z",
+          "scheduled_chicago": "2026-12-01 06:00 PM CST",
+          "youtube_video_id": "pIPZLQ5HxRY"
         }
       },
       {
