@@ -1,0 +1,81 @@
+{
+  "episode_code": "CE062",
+  "title": "Steel Cyan vs Scarlet Red \u2014 5-Heart Arena Duel! #shorts",
+  "duration_seconds": 36.333,
+  "fps": 60,
+  "resolution": "1080x1920",
+  "visual_motion_audit": {
+    "f0_mean_luminance": 0.0405,
+    "f0_max_luminance": 1.0,
+    "f0_f1_max_pixel_diff": 0.9725,
+    "f0_f1_changed_pixels": 12685,
+    "min_inter_sample_motion_diff": 0.00653,
+    "climax_mean_luminance": 0.0423,
+    "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE062_mobile_360x640_shorts_ui.png"
+  },
+  "simulation_summary": {
+    "completed_successfully": true,
+    "climax_timestamp_sec": 33.55,
+    "total_events": 23,
+    "collision_count": 12,
+    "near_miss_count": 0,
+    "lead_changes": 0,
+    "breaches": 9,
+    "engine_custom_telemetry": {
+      "no_text_clipping": true,
+      "max_hook_width_px": 681.2,
+      "safe_zone_compliant": true,
+      "numerically_stable": true,
+      "no_tunneling": true,
+      "measurements_accurate": true,
+      "payoff_verified": true
+    }
+  },
+  "audio_summary": {
+    "duration_seconds": 36.333,
+    "peak_dbfs": -1.2,
+    "rms_dbfs": -29.32,
+    "clipped_samples": 0
+  },
+  "qa_17_point_audit": {
+    "all_17_passed": true,
+    "passed_count": 17,
+    "total_checks": 17,
+    "failed_checks": [],
+    "checks": {
+      "01_no_blank_opening_frames": true,
+      "02_immediate_frame1_motion": true,
+      "03_readable_first_frame_hook": true,
+      "04_no_text_clipping": true,
+      "05_no_objects_hidden_by_overlays": true,
+      "06_no_unintended_pauses": true,
+      "07_no_simulation_instability": true,
+      "08_no_tunneling_or_collision_errors": true,
+      "09_accurate_displayed_measurements": true,
+      "10_no_fabricated_outcomes": true,
+      "11_no_audio_clipping": true,
+      "12_proper_sound_synchronization": true,
+      "13_consistent_frame_timing": true,
+      "14_stronger_visual_payoff": true,
+      "15_fully_resolved_ending": true,
+      "16_correct_experiment_metadata": true,
+      "17_original_content_and_audio": true
+    }
+  },
+  "experiment_tags": {
+    "episode_code": "CE062",
+    "episode_number": 24,
+    "day_batch": 6,
+    "concept_family": "competition_destruction",
+    "hook_strategy": "1v1_5_heart_sudden_death_duel",
+    "duration_seconds": 36.333,
+    "opening_movement": "steel_cyan_vs_scarlet_red_opening_collision",
+    "audio_strategy": "harmonic_duel_heart_loss_shockwaves",
+    "visual_density": "2_heavy_gladiators_6_rotating_laser_spikes",
+    "competitor_count": 2,
+    "payoff_type": "1_vs_1_heart_sudden_death_ko",
+    "loop_type": "payoff_resolution",
+    "simulation_seed": 2405,
+    "production_version": "VIRAL-02.v1"
+  }
+}
