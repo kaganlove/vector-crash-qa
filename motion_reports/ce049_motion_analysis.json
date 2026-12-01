@@ -1,0 +1,84 @@
+{
+  "episode_code": "CE049",
+  "title": "Can a 1-Gram Domino Topple a 100-Ton Monolith? #shorts",
+  "duration_seconds": 37.133,
+  "fps": 60,
+  "resolution": "1080x1920",
+  "visual_motion_audit": {
+    "f0_mean_luminance": 0.1004,
+    "f0_max_luminance": 1.0,
+    "f0_f1_max_pixel_diff": 0.9882,
+    "f0_f1_changed_pixels": 57874,
+    "min_inter_sample_motion_diff": 0.01594,
+    "climax_mean_luminance": 0.1344,
+    "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE049_mobile_360x640_shorts_ui.png"
+  },
+  "simulation_summary": {
+    "completed_successfully": true,
+    "climax_timestamp_sec": 34.35,
+    "total_events": 22,
+    "collision_count": 20,
+    "near_miss_count": 0,
+    "lead_changes": 0,
+    "breaches": 0,
+    "engine_custom_telemetry": {
+      "no_text_clipping": true,
+      "max_hook_width_px": 749.1,
+      "safe_zone_compliant": true,
+      "numerically_stable": true,
+      "no_tunneling": true,
+      "measurements_accurate": true,
+      "payoff_verified": true,
+      "domino_1_mass_g": 1.0,
+      "domino_20_mass_metric_tons": 100.0,
+      "scale_factor_per_step": 1.3815
+    }
+  },
+  "audio_summary": {
+    "duration_seconds": 37.133,
+    "peak_dbfs": -1.2,
+    "rms_dbfs": -23.76,
+    "clipped_samples": 0
+  },
+  "qa_17_point_audit": {
+    "all_17_passed": true,
+    "passed_count": 17,
+    "total_checks": 17,
+    "failed_checks": [],
+    "checks": {
+      "01_no_blank_opening_frames": true,
+      "02_immediate_frame1_motion": true,
+      "03_readable_first_frame_hook": true,
+      "04_no_text_clipping": true,
+      "05_no_objects_hidden_by_overlays": true,
+      "06_no_unintended_pauses": true,
+      "07_no_simulation_instability": true,
+      "08_no_tunneling_or_collision_errors": true,
+      "09_accurate_displayed_measurements": true,
+      "10_no_fabricated_outcomes": true,
+      "11_no_audio_clipping": true,
+      "12_proper_sound_synchronization": true,
+      "13_consistent_frame_timing": true,
+      "14_stronger_visual_payoff": true,
+      "15_fully_resolved_ending": true,
+      "16_correct_experiment_metadata": true,
+      "17_original_content_and_audio": true
+    }
+  },
+  "experiment_tags": {
+    "episode_code": "CE049",
+    "episode_number": 11,
+    "day_batch": 3,
+    "concept_family": "competition_destruction",
+    "hook_strategy": "extreme_physical_scale_question",
+    "duration_seconds": 37.133,
+    "opening_movement": "1_gram_domino_tips_past_critical_angle",
+    "audio_strategy": "seismic_acoustic_click_to_100_ton_sub_boom",
+    "visual_density": "logarithmic_zoom_2_5d_monolith_cascade",
+    "competitor_count": 20,
+    "payoff_type": "100_metric_ton_monolith_4_23mj_ground_slam",
+    "loop_type": "payoff_resolution",
+    "simulation_seed": 1101,
+    "production_version": "VIRAL-01.v1"
+  }
+}

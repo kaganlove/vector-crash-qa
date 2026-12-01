@@ -1,0 +1,81 @@
+{
+  "episode_code": "CE045",
+  "title": "Every 10 Bounces It Evolves Into a Stronger Form! (Tier 1 to 10) #shorts",
+  "duration_seconds": 39.633,
+  "fps": 60,
+  "resolution": "1080x1920",
+  "visual_motion_audit": {
+    "f0_mean_luminance": 0.0397,
+    "f0_max_luminance": 1.0,
+    "f0_f1_max_pixel_diff": 0.9608,
+    "f0_f1_changed_pixels": 3337,
+    "min_inter_sample_motion_diff": 0.00122,
+    "climax_mean_luminance": 0.0477,
+    "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE045_mobile_360x640_shorts_ui.png"
+  },
+  "simulation_summary": {
+    "completed_successfully": true,
+    "climax_timestamp_sec": 36.85,
+    "total_events": 102,
+    "collision_count": 91,
+    "near_miss_count": 0,
+    "lead_changes": 0,
+    "breaches": 9,
+    "engine_custom_telemetry": {
+      "no_text_clipping": true,
+      "max_hook_width_px": 737.7,
+      "safe_zone_compliant": true,
+      "numerically_stable": true,
+      "no_tunneling": true,
+      "measurements_accurate": true,
+      "payoff_verified": true
+    }
+  },
+  "audio_summary": {
+    "duration_seconds": 39.633,
+    "peak_dbfs": -1.2,
+    "rms_dbfs": -26.11,
+    "clipped_samples": 0
+  },
+  "qa_17_point_audit": {
+    "all_17_passed": true,
+    "passed_count": 17,
+    "total_checks": 17,
+    "failed_checks": [],
+    "checks": {
+      "01_no_blank_opening_frames": true,
+      "02_immediate_frame1_motion": true,
+      "03_readable_first_frame_hook": true,
+      "04_no_text_clipping": true,
+      "05_no_objects_hidden_by_overlays": true,
+      "06_no_unintended_pauses": true,
+      "07_no_simulation_instability": true,
+      "08_no_tunneling_or_collision_errors": true,
+      "09_accurate_displayed_measurements": true,
+      "10_no_fabricated_outcomes": true,
+      "11_no_audio_clipping": true,
+      "12_proper_sound_synchronization": true,
+      "13_consistent_frame_timing": true,
+      "14_stronger_visual_payoff": true,
+      "15_fully_resolved_ending": true,
+      "16_correct_experiment_metadata": true,
+      "17_original_content_and_audio": true
+    }
+  },
+  "experiment_tags": {
+    "episode_code": "CE045",
+    "episode_number": 7,
+    "day_batch": 2,
+    "concept_family": "multiplication_transformation",
+    "hook_strategy": "tiered_evolution_curiosity_gap",
+    "duration_seconds": 39.633,
+    "opening_movement": "tier_1_spark_core_high_speed_ricochet",
+    "audio_strategy": "cyber_dorian_tier_modulation_fanfare",
+    "visual_density": "single_evolving_boss_entity_10_forms",
+    "competitor_count": 1,
+    "payoff_type": "tier_10_omega_gyroscope_fortress_shatter",
+    "loop_type": "payoff_resolution",
+    "simulation_seed": 721,
+    "production_version": "VIRAL-01.v1"
+  }
+}

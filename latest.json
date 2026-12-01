@@ -1,40 +1,39 @@
 {
-  "schema_version": "2.1.0",
+  "schema_version": "2.2.0",
   "category": "2D_PROCEDURAL_SHORTS",
-  "generated_at": "2026-11-29T07:42:49.912047Z",
-  "episode_code": "CE034",
-  "title": "Neon Territory War 2.0: 0 TILES = SUPERNOVA EXPLOSION! \u26a1\ud83d\udc51 #Shorts",
-  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce034.html",
-  "duration_seconds": 26.0,
+  "sprint": "VECTOR_CRASH_PHASE_VIRAL_01",
+  "generated_at": "2026-12-01T17:10:46.431497+00:00",
+  "episode_code": "CE050",
+  "title": "One Wrecking Ball vs 100 Glass Walls! #shorts",
+  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce050.html",
+  "duration_seconds": 40.033,
   "fps": 60,
   "resolution": "1080x1920",
   "urls": {
-    "master_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE034_master_1080x1920.mp4",
-    "raw_master_cdn": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/deliverables/CE034_master_1080x1920.mp4",
-    "review_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE034_review_540x960.mp4",
-    "contact_sheet": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE034_contact_sheet.png",
-    "motion_report": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce034_motion_analysis.json",
-    "audio_waveform": "https://kaganlove.github.io/vector-crash-qa/audio/ce034/ce034_audio_waveform.png",
-    "audio_spectrogram": "https://kaganlove.github.io/vector-crash-qa/audio/ce034/ce034_audio_spectrogram.png",
-    "audio_track_mp3": "https://kaganlove.github.io/vector-crash-qa/audio/ce034/CE034_Audio_Track.mp3"
+    "master_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE050_master_1080x1920.mp4",
+    "raw_master_cdn": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/deliverables/CE050_master_1080x1920.mp4",
+    "review_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE050_review_540x960.mp4",
+    "contact_sheet": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE050_contact_sheet.png",
+    "mobile_shorts_ui": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE050_mobile_360x640_shorts_ui.png",
+    "motion_report": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce050_motion_analysis.json",
+    "audio_waveform": "https://kaganlove.github.io/vector-crash-qa/audio/ce050/ce050_audio_waveform.png",
+    "audio_spectrogram": "https://kaganlove.github.io/vector-crash-qa/audio/ce050/ce050_audio_spectrogram.png",
+    "audio_track_mp3": "https://kaganlove.github.io/vector-crash-qa/audio/ce050/CE050_Audio_Track.mp3"
   },
   "verification_hashes": {
-    "master_mp4_sha256": "2fea06263042710e1ebea8f2908b38db3e2cb5ad44ec8f82762b09d225b3221c",
-    "review_mp4_sha256": "4a45f1af0ef4f7a85e9b41bc4c9fdd138ad43a39b176502fcedd292269584774",
-    "contact_sheet_sha256": "a2a8e424b3f289846ae570950b8d5c1b340650660e7edb64730b58d2ee1113ea"
+    "master_mp4_sha256": "a6ee1e6a444cc837357fcff5ed16fee2e8128d1664771035744d941a01c9278a",
+    "review_mp4_sha256": "53f15ba8154c62c12a9fd54584de30e7474487d6590a53b6ce1f85923f35911e",
+    "contact_sheet_sha256": "2874255808a134d06b466c0b9f57aa7ff4fdc69d6e36d79bfd1120aaebb7d439"
   },
   "audit_and_approval": {
     "automated_qa": {
-      "score": 84.0,
+      "score": 100.0,
+      "checks_passed": "17/17",
       "status": "PASSED",
-      "disclaimer": "Automated QA certifies file integrity and physical compliance only. It does not constitute independent visual or owner approval."
-    },
-    "independent_review": {
-      "status": "READY_FOR_CRITIQUE",
-      "reviewer": "External ChatGPT / Independent Reviewer"
+      "disclaimer": "Automated QA certifies file integrity and physical compliance only. Explicit owner approval required before public release."
     },
     "owner_decision": {
-      "status": "SCHEDULED_FOR_RELEASE"
+      "status": "STAGED_AWAITING_OWNER_APPROVAL"
     }
   },
   "ready_for_check": true

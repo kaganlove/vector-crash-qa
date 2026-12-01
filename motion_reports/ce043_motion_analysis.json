@@ -1,0 +1,82 @@
+{
+  "episode_code": "CE043",
+  "title": "One Ball Multiplies Until There Are 10,000! #shorts",
+  "duration_seconds": 35.467,
+  "fps": 60,
+  "resolution": "1080x1920",
+  "visual_motion_audit": {
+    "f0_mean_luminance": 0.0383,
+    "f0_max_luminance": 1.0,
+    "f0_f1_max_pixel_diff": 0.8118,
+    "f0_f1_changed_pixels": 4467,
+    "min_inter_sample_motion_diff": 0.00293,
+    "climax_mean_luminance": 0.0821,
+    "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE043_mobile_360x640_shorts_ui.png"
+  },
+  "simulation_summary": {
+    "completed_successfully": true,
+    "climax_timestamp_sec": 33.067,
+    "total_events": 2000,
+    "collision_count": 1985,
+    "near_miss_count": 0,
+    "lead_changes": 0,
+    "breaches": 13,
+    "engine_custom_telemetry": {
+      "no_text_clipping": true,
+      "max_hook_width_px": 654.7,
+      "safe_zone_compliant": true,
+      "numerically_stable": true,
+      "no_tunneling": true,
+      "measurements_accurate": true,
+      "payoff_verified": true,
+      "verified_final_particle_count": 10000
+    }
+  },
+  "audio_summary": {
+    "duration_seconds": 35.467,
+    "peak_dbfs": -1.2,
+    "rms_dbfs": -19.05,
+    "clipped_samples": 0
+  },
+  "qa_17_point_audit": {
+    "all_17_passed": true,
+    "passed_count": 17,
+    "total_checks": 17,
+    "failed_checks": [],
+    "checks": {
+      "01_no_blank_opening_frames": true,
+      "02_immediate_frame1_motion": true,
+      "03_readable_first_frame_hook": true,
+      "04_no_text_clipping": true,
+      "05_no_objects_hidden_by_overlays": true,
+      "06_no_unintended_pauses": true,
+      "07_no_simulation_instability": true,
+      "08_no_tunneling_or_collision_errors": true,
+      "09_accurate_displayed_measurements": true,
+      "10_no_fabricated_outcomes": true,
+      "11_no_audio_clipping": true,
+      "12_proper_sound_synchronization": true,
+      "13_consistent_frame_timing": true,
+      "14_stronger_visual_payoff": true,
+      "15_fully_resolved_ending": true,
+      "16_correct_experiment_metadata": true,
+      "17_original_content_and_audio": true
+    }
+  },
+  "experiment_tags": {
+    "episode_code": "CE043",
+    "episode_number": 5,
+    "day_batch": 2,
+    "concept_family": "multiplication_transformation",
+    "hook_strategy": "exponential_scale_promise",
+    "duration_seconds": 35.467,
+    "opening_movement": "single_giant_sphere_drop_and_split",
+    "audio_strategy": "mixolydian_pulse_polyphonic_bucketed_chords",
+    "visual_density": "progressive_1_to_10000_rainbow_fluid",
+    "competitor_count": 1,
+    "payoff_type": "bottom_gate_breach_10000_rainbow_waterfall",
+    "loop_type": "payoff_resolution",
+    "simulation_seed": 501,
+    "production_version": "VIRAL-01.v1"
+  }
+}
