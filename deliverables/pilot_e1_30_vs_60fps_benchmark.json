@@ -1,0 +1,39 @@
+{
+  "benchmark_course": "Pilot E1 \u2014 Extended Mechanical Gauntlet (102.28m)",
+  "physics_solver_hz_matched": 720,
+  "zero_duplicated_frames_verified": true,
+  "native_30_fps": {
+    "fps": 30,
+    "encoded_frames": 894,
+    "duration_seconds": 29.8,
+    "cycles_render_seconds": 520.46,
+    "seconds_per_frame": 0.582,
+    "hud_compositing_seconds": 9.93,
+    "ffmpeg_encoding_seconds": 10.29,
+    "total_pipeline_seconds": 549.23,
+    "master_size_mb": 27.48,
+    "render_seconds_per_video_second": 18.43
+  },
+  "native_60_fps": {
+    "fps": 60,
+    "encoded_frames": 1648,
+    "duration_seconds": 27.467,
+    "cycles_render_seconds": 945.86,
+    "seconds_per_frame": 0.574,
+    "hud_compositing_seconds": 18.59,
+    "ffmpeg_encoding_seconds": 16.27,
+    "total_pipeline_seconds": 994.06,
+    "master_size_mb": 28.61,
+    "render_seconds_per_video_second": 36.19
+  },
+  "cost_multipliers_60_vs_30": {
+    "total_time_ratio": 1.81,
+    "cost_per_video_second_ratio": 1.96,
+    "file_size_ratio": 1.04
+  },
+  "selected_production_standard": {
+    "standard_daily_production_fps": 30,
+    "flagship_showcase_fps": 60,
+    "rationale": "Native 30 FPS delivers ~1.9-2.0x higher episode throughput per GPU hour on RTX 5080 with crisp collision readability, smooth predictive camera tracking, and 16/16 QA compliance, making Native 30 FPS the optimal default for high-volume daily series scaling while retaining Native 60 FPS in race_config_e.py as a zero-code-change flagship option (--fps 60)."
+  }
+}

@@ -1,163 +1,168 @@
 {
-  "production_id": "PROD3D_001",
-  "phase": "PHASE_X_B",
-  "title": "The 1,000-Ton Hydraulic Press: Can Anything Survive? \u2014 Multi-Material Pilot Recovery & Scientific Refinement",
-  "independent_review_history": {
-    "phase_8": {
-      "score": 45,
-      "verdict": "REVISE"
+  "updated_at": "2026-12-01T07:56:29.487775+00:00",
+  "suite": "PILOT_E_MARBLE_RACE_REFINEMENT",
+  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/pilot_e_marble_race.html",
+  "fps_benchmark_url": "https://kaganlove.github.io/vector-crash-qa/deliverables/pilot_e1_30_vs_60fps_benchmark.json",
+  "episodes": [
+    {
+      "production_code": "PILOT_E1_MARBLE_RACE",
+      "title": "Pilot E1 \u2014 Extended Mechanical Gauntlet",
+      "category": "3D_PREMIUM_BLENDER_SERIES",
+      "engine": "Blender 5.3.0 720Hz Bullet + Cycles OptiX (RTX 5080)",
+      "topology": "extended_gauntlet",
+      "course_length_m": 102.28,
+      "duration_seconds": 29.8,
+      "fps": 30,
+      "resolution": "1080x1920",
+      "review_page_url": "https://kaganlove.github.io/vector-crash-qa/pilot_e_marble_race.html",
+      "files": {
+        "master_mp4": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E1_Marble_Race_Master_1080x1920.mp4"
+        },
+        "review_mp4": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E1_Marble_Race_Review_540x960.mp4"
+        },
+        "contact_sheet_28panel": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_28Panel_MasterDecoded.png"
+        },
+        "finish_crossing_8frame": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_FinishCrossing_8Frame.png"
+        },
+        "mobile_360x640_shorts_ui": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_Mobile_360x640_ShortsUI.png"
+        },
+        "mobile_360x640_clean": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_Mobile_360x640.png"
+        },
+        "telemetry_json": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/marble_race_pilot_e1_telemetry.json"
+        }
+      },
+      "audit_and_approval": {
+        "automated_qa_16_checks_passed": true,
+        "independent_review_status": "READY_FOR_INDEPENDENT_REVIEW",
+        "owner_approval": "PENDING_REVIEW"
+      }
     },
-    "milestone_1": {
-      "score": 65,
-      "verdict": "REVISE"
+    {
+      "production_code": "PILOT_E1_60FPS_MARBLE_RACE",
+      "title": "Pilot E1 \u2014 Extended Mechanical Gauntlet (Native 60 FPS)",
+      "category": "3D_PREMIUM_BLENDER_SERIES",
+      "engine": "Blender 5.3.0 720Hz Bullet + Cycles OptiX (RTX 5080)",
+      "topology": "extended_gauntlet",
+      "course_length_m": 102.28,
+      "duration_seconds": 27.467,
+      "fps": 60,
+      "resolution": "1080x1920",
+      "review_page_url": "https://kaganlove.github.io/vector-crash-qa/pilot_e_marble_race.html",
+      "files": {
+        "master_mp4": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E1_60FPS_Marble_Race_Master_1080x1920.mp4"
+        },
+        "review_mp4": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E1_60FPS_Marble_Race_Review_540x960.mp4"
+        },
+        "contact_sheet_28panel": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_60FPS_28Panel_MasterDecoded.png"
+        },
+        "finish_crossing_8frame": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_60FPS_FinishCrossing_8Frame.png"
+        },
+        "mobile_360x640_shorts_ui": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_60FPS_Mobile_360x640_ShortsUI.png"
+        },
+        "mobile_360x640_clean": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E1_60FPS_Mobile_360x640.png"
+        },
+        "telemetry_json": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/marble_race_pilot_e1_60fps_telemetry.json"
+        }
+      },
+      "audit_and_approval": {
+        "automated_qa_16_checks_passed": true,
+        "independent_review_status": "READY_FOR_INDEPENDENT_REVIEW",
+        "owner_approval": "PENDING_REVIEW"
+      }
     },
-    "milestone_2": {
-      "score": 74,
-      "verdict": "REVISE"
+    {
+      "production_code": "PILOT_E2_MARBLE_RACE",
+      "title": "Pilot E2 \u2014 Multi-Route Showdown",
+      "category": "3D_PREMIUM_BLENDER_SERIES",
+      "engine": "Blender 5.3.0 720Hz Bullet + Cycles OptiX (RTX 5080)",
+      "topology": "multi_route",
+      "course_length_m": 105.95,
+      "duration_seconds": 34.533,
+      "fps": 30,
+      "resolution": "1080x1920",
+      "review_page_url": "https://kaganlove.github.io/vector-crash-qa/pilot_e_marble_race.html",
+      "files": {
+        "master_mp4": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E2_Marble_Race_Master_1080x1920.mp4"
+        },
+        "review_mp4": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E2_Marble_Race_Review_540x960.mp4"
+        },
+        "contact_sheet_28panel": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E2_28Panel_MasterDecoded.png"
+        },
+        "finish_crossing_8frame": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E2_FinishCrossing_8Frame.png"
+        },
+        "mobile_360x640_shorts_ui": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E2_Mobile_360x640_ShortsUI.png"
+        },
+        "mobile_360x640_clean": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E2_Mobile_360x640.png"
+        },
+        "telemetry_json": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/marble_race_pilot_e2_telemetry.json"
+        }
+      },
+      "audit_and_approval": {
+        "automated_qa_16_checks_passed": true,
+        "independent_review_status": "READY_FOR_INDEPENDENT_REVIEW",
+        "owner_approval": "PENDING_REVIEW"
+      }
     },
-    "milestone_3": {
-      "score": 78,
-      "verdict": "REVISE_PROVISIONAL"
-    },
-    "milestone_4": {
-      "score": 82,
-      "verdict": "REVISE_PROVISIONAL"
-    },
-    "milestone_5": {
-      "score": 87,
-      "verdict": "ARCHITECTURE_ACCEPTED"
-    },
-    "phase_x": {
-      "score": 73,
-      "verdict": "REVISE_PILOTS_BEFORE_FLAGSHIP"
-    },
-    "phase_x_b_target": {
-      "target_score": 85,
-      "status": "SUBMITTED_FOR_INDEPENDENT_REVIEW"
+    {
+      "production_code": "PILOT_E3_MARBLE_RACE",
+      "title": "Pilot E3 \u2014 Grand Spiral Championship",
+      "category": "3D_PREMIUM_BLENDER_SERIES",
+      "engine": "Blender 5.3.0 720Hz Bullet + Cycles OptiX (RTX 5080)",
+      "topology": "grand_spiral",
+      "course_length_m": 93.83,
+      "duration_seconds": 33.867,
+      "fps": 30,
+      "resolution": "1080x1920",
+      "review_page_url": "https://kaganlove.github.io/vector-crash-qa/pilot_e_marble_race.html",
+      "files": {
+        "master_mp4": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E3_Marble_Race_Master_1080x1920.mp4"
+        },
+        "review_mp4": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/E_Pilot_E3_Marble_Race_Review_540x960.mp4"
+        },
+        "contact_sheet_28panel": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E3_28Panel_MasterDecoded.png"
+        },
+        "finish_crossing_8frame": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E3_FinishCrossing_8Frame.png"
+        },
+        "mobile_360x640_shorts_ui": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E3_Mobile_360x640_ShortsUI.png"
+        },
+        "mobile_360x640_clean": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/E_Pilot_E3_Mobile_360x640.png"
+        },
+        "telemetry_json": {
+          "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/marble_race_pilot_e3_telemetry.json"
+        }
+      },
+      "audit_and_approval": {
+        "automated_qa_16_checks_passed": true,
+        "independent_review_status": "READY_FOR_INDEPENDENT_REVIEW",
+        "owner_approval": "PENDING_REVIEW"
+      }
     }
-  },
-  "flagship_assembly_gate_status": "GATED_PENDING_PILOT_APPROVAL",
-  "review_suite_url": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/index.html",
-  "comparison_results_board_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_E_PhaseXB_Comparison_Results_Board_1080x1920.png",
-  "comparison_results_board_mobile_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_E_PhaseXB_Results_Board_Mobile_360x640.png",
-  "materials": {
-    "borosilicate_glass": {
-      "material_id": "MAT_GLASS_01",
-      "common_name": "Borosilicate Optical Glass 3.3",
-      "specimen_shape": "300mm Cube (27.00 L, 60.21 kg, IOR 1.474)",
-      "modeled_force_tf": 48.2,
-      "outcome": "CATASTROPHIC BRITTLE CONCHOIDAL SHATTER",
-      "failure_status": "FAILED",
-      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Master_1080x1920.mp4",
-      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Review_540x960.mp4",
-      "contact_sheet_28panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_28Panel_Overview_025s.png",
-      "consecutive_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_16Panel_Consecutive_Rupture.png",
-      "opening_sequence_15panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_15Panel_Opening_Sequence.png",
-      "hero_frame_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Hero_Rupture_Frame_0076.png",
-      "final_reveal_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Final_Reveal_Frame_0210.png",
-      "audio_spectrogram_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Audio_Spectrogram.png",
-      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/glass_telemetry_analysis.json"
-    },
-    "titanium_ti6al4v": {
-      "material_id": "MAT_TITANIUM_01",
-      "common_name": "Titanium Alloy Ti-6Al-4V (Grade 5)",
-      "specimen_shape": "Disclosed Scaled Billet (\u00d8100mm x 200mm, 1.571 L, 6.96 kg)",
-      "initial_yield_force_tf": 704.7,
-      "peak_stroke_force_tf": 960.0,
-      "outcome": "PLASTIC BARRELING (NO RUPTURE \u2022 23.5mm PERMANENT SET)",
-      "failure_status": "NO_RUPTURE",
-      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Master_1080x1920.mp4",
-      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Review_540x960.mp4",
-      "contact_sheet_28panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_28Panel_Overview_025s.png",
-      "consecutive_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_16Panel_Consecutive_Yield.png",
-      "opening_sequence_15panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_15Panel_Opening_Sequence.png",
-      "hero_frame_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Hero_Yield_Frame_0050.png",
-      "final_reveal_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Final_Reveal_Frame_0210.png",
-      "audio_spectrogram_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Audio_Spectrogram.png",
-      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/titanium_telemetry_analysis.json"
-    },
-    "tungsten_carbide": {
-      "material_id": "MAT_TUNGSTEN_01",
-      "common_name": "Sintered Tungsten Carbide WC-Co (6-10%)",
-      "specimen_shape": "300mm Cube (27.00 L, 399.6 kg, E = 600 GPa)",
-      "modeled_force_tf": 1000.0,
-      "outcome": "NO VISIBLE FAILURE (MODELED PRESS LIMIT REACHED)",
-      "failure_status": "INTACT",
-      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Master_1080x1920.mp4",
-      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Review_540x960.mp4",
-      "contact_sheet_28panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_28Panel_Overview_025s.png",
-      "consecutive_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_16Panel_Consecutive_Stall.png",
-      "opening_sequence_15panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_15Panel_Opening_Sequence.png",
-      "hero_frame_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Hero_Stall_Frame_0100.png",
-      "final_reveal_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Final_Reveal_Frame_0210.png",
-      "audio_spectrogram_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Audio_Spectrogram.png",
-      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/tungsten_telemetry_analysis.json"
-    },
-    "structural_concrete_m5_reconciled": {
-      "material_id": "MAT_CONCRETE_01",
-      "common_name": "C45/55 Structural Concrete (Milestone 5 Reconciled)",
-      "stored_strain_energy_j": 759.4,
-      "kinetic_energy_j": 32.42,
-      "conversion_percent": 4.27,
-      "frame_103_gap_mm": 0.0,
-      "persistent_core_volume_liters": 11.93,
-      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/concrete_telemetry_analysis_m5.json"
-    }
-  },
-  "updated_at": "2026-11-29T13:30:00-06:00",
-  "production_code": "PROD3D_001",
-  "engine": "Blender 5.3.0 Cycles OptiX (GPU RTX 5080)",
-  "revision": "Phase X-B (Multi-Material Pilot Recovery & Scientific Refinement)",
-  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/index.html",
-  "audit_and_governance": {
-    "milestone_history": {
-      "phase_8": 45,
-      "milestone_1": 65,
-      "milestone_2": 74,
-      "milestone_3": 78,
-      "milestone_4": 82,
-      "milestone_5": 87,
-      "phase_x": 73
-    },
-    "phase_x_b_target": 85,
-    "release_gate": "GATED_PENDING_PILOT_APPROVAL"
-  },
-  "audit_and_approval": {
-    "milestone_history": {
-      "phase_8": 45,
-      "milestone_1": 65,
-      "milestone_2": 74,
-      "milestone_3": 78,
-      "milestone_4": 82,
-      "milestone_5": 87,
-      "phase_x": 73
-    },
-    "phase_x_b_target": 85,
-    "release_gate": "GATED_PENDING_PILOT_APPROVAL"
-  },
-  "phase_x_pilots": {
-    "comparison_results_board_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_E_PhaseXB_Comparison_Results_Board_1080x1920.png",
-    "comparison_results_board_mobile_png": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_E_PhaseXB_Results_Board_Mobile_360x640.png",
-    "glass": {
-      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Master_1080x1920.mp4",
-      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_Review_540x960.mp4",
-      "contact_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_16Panel_Consecutive_Rupture.png",
-      "contact_sheet_28panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Glass_28Panel_Overview_025s.png",
-      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/glass_telemetry_analysis.json"
-    },
-    "titanium": {
-      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Master_1080x1920.mp4",
-      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_Review_540x960.mp4",
-      "contact_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_16Panel_Consecutive_Yield.png",
-      "contact_sheet_28panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Titanium_28Panel_Overview_025s.png",
-      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/titanium_telemetry_analysis.json"
-    },
-    "tungsten": {
-      "master_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Master_1080x1920.mp4",
-      "review_mp4": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_Review_540x960.mp4",
-      "contact_sheet_16panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_16Panel_Consecutive_Stall.png",
-      "contact_sheet_28panel": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/D_Pilot_Tungsten_28Panel_Overview_025s.png",
-      "telemetry_json": "https://kaganlove.github.io/vector-crash-qa/phase_x_b/tungsten_telemetry_analysis.json"
-    }
-  }
+  ]
 }
