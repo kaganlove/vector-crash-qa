@@ -1,29 +1,24 @@
 {
-  "schema_version": "2.2.0",
+  "schema_version": "2.5.0",
   "category": "2D_PROCEDURAL_SHORTS",
-  "sprint": "VECTOR_CRASH_PHASE_VIRAL_02",
-  "generated_at": "2026-12-01T20:42:44.313890+00:00",
-  "episode_code": "CE062",
-  "title": "Steel Cyan vs Scarlet Red \u2014 5-Heart Arena Duel! #shorts",
-  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce062.html",
-  "duration_seconds": 36.333,
+  "sprint": "VECTOR_CRASH_PHASE_XI_PILOTS",
+  "generated_at": "2026-12-13T17:33:25.336109+00:00",
+  "phase_xi_dashboard_url": "https://kaganlove.github.io/vector-crash-qa/phase_xi_dashboard.html",
+  "episode_code": "CE093",
+  "title": "360 Bouncing Lines Weave a Hidden Rainbow Mandala! \ud83c\udf08 #shorts",
+  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce093.html",
+  "duration_seconds": 22.0,
   "fps": 60,
   "resolution": "1080x1920",
   "urls": {
-    "master_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE062_master_1080x1920.mp4",
-    "raw_master_cdn": "https://raw.githubusercontent.com/kaganlove/vector-crash-qa/main/deliverables/CE062_master_1080x1920.mp4",
-    "review_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE062_review_540x960.mp4",
-    "contact_sheet": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE062_contact_sheet.png",
-    "mobile_shorts_ui": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE062_mobile_360x640_shorts_ui.png",
-    "motion_report": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce062_motion_analysis.json",
-    "audio_waveform": "https://kaganlove.github.io/vector-crash-qa/audio/ce062/ce062_audio_waveform.png",
-    "audio_spectrogram": "https://kaganlove.github.io/vector-crash-qa/audio/ce062/ce062_audio_spectrogram.png",
-    "audio_track_mp3": "https://kaganlove.github.io/vector-crash-qa/audio/ce062/CE062_Audio_Track.mp3"
-  },
-  "verification_hashes": {
-    "master_mp4_sha256": "eebd2a5fa1869ec31f8259d85ea7b60f3a7dfd9e532c52c283591b8703b2d561",
-    "review_mp4_sha256": "c93b6dbd0cb0d98e0293fd6fd39a7146fa753b22c2575cf99fa5b47397a30070",
-    "contact_sheet_sha256": "5834e2bcaffe087c06f7ffd9bfab7b30b33a089611a0ceaa96c4f06be1456c8a"
+    "master_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE093_master_1080x1920.mp4",
+    "review_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE093_review_540x960.mp4",
+    "contact_sheet": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE093_contact_sheet.png",
+    "mobile_shorts_ui": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE093_mobile_360x640_shorts_ui.png",
+    "motion_report": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce093_motion_analysis.json",
+    "audio_waveform": "https://kaganlove.github.io/vector-crash-qa/audio/ce093/ce093_audio_waveform.png",
+    "audio_spectrogram": "https://kaganlove.github.io/vector-crash-qa/audio/ce093/ce093_audio_spectrogram.png",
+    "audio_track_mp3": "https://kaganlove.github.io/vector-crash-qa/audio/ce093/CE093_Audio_Track.mp3"
   },
   "audit_and_approval": {
     "automated_qa": {
@@ -32,7 +27,7 @@
       "status": "PASSED"
     },
     "owner_decision": {
-      "status": "STAGED_AWAITING_OWNER_APPROVAL"
+      "status": "STOPPED_AT_GATE_XI_G_AWAITING_HUMAN_APPROVAL"
     }
   },
   "ready_for_check": true

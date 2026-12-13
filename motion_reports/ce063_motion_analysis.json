@@ -1,0 +1,81 @@
+{
+  "episode_code": "CE063",
+  "title": "Each Escaped Ball Spawns 40% Bigger! Can #6 Fit? #shorts",
+  "duration_seconds": 34.467,
+  "fps": 60,
+  "resolution": "1080x1920",
+  "visual_motion_audit": {
+    "f0_mean_luminance": 0.0367,
+    "f0_max_luminance": 1.0,
+    "f0_f1_max_pixel_diff": 1.0,
+    "f0_f1_changed_pixels": 2616,
+    "min_inter_sample_motion_diff": 0.00346,
+    "climax_mean_luminance": 0.0539,
+    "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE063_mobile_360x640_shorts_ui.png"
+  },
+  "simulation_summary": {
+    "completed_successfully": true,
+    "climax_timestamp_sec": 31.683,
+    "total_events": 42,
+    "collision_count": 33,
+    "near_miss_count": 1,
+    "lead_changes": 0,
+    "breaches": 6,
+    "engine_custom_telemetry": {
+      "no_text_clipping": true,
+      "max_hook_width_px": 942.8,
+      "safe_zone_compliant": true,
+      "numerically_stable": true,
+      "no_tunneling": true,
+      "measurements_accurate": true,
+      "payoff_verified": true
+    }
+  },
+  "audio_summary": {
+    "duration_seconds": 34.467,
+    "peak_dbfs": -1.2,
+    "rms_dbfs": -27.88,
+    "clipped_samples": 0
+  },
+  "qa_17_point_audit": {
+    "all_17_passed": true,
+    "passed_count": 17,
+    "total_checks": 17,
+    "failed_checks": [],
+    "checks": {
+      "01_no_blank_opening_frames": true,
+      "02_immediate_frame1_motion": true,
+      "03_readable_first_frame_hook": true,
+      "04_no_text_clipping": true,
+      "05_no_objects_hidden_by_overlays": true,
+      "06_no_unintended_pauses": true,
+      "07_no_simulation_instability": true,
+      "08_no_tunneling_or_collision_errors": true,
+      "09_accurate_displayed_measurements": true,
+      "10_no_fabricated_outcomes": true,
+      "11_no_audio_clipping": true,
+      "12_proper_sound_synchronization": true,
+      "13_consistent_frame_timing": true,
+      "14_stronger_visual_payoff": true,
+      "15_fully_resolved_ending": true,
+      "16_correct_experiment_metadata": true,
+      "17_original_content_and_audio": true
+    }
+  },
+  "experiment_tags": {
+    "episode_code": "CE063",
+    "episode_number": 25,
+    "day_batch": 7,
+    "concept_family": "escape_suspense",
+    "hook_strategy": "generational_40pct_bigger_per_escape",
+    "duration_seconds": 34.467,
+    "opening_movement": "immediate_launch_level1_to_540pct_giant_squeeze",
+    "audio_strategy": "cyber_dorian_generational_triad_climb",
+    "visual_density": "minimalist_ring_with_outer_escaped_orbiters",
+    "competitor_count": 1,
+    "payoff_type": "540pct_giant_ball_6_needle_thread",
+    "loop_type": "payoff_resolution",
+    "simulation_seed": 2507,
+    "production_version": "VIRAL-03.v1"
+  }
+}

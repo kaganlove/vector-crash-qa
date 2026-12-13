@@ -1,0 +1,81 @@
+{
+  "episode_code": "CE072",
+  "title": "4 Heavy Balls vs 25 Glass Floors \u2014 Who Breaks Through First? #shorts",
+  "duration_seconds": 31.367,
+  "fps": 60,
+  "resolution": "1080x1920",
+  "visual_motion_audit": {
+    "f0_mean_luminance": 0.1027,
+    "f0_max_luminance": 1.0,
+    "f0_f1_max_pixel_diff": 0.9686,
+    "f0_f1_changed_pixels": 16010,
+    "min_inter_sample_motion_diff": 0.00577,
+    "climax_mean_luminance": 0.0772,
+    "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE072_mobile_360x640_shorts_ui.png"
+  },
+  "simulation_summary": {
+    "completed_successfully": true,
+    "climax_timestamp_sec": 28.583,
+    "total_events": 450,
+    "collision_count": 198,
+    "near_miss_count": 0,
+    "lead_changes": 177,
+    "breaches": 73,
+    "engine_custom_telemetry": {
+      "no_text_clipping": true,
+      "max_hook_width_px": 947.6,
+      "safe_zone_compliant": true,
+      "numerically_stable": true,
+      "no_tunneling": true,
+      "measurements_accurate": true,
+      "payoff_verified": true
+    }
+  },
+  "audio_summary": {
+    "duration_seconds": 31.367,
+    "peak_dbfs": -1.2,
+    "rms_dbfs": -18.55,
+    "clipped_samples": 0
+  },
+  "qa_17_point_audit": {
+    "all_17_passed": true,
+    "passed_count": 17,
+    "total_checks": 17,
+    "failed_checks": [],
+    "checks": {
+      "01_no_blank_opening_frames": true,
+      "02_immediate_frame1_motion": true,
+      "03_readable_first_frame_hook": true,
+      "04_no_text_clipping": true,
+      "05_no_objects_hidden_by_overlays": true,
+      "06_no_unintended_pauses": true,
+      "07_no_simulation_instability": true,
+      "08_no_tunneling_or_collision_errors": true,
+      "09_accurate_displayed_measurements": true,
+      "10_no_fabricated_outcomes": true,
+      "11_no_audio_clipping": true,
+      "12_proper_sound_synchronization": true,
+      "13_consistent_frame_timing": true,
+      "14_stronger_visual_payoff": true,
+      "15_fully_resolved_ending": true,
+      "16_correct_experiment_metadata": true,
+      "17_original_content_and_audio": true
+    }
+  },
+  "experiment_tags": {
+    "episode_code": "CE072",
+    "episode_number": 34,
+    "day_batch": 9,
+    "concept_family": "competition_destruction",
+    "hook_strategy": "4_balls_vs_25_glass_floors_race",
+    "duration_seconds": 31.367,
+    "opening_movement": "4_parallel_shafts_high_g_glass_shatter_drop",
+    "audio_strategy": "mixolydian_pulse_crystalline_floor_shatter",
+    "visual_density": "4_neon_shafts_100_total_glass_plates",
+    "competitor_count": 4,
+    "payoff_type": "25th_glass_floor_jackpot_breakthrough",
+    "loop_type": "payoff_resolution",
+    "simulation_seed": 3401,
+    "production_version": "VIRAL-03.v1"
+  }
+}
