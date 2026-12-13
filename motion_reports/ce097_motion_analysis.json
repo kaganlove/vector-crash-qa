@@ -1,0 +1,85 @@
+{
+  "episode_code": "CE097",
+  "title": "1 Spark Triggers 1,200 Dominoes Into a Glowing Golden Phoenix! \ud83d\udd25 #shorts",
+  "duration_seconds": 19.5,
+  "fps": 60,
+  "resolution": "1080x1920",
+  "visual_motion_audit": {
+    "f0_mean_luminance": 0.09,
+    "f0_max_luminance": 1.0,
+    "f0_f1_max_pixel_diff": 0.7922,
+    "f0_f1_changed_pixels": 1869,
+    "min_inter_sample_motion_diff": 0.00454,
+    "climax_mean_luminance": 0.2047,
+    "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE097_mobile_360x640_shorts_ui.png"
+  },
+  "simulation_summary": {
+    "completed_successfully": true,
+    "climax_timestamp_sec": 16.696,
+    "total_events": 228,
+    "collision_count": 227,
+    "near_miss_count": 0,
+    "lead_changes": 0,
+    "breaches": 0,
+    "engine_custom_telemetry": {
+      "no_text_clipping": true,
+      "max_hook_width_px": 939.0,
+      "safe_zone_compliant": true,
+      "numerically_stable": true,
+      "no_tunneling": true,
+      "measurements_accurate": true,
+      "payoff_verified": true
+    }
+  },
+  "audio_summary": {
+    "duration_seconds": 19.5,
+    "peak_dbfs": -1.2,
+    "rms_dbfs": -21.09,
+    "clipped_samples": 0,
+    "high_freq_gt_5khz_pct": 0.002,
+    "spectral_centroid_hz": 499.4,
+    "max_50ms_loudness_step_db": 11.12,
+    "audio_qa_pleasant_spectrum": true
+  },
+  "qa_17_point_audit": {
+    "all_17_passed": true,
+    "passed_count": 17,
+    "total_checks": 17,
+    "failed_checks": [],
+    "checks": {
+      "01_no_blank_opening_frames": true,
+      "02_immediate_frame1_motion": true,
+      "03_readable_first_frame_hook": true,
+      "04_no_text_clipping": true,
+      "05_no_objects_hidden_by_overlays": true,
+      "06_no_unintended_pauses": true,
+      "07_no_simulation_instability": true,
+      "08_no_tunneling_or_collision_errors": true,
+      "09_accurate_displayed_measurements": true,
+      "10_no_fabricated_outcomes": true,
+      "11_no_audio_clipping": true,
+      "12_proper_sound_synchronization": true,
+      "13_consistent_frame_timing": true,
+      "14_stronger_visual_payoff": true,
+      "15_fully_resolved_ending": true,
+      "16_correct_experiment_metadata": true,
+      "17_original_content_and_audio": true
+    }
+  },
+  "experiment_tags": {
+    "episode_code": "CE097",
+    "episode_number": 97,
+    "day_batch": 13,
+    "concept_family": "domino_chain_reveal",
+    "hook_strategy": "top_down_1200_domino_cascade_revealing_golden_phoenix",
+    "duration_seconds": 19.5,
+    "opening_movement": "silver_striker_ball_toppling_bottom_keystone_of_1200_dominoes_at_t0",
+    "audio_strategy": "mixolydian_cascading_tile_wavefront_crescendo",
+    "visual_density": "charcoal_bronze_tabletop_1200_standing_dominoes_emblem",
+    "competitor_count": 1200,
+    "payoff_type": "1200_domino_golden_phoenix_crown_portrait_complete",
+    "loop_type": "payoff_resolution",
+    "simulation_seed": 9701,
+    "production_version": "PHASE-XI.v1"
+  }
+}

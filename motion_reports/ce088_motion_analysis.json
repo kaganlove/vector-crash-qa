@@ -1,0 +1,85 @@
+{
+  "episode_code": "CE088",
+  "title": "Can Bouncing Balls Fill Every Tooth of the Spinning Gear? \u2699\ufe0f #shorts",
+  "duration_seconds": 16.9,
+  "fps": 60,
+  "resolution": "1080x1920",
+  "visual_motion_audit": {
+    "f0_mean_luminance": 0.0888,
+    "f0_max_luminance": 1.0,
+    "f0_f1_max_pixel_diff": 0.9529,
+    "f0_f1_changed_pixels": 122274,
+    "min_inter_sample_motion_diff": 0.03356,
+    "climax_mean_luminance": 0.1737,
+    "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE088_mobile_360x640_shorts_ui.png"
+  },
+  "simulation_summary": {
+    "completed_successfully": true,
+    "climax_timestamp_sec": 14.317,
+    "total_events": 221,
+    "collision_count": 208,
+    "near_miss_count": 0,
+    "lead_changes": 0,
+    "breaches": 0,
+    "engine_custom_telemetry": {
+      "no_text_clipping": true,
+      "max_hook_width_px": 821.3,
+      "safe_zone_compliant": true,
+      "numerically_stable": true,
+      "no_tunneling": true,
+      "measurements_accurate": true,
+      "payoff_verified": true
+    }
+  },
+  "audio_summary": {
+    "duration_seconds": 16.9,
+    "peak_dbfs": -1.2,
+    "rms_dbfs": -20.85,
+    "clipped_samples": 0,
+    "high_freq_gt_5khz_pct": 0.002,
+    "spectral_centroid_hz": 495.6,
+    "max_50ms_loudness_step_db": 15.68,
+    "audio_qa_pleasant_spectrum": true
+  },
+  "qa_17_point_audit": {
+    "all_17_passed": true,
+    "passed_count": 17,
+    "total_checks": 17,
+    "failed_checks": [],
+    "checks": {
+      "01_no_blank_opening_frames": true,
+      "02_immediate_frame1_motion": true,
+      "03_readable_first_frame_hook": true,
+      "04_no_text_clipping": true,
+      "05_no_objects_hidden_by_overlays": true,
+      "06_no_unintended_pauses": true,
+      "07_no_simulation_instability": true,
+      "08_no_tunneling_or_collision_errors": true,
+      "09_accurate_displayed_measurements": true,
+      "10_no_fabricated_outcomes": true,
+      "11_no_audio_clipping": true,
+      "12_proper_sound_synchronization": true,
+      "13_consistent_frame_timing": true,
+      "14_stronger_visual_payoff": true,
+      "15_fully_resolved_ending": true,
+      "16_correct_experiment_metadata": true,
+      "17_original_content_and_audio": true
+    }
+  },
+  "experiment_tags": {
+    "episode_code": "CE088",
+    "episode_number": 88,
+    "day_batch": 11,
+    "concept_family": "silhouette_mosaic_fill",
+    "hook_strategy": "spinning_12_tooth_gear_mosaic_wave",
+    "duration_seconds": 16.9,
+    "opening_movement": "3_molten_spheres_ricocheting_off_spinning_gear_hub_at_t0",
+    "audio_strategy": "mixolydian_metallic_marimba_clockwork_chime",
+    "visual_density": "gunmetal_blueprint_12_tooth_gear_integrated_hub_pips",
+    "competitor_count": 190,
+    "payoff_type": "12_of_12_gear_teeth_mosaic_wave",
+    "loop_type": "payoff_resolution",
+    "simulation_seed": 8801,
+    "production_version": "PHASE-XI.v1"
+  }
+}

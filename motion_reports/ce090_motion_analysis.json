@@ -1,0 +1,85 @@
+{
+  "episode_code": "CE090",
+  "title": "15 Glowing Pendulums Drift Out of Sync... Wait for 0:21! \ud83d\udd14 #shorts",
+  "duration_seconds": 23.5,
+  "fps": 60,
+  "resolution": "1080x1920",
+  "visual_motion_audit": {
+    "f0_mean_luminance": 0.0857,
+    "f0_max_luminance": 1.0,
+    "f0_f1_max_pixel_diff": 0.9882,
+    "f0_f1_changed_pixels": 41154,
+    "min_inter_sample_motion_diff": 0.01956,
+    "climax_mean_luminance": 0.1003,
+    "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE090_mobile_360x640_shorts_ui.png"
+  },
+  "simulation_summary": {
+    "completed_successfully": true,
+    "climax_timestamp_sec": 21.22,
+    "total_events": 707,
+    "collision_count": 706,
+    "near_miss_count": 0,
+    "lead_changes": 0,
+    "breaches": 0,
+    "engine_custom_telemetry": {
+      "no_text_clipping": true,
+      "max_hook_width_px": 939.0,
+      "safe_zone_compliant": true,
+      "numerically_stable": true,
+      "no_tunneling": true,
+      "measurements_accurate": true,
+      "payoff_verified": true
+    }
+  },
+  "audio_summary": {
+    "duration_seconds": 23.5,
+    "peak_dbfs": -1.2,
+    "rms_dbfs": -19.38,
+    "clipped_samples": 0,
+    "high_freq_gt_5khz_pct": 0.003,
+    "spectral_centroid_hz": 489.8,
+    "max_50ms_loudness_step_db": 11.89,
+    "audio_qa_pleasant_spectrum": true
+  },
+  "qa_17_point_audit": {
+    "all_17_passed": true,
+    "passed_count": 17,
+    "total_checks": 17,
+    "failed_checks": [],
+    "checks": {
+      "01_no_blank_opening_frames": true,
+      "02_immediate_frame1_motion": true,
+      "03_readable_first_frame_hook": true,
+      "04_no_text_clipping": true,
+      "05_no_objects_hidden_by_overlays": true,
+      "06_no_unintended_pauses": true,
+      "07_no_simulation_instability": true,
+      "08_no_tunneling_or_collision_errors": true,
+      "09_accurate_displayed_measurements": true,
+      "10_no_fabricated_outcomes": true,
+      "11_no_audio_clipping": true,
+      "12_proper_sound_synchronization": true,
+      "13_consistent_frame_timing": true,
+      "14_stronger_visual_payoff": true,
+      "15_fully_resolved_ending": true,
+      "16_correct_experiment_metadata": true,
+      "17_original_content_and_audio": true
+    }
+  },
+  "experiment_tags": {
+    "episode_code": "CE090",
+    "episode_number": 90,
+    "day_batch": 11,
+    "concept_family": "musical_chord_synchronization",
+    "hook_strategy": "15_pendulum_center_chime_laser_unison_sync",
+    "duration_seconds": 23.5,
+    "opening_movement": "15_large_pendulum_bobs_slicing_center_chime_beam_at_t0",
+    "audio_strategy": "pentatonic_wooden_marimba_center_crossing_chimes",
+    "visual_density": "slate_teal_15_golden_pendulums_center_laser_single_pill",
+    "competitor_count": 15,
+    "payoff_type": "exact_21.22s_15_pendulum_straight_line_unison",
+    "loop_type": "payoff_resolution",
+    "simulation_seed": 9001,
+    "production_version": "PHASE-XI.v1"
+  }
+}
