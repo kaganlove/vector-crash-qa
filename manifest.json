@@ -1,17 +1,786 @@
 {
   "schema_version": "2.1.0",
-  "last_synchronized_at": "2026-12-14T20:44:15.988244+00:00",
+  "last_synchronized_at": "2026-12-19T15:58:13.274706+00:00",
   "disclaimer": "ATTENTION: Passing automated QA test suites certifies computational and physical integrity only. Independent visual review and owner authorization are strictly required for release approval.",
   "portal_urls": {
     "portal_index": "https://kaganlove.github.io/vector-crash-qa/index.html",
     "latest_2d_endpoint": "https://kaganlove.github.io/vector-crash-qa/latest.json",
     "latest_3d_endpoint": "https://kaganlove.github.io/vector-crash-qa/latest-3d.json",
-    "health_endpoint": "https://kaganlove.github.io/vector-crash-qa/health.txt"
+    "health_endpoint": "https://kaganlove.github.io/vector-crash-qa/health.txt",
+    "phase_xii_dashboard": "https://kaganlove.github.io/vector-crash-qa/phase_xii_dashboard.html"
   },
   "category_2d_procedural": {
     "description": "Short-form procedural 2D physics simulations optimized for YouTube Shorts native vertical feeds.",
-    "latest_episode_code": "CE093",
+    "latest_episode_code": "CE109",
     "episodes": [
+      {
+        "episode_code": "CE099",
+        "title": "Can 12 Bouncing Resonators Play One Perfect Chord? #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XII_BREAKOUT_BATCH",
+        "series_style": "A_Kinetic_Symphony",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce099.html",
+        "duration_seconds": 22.0,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE099",
+          "episode_number": 99,
+          "day_batch": 14,
+          "concept_family": "kinetic_symphony",
+          "hook_strategy": "12_vertical_resonators_4_act_chord",
+          "duration_seconds": 22.0,
+          "opening_movement": "12_horizontal_shuttles_striking_shaped_resonator_bars_at_t0",
+          "audio_strategy": "f_lydian_4_act_developing_chord_progression",
+          "visual_density": "kinetic_symphony_dark_12_shaped_resonator_chambers",
+          "competitor_count": 12,
+          "payoff_type": "19.34s_12_voice_fmaj9_chord_strike",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 9901,
+          "production_version": "PHASE-XII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE099_master_1080x1920.mp4",
+            "sha256": "2da84536d572e6b2777ac19d3401f1805b86708d94d514d11b80dfc4c24f06e7"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE099_review_540x960.mp4",
+            "sha256": "1c3b49f96237ff6f026f798f9629964d440be91b3aa49dbdc1c73678b7fa182b"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE099_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE099_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE099_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce099_motion_analysis.json"
+          },
+          "audio_waveform": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce099/ce099_audio_waveform.png"
+          },
+          "audio_spectrogram": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce099/ce099_audio_spectrogram.png"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce099/CE099_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_FINAL_REVIEW",
+          "proposed_schedule_chicago": "Day 1: 2026-12-20 6:00 PM CST (STAGED)"
+        }
+      },
+      {
+        "episode_code": "CE100",
+        "title": "3 vs 4 Polyrhythm \u2014 Wait for the Exact Alignment! #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XII_BREAKOUT_BATCH",
+        "series_style": "A_Kinetic_Symphony_Light",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce100.html",
+        "duration_seconds": 17.2,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE100",
+          "episode_number": 100,
+          "day_batch": 16,
+          "concept_family": "kinetic_symphony",
+          "hook_strategy": "3_vs_4_polyrhythm_dual_oscillator_common_accent",
+          "duration_seconds": 17.2,
+          "opening_movement": "dual_3_vs_4_pendulum_hammers_moving_on_warm_alabaster_at_t0",
+          "audio_strategy": "pentatonic_pitched_percussion_3_4_polyrhythm_resolution",
+          "visual_density": "kinetic_symphony_light_dual_oscillator_phase_radar",
+          "competitor_count": 2,
+          "payoff_type": "mathematically_verified_lcm_12_common_downbeat_alignment",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 10001,
+          "production_version": "PHASE-XII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE100_master_1080x1920.mp4",
+            "sha256": "c3acf7ef5a5a77a4aa49d27f715409e581c550212d75041ce9ccf25f3a012c89"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE100_review_540x960.mp4",
+            "sha256": "35266b01a13c6d046ca61e0d4d2eea5d9a41367701563cb4b8c219880fa0e9bd"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE100_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE100_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE100_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce100_motion_analysis.json"
+          },
+          "audio_waveform": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce100/ce100_audio_waveform.png"
+          },
+          "audio_spectrogram": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce100/ce100_audio_spectrogram.png"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce100/CE100_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_FINAL_REVIEW",
+          "proposed_schedule_chicago": "Day 3: 2026-12-22 6:00 PM CST (STAGED)"
+        }
+      },
+      {
+        "episode_code": "CE101",
+        "title": "Can 6 Out-of-Sync Metronomes Synchronize Themselves? #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XII_BREAKOUT_BATCH",
+        "series_style": "A_Kinetic_Symphony_Mechanical",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce101.html",
+        "duration_seconds": 25.0,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE101",
+          "episode_number": 101,
+          "day_batch": 18,
+          "concept_family": "kinetic_symphony",
+          "hook_strategy": "6_metronomes_huygens_movable_platform_coupling",
+          "duration_seconds": 25.0,
+          "opening_movement": "6_out_of_phase_metronomes_swinging_on_roller_table_at_t0",
+          "audio_strategy": "wooden_metronome_ticks_converging_to_unison_chord",
+          "visual_density": "kinetic_symphony_dark_6_brass_metronomes_roller_deck",
+          "competitor_count": 6,
+          "payoff_type": "kuramoto_order_parameter_r_gt_095_verified_phase_lock",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 10101,
+          "production_version": "PHASE-XII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE101_master_1080x1920.mp4",
+            "sha256": "271c1a660709d93c918739b37f7d43c79d11cdf2d70831f45f251fe944b6a31d"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE101_review_540x960.mp4",
+            "sha256": "06d7ea78621154bfee152b161eb882c12ca022f2df7318791f2bb665ca5bca6a"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE101_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE101_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE101_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce101_motion_analysis.json"
+          },
+          "audio_waveform": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce101/ce101_audio_waveform.png"
+          },
+          "audio_spectrogram": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce101/ce101_audio_spectrogram.png"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce101/CE101_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_FINAL_REVIEW",
+          "proposed_schedule_chicago": "Day 5: 2026-12-24 9:00 PM CST (STAGED)"
+        }
+      },
+      {
+        "episode_code": "CE102",
+        "title": "Can One Marble Light Up the Entire Stained-Glass Window? #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XII_BREAKOUT_BATCH",
+        "series_style": "B_Mathematical_Art_Completion",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce102.html",
+        "duration_seconds": 17.633,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE102",
+          "episode_number": 102,
+          "day_batch": 14,
+          "concept_family": "mathematical_art_completion",
+          "hook_strategy": "32_pane_cathedral_stained_glass_illumination",
+          "duration_seconds": 17.633,
+          "opening_movement": "silver_marble_ricocheting_across_gothic_rose_leadwork_at_t0",
+          "audio_strategy": "lydian_glass_bell_cathedral_ring_harmonies",
+          "visual_density": "gothic_cathedral_leadwork_32_large_jewel_polygons",
+          "competitor_count": 1,
+          "payoff_type": "32_of_32_backlit_stained_glass_window_masterpiece",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 10201,
+          "production_version": "PHASE-XII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE102_master_1080x1920.mp4",
+            "sha256": "dd633591df2d94f3ca33804bb1c6d10297a598c0e7872d87df090dc107bc98af"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE102_review_540x960.mp4",
+            "sha256": "c14e9bb9ade817b037f4bfb22bbae9bd2b452598a5d1269617a40a4832f46339"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE102_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE102_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE102_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce102_motion_analysis.json"
+          },
+          "audio_waveform": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce102/ce102_audio_waveform.png"
+          },
+          "audio_spectrogram": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce102/ce102_audio_spectrogram.png"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce102/CE102_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_FINAL_REVIEW",
+          "proposed_schedule_chicago": "Day 1: 2026-12-20 9:00 PM CST (STAGED)"
+        }
+      },
+      {
+        "episode_code": "CE103",
+        "title": "Every Bounce Locks a New Piece of Track Into Place! #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XII_BREAKOUT_BATCH",
+        "series_style": "B_Mathematical_Art_Completion",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce103.html",
+        "duration_seconds": 19.467,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE103",
+          "episode_number": 103,
+          "day_batch": 16,
+          "concept_family": "mathematical_art_completion",
+          "hook_strategy": "10_segment_circuit_builder_plus_victory_lap",
+          "duration_seconds": 19.467,
+          "opening_movement": "marble_striking_first_incomplete_blueprint_rail_socket_at_t0",
+          "audio_strategy": "ascending_lydian_rail_lock_chimes_plus_victory_run",
+          "visual_density": "architectural_blueprint_10_curved_rail_segments",
+          "competitor_count": 1,
+          "payoff_type": "10_of_10_closed_circuit_continuous_victory_traversal",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 10301,
+          "production_version": "PHASE-XII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE103_master_1080x1920.mp4",
+            "sha256": "e9a9d2309e32b4ac466e74935217ea90366a4c825b66c9cbe58a4b70bc00c061"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE103_review_540x960.mp4",
+            "sha256": "28138445a979afd4d4035e67589075b94396afa6a621fd4dfe888713d73f3539"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE103_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE103_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE103_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce103_motion_analysis.json"
+          },
+          "audio_waveform": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce103/ce103_audio_waveform.png"
+          },
+          "audio_spectrogram": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce103/ce103_audio_spectrogram.png"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce103/CE103_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_FINAL_REVIEW",
+          "proposed_schedule_chicago": "Day 3: 2026-12-22 9:00 PM CST (STAGED)"
+        }
+      },
+      {
+        "episode_code": "CE104",
+        "title": "Two Rolling Circles Draw an Impossible Geometric Flower! #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XII_BREAKOUT_BATCH",
+        "series_style": "B_Mathematical_Art",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce104.html",
+        "duration_seconds": 21.0,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE104",
+          "episode_number": 104,
+          "day_batch": 18,
+          "concept_family": "mathematical_art",
+          "hook_strategy": "13_5_planetary_hypotrochoid_gallery_ivory_flower",
+          "duration_seconds": 21.0,
+          "opening_movement": "dual_planetary_gears_tracing_crimson_gold_indigo_curves_at_t0",
+          "audio_strategy": "lydian_crystal_petal_apex_melodic_accents",
+          "visual_density": "mathematical_art_ivory_13_lobe_closed_rosette",
+          "competitor_count": 2,
+          "payoff_type": "exact_5_turn_closed_13_petal_geometric_rosette_reveal",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 10401,
+          "production_version": "PHASE-XII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE104_master_1080x1920.mp4",
+            "sha256": "e370457fba4e40646c1c0845d043b35642cd645dc586ceef66869a71582ce3e9"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE104_review_540x960.mp4",
+            "sha256": "2b733336361985a8b1149b7f143d2f270a27541169b2d2b2247be9e70b612880"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE104_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE104_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE104_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce104_motion_analysis.json"
+          },
+          "audio_waveform": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce104/ce104_audio_waveform.png"
+          },
+          "audio_spectrogram": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce104/ce104_audio_spectrogram.png"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce104/CE104_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_FINAL_REVIEW",
+          "proposed_schedule_chicago": "Day 5: 2026-12-24 6:00 PM CST (STAGED)"
+        }
+      },
+      {
+        "episode_code": "CE105",
+        "title": "How Far Can One Heavy Marble Stretch the Spring Cage? #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XII_BREAKOUT_BATCH",
+        "series_style": "C_Physics_Machines",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce105.html",
+        "duration_seconds": 20.667,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE105",
+          "episode_number": 105,
+          "day_batch": 15,
+          "concept_family": "physics_machines",
+          "hook_strategy": "16_node_hookean_spring_cage_tensile_snap",
+          "duration_seconds": 20.667,
+          "opening_movement": "heavy_gold_marble_denting_16_coil_spring_enclosure_at_t0",
+          "audio_strategy": "rising_tension_metallic_spring_twangs_plus_pin_shear",
+          "visual_density": "physics_machines_workshop_16_zigzag_springs_strain_heatmap",
+          "competitor_count": 1,
+          "payoff_type": "100pct_tensile_yield_pin_snap_and_elastic_cage_recoil",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 10501,
+          "production_version": "PHASE-XII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE105_master_1080x1920.mp4",
+            "sha256": "de0a1d8882445777ea0c86ade8c16b7b891527655dee83103e54de3e89d09ea5"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE105_review_540x960.mp4",
+            "sha256": "1dbcb5ec767d082fd26308d127fed8f7b6feade152a7b69c9cd8c081d82dd921"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE105_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE105_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE105_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce105_motion_analysis.json"
+          },
+          "audio_waveform": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce105/ce105_audio_waveform.png"
+          },
+          "audio_spectrogram": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce105/ce105_audio_spectrogram.png"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce105/CE105_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_FINAL_REVIEW",
+          "proposed_schedule_chicago": "Day 2: 2026-12-21 6:00 PM CST (STAGED)"
+        }
+      },
+      {
+        "episode_code": "CE106",
+        "title": "Every Broken Latch Releases Another Heavy Marble! #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XII_BREAKOUT_BATCH",
+        "series_style": "C_Physics_Machines",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce106.html",
+        "duration_seconds": 20.833,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE106",
+          "episode_number": 106,
+          "day_batch": 17,
+          "concept_family": "physics_machines",
+          "hook_strategy": "4_tier_branching_latch_tree_31_marble_vault_beam",
+          "duration_seconds": 20.833,
+          "opening_movement": "gold_marble_shearing_top_brass_latch_pin_at_t0",
+          "audio_strategy": "mixolydian_mechanical_shear_latch_cascade",
+          "visual_density": "gunmetal_workshop_15_latch_pods_counterweight_beam",
+          "competitor_count": 31,
+          "payoff_type": "31_marble_counterweight_depresses_vault_trip_beam",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 10601,
+          "production_version": "PHASE-XII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE106_master_1080x1920.mp4",
+            "sha256": "ed720fd3ba191fbcbbaeb588f481e25111fe052876a757ae8022ceda7da8c53a"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE106_review_540x960.mp4",
+            "sha256": "f96833e23c30270b1c914c1f43691da980f9615ab5b409e8279b311501ed3b8f"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE106_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE106_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE106_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce106_motion_analysis.json"
+          },
+          "audio_waveform": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce106/ce106_audio_waveform.png"
+          },
+          "audio_spectrogram": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce106/ce106_audio_spectrogram.png"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce106/CE106_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_FINAL_REVIEW",
+          "proposed_schedule_chicago": "Day 4: 2026-12-23 9:00 PM CST (STAGED)"
+        }
+      },
+      {
+        "episode_code": "CE107",
+        "title": "Can One Marble Flip All 4 Switches to Reverse the Machine? #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XII_BREAKOUT_BATCH",
+        "series_style": "C_Physics_Machines",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce107.html",
+        "duration_seconds": 23.0,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE107",
+          "episode_number": 107,
+          "day_batch": 19,
+          "concept_family": "physics_machines",
+          "hook_strategy": "4_deck_conveyor_gear_reversal_switches",
+          "duration_seconds": 23.0,
+          "opening_movement": "marble_charging_across_opposing_red_conveyor_toward_switch_1_at_t0",
+          "audio_strategy": "mechanical_gear_clutch_reversal_chimes_to_crown_bell",
+          "visual_density": "physics_machines_4_meshed_conveyor_decks_throw_levers",
+          "competitor_count": 1,
+          "payoff_type": "all_4_conveyor_decks_reversed_to_emerald_lift_and_crown_bell",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 10701,
+          "production_version": "PHASE-XII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE107_master_1080x1920.mp4",
+            "sha256": "090ca6872f135f1558f4daa716c7687c34ddfac2053c4490318538f7d0a9f671"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE107_review_540x960.mp4",
+            "sha256": "cd8ab8a70ba1fcf69a525025812f4ba0b22ba0f961935859414a9eb99f2d46de"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE107_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE107_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE107_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce107_motion_analysis.json"
+          },
+          "audio_waveform": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce107/ce107_audio_waveform.png"
+          },
+          "audio_spectrogram": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce107/ce107_audio_spectrogram.png"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce107/CE107_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_FINAL_REVIEW",
+          "proposed_schedule_chicago": "Day 6: 2026-12-25 6:00 PM CST (STAGED)"
+        }
+      },
+      {
+        "episode_code": "CE108",
+        "title": "Soft vs Medium vs Stiff Spring \u2014 Which Hits the Bullseye? #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XII_BREAKOUT_BATCH",
+        "series_style": "C_Physics_Competitions",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce108.html",
+        "duration_seconds": 20.833,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE108",
+          "episode_number": 108,
+          "day_batch": 15,
+          "concept_family": "physics_competitions",
+          "hook_strategy": "3_spring_stiffness_controlled_ballistic_bullseye_trials",
+          "duration_seconds": 20.833,
+          "opening_movement": "3_differentiated_coil_launchers_compressing_identical_projectiles_at_t0",
+          "audio_strategy": "spring_release_thwacks_and_target_ring_chime",
+          "visual_density": "physics_competitions_3_spring_rigs_trajectory_arcs_target",
+          "competitor_count": 3,
+          "payoff_type": "medium_2_2x_stiffness_spring_scores_direct_bullseye_hit",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 10801,
+          "production_version": "PHASE-XII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE108_master_1080x1920.mp4",
+            "sha256": "6ff8f9a9ef43b8e0d7882dffccdcd5d8ba2b64006dd4a49fe1943c7b48136c24"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE108_review_540x960.mp4",
+            "sha256": "e85614cc538380d06a62900bdbe6ca9c2fb65ee0f5041fa6a35ed6455e018a2e"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE108_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE108_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE108_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce108_motion_analysis.json"
+          },
+          "audio_waveform": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce108/ce108_audio_waveform.png"
+          },
+          "audio_spectrogram": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce108/ce108_audio_spectrogram.png"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce108/CE108_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_FINAL_REVIEW",
+          "proposed_schedule_chicago": "Day 2: 2026-12-21 9:00 PM CST (STAGED)"
+        }
+      },
+      {
+        "episode_code": "CE109",
+        "title": "Straight Ramp vs Steep Cycloid Curve \u2014 Which Wins? #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XII_BREAKOUT_BATCH",
+        "series_style": "C_Physics_Competitions",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce109.html",
+        "duration_seconds": 16.6,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE109",
+          "episode_number": 109,
+          "day_batch": 17,
+          "concept_family": "physics_competitions",
+          "hook_strategy": "straight_ramp_vs_cycloid_brachistochrone_gravity_race",
+          "duration_seconds": 16.6,
+          "opening_movement": "equal_mass_spheres_accelerating_down_straight_and_cycloid_ramps_at_t0",
+          "audio_strategy": "rolling_velocity_pitch_glissando_and_finish_gate_chime",
+          "visual_density": "physics_competitions_full_course_dual_ramp_speed_vectors",
+          "competitor_count": 2,
+          "payoff_type": "cycloid_brachistochrone_wins_plus_steep_early_acceleration_diagram",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 10901,
+          "production_version": "PHASE-XII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE109_master_1080x1920.mp4",
+            "sha256": "c815890aecd10097fa74529310da3cc9a06f06bfd982c9f9642e52a528c8d541"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE109_review_540x960.mp4",
+            "sha256": "2f9cc5846106e34e3cd3fb1d5a1255545d3da555305fed88f0dfc6bce7cb226a"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE109_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE109_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE109_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce109_motion_analysis.json"
+          },
+          "audio_waveform": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce109/ce109_audio_waveform.png"
+          },
+          "audio_spectrogram": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce109/ce109_audio_spectrogram.png"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce109/CE109_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_FINAL_REVIEW",
+          "proposed_schedule_chicago": "Day 4: 2026-12-23 6:00 PM CST (STAGED)"
+        }
+      },
+      {
+        "episode_code": "CE110",
+        "title": "Glass vs Rubber Sphere: Same Drop, Opposite Result! (3D Sim) #shorts",
+        "category": "3D_MATERIAL_LAB_SHORTS",
+        "sprint": "PHASE_XII_BREAKOUT_BATCH",
+        "series_style": "D_Material_Lab_3D",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce110.html",
+        "duration_seconds": 11.6,
+        "fps": 30,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE110",
+          "episode_number": 110,
+          "day_batch": 19,
+          "concept_family": "material_lab_3d",
+          "hook_strategy": "borosilicate_glass_vs_elastomer_rubber_same_drop",
+          "duration_seconds": 11.6,
+          "opening_movement": "twin_3d_specimens_falling_simultaneously_toward_tungsten_anvils_at_t0",
+          "audio_strategy": "stereo_borosilicate_fracture_tinkle_vs_viscoelastic_rubber_thuds",
+          "visual_density": "blender_cycles_optix_studio_dual_pedestal_macro_push_in",
+          "competitor_count": 2,
+          "payoff_type": "42_conchoidal_glass_shards_vs_5_volume_preserving_elastomer_rebounds",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 11001,
+          "production_version": "PHASE-XII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE110_master_1080x1920.mp4",
+            "sha256": "c9291329e425b28719075e69068ffd50756a6edae4245e1bb5dc112ba964b567"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE110_review_540x960.mp4",
+            "sha256": "34723fbacb66e0f6385b48ed71ca9ce4828f3fab9708ea151a47912023f94c22"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE110_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE110_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE110_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce110_motion_analysis.json"
+          },
+          "audio_waveform": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce110/ce110_audio_waveform.png"
+          },
+          "audio_spectrogram": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce110/ce110_audio_spectrogram.png"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce110/CE110_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_FINAL_REVIEW",
+          "proposed_schedule_chicago": "Day 6: 2026-12-25 9:00 PM CST (STAGED)"
+        }
+      },
       {
         "episode_code": "CE087",
         "title": "Multiplying Balls Fill Every Tip of the Crystal Snowflake! \u2744\ufe0f #shorts",

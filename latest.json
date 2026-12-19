@@ -1,33 +1,44 @@
 {
-  "schema_version": "2.5.0",
+  "schema_version": "2.6.0",
   "category": "2D_PROCEDURAL_SHORTS",
-  "sprint": "VECTOR_CRASH_PHASE_XI_PILOTS",
-  "generated_at": "2026-12-14T20:44:15.988244+00:00",
-  "phase_xi_dashboard_url": "https://kaganlove.github.io/vector-crash-qa/phase_xi_dashboard.html",
-  "episode_code": "CE098",
-  "title": "Every 3rd Bounce Flips the Maze Gates \u2014 And It Gets 7% Faster! \u26a1 #shorts",
-  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce093.html",
-  "duration_seconds": 18.967,
+  "sprint": "VECTOR_CRASH_PHASE_XII_BREAKOUT_BATCH",
+  "generated_at": "2026-12-19T15:58:13.274706+00:00",
+  "phase_xii_dashboard_url": "https://kaganlove.github.io/vector-crash-qa/phase_xii_dashboard.html",
+  "episode_code": "CE109",
+  "batch_codes": [
+    "CE099",
+    "CE100",
+    "CE101",
+    "CE102",
+    "CE103",
+    "CE104",
+    "CE105",
+    "CE106",
+    "CE107",
+    "CE108",
+    "CE109",
+    "CE110"
+  ],
+  "title": "Straight Ramp vs Steep Cycloid Curve \u2014 Which Wins? #shorts",
+  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce109.html",
+  "duration_seconds": 16.6,
   "fps": 60,
   "resolution": "1080x1920",
   "urls": {
-    "master_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE093_master_1080x1920.mp4",
-    "review_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE093_review_540x960.mp4",
-    "contact_sheet": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE093_contact_sheet.png",
-    "mobile_shorts_ui": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE093_mobile_360x640_shorts_ui.png",
-    "motion_report": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce093_motion_analysis.json",
-    "audio_waveform": "https://kaganlove.github.io/vector-crash-qa/audio/ce093/ce093_audio_waveform.png",
-    "audio_spectrogram": "https://kaganlove.github.io/vector-crash-qa/audio/ce093/ce093_audio_spectrogram.png",
-    "audio_track_mp3": "https://kaganlove.github.io/vector-crash-qa/audio/ce093/CE093_Audio_Track.mp3"
+    "master_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE109_master_1080x1920.mp4",
+    "review_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE109_review_540x960.mp4",
+    "contact_sheet": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE109_contact_sheet.png",
+    "mobile_shorts_ui": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE109_mobile_360x640_shorts_ui.png"
   },
   "audit_and_approval": {
     "automated_qa": {
       "score": 100.0,
-      "checks_passed": "17/17",
+      "checks_passed": "18/18",
+      "batch_checks_passed": "216/216",
       "status": "PASSED"
     },
     "owner_decision": {
-      "status": "STOPPED_AT_GATE_XI_G_AWAITING_HUMAN_APPROVAL"
+      "status": "STAGED_AWAITING_FINAL_OWNER_REVIEW"
     }
   },
   "ready_for_check": true

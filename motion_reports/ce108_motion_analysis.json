@@ -1,0 +1,69 @@
+{
+  "episode_code": "CE108",
+  "title": "Soft vs Medium vs Stiff Spring \u2014 Which Hits the Bullseye? #shorts",
+  "duration_seconds": 20.833,
+  "fps": 60,
+  "simulation_summary": {
+    "final_dur_s": 20.833,
+    "total_frames": 1250,
+    "completed_successfully": true,
+    "climax_timestamp_sec": 18.25,
+    "total_events": 14,
+    "collision_count": 10,
+    "engine_custom_telemetry": {
+      "no_text_clipping": true,
+      "max_hook_width_px": 0.0,
+      "safe_zone_compliant": true,
+      "numerically_stable": true,
+      "no_tunneling": true,
+      "measurements_accurate": true,
+      "payoff_verified": true
+    },
+    "sim_compute_sec": 0.02
+  },
+  "visual_motion_audit": {
+    "f0_mean_luminance": 0.0855,
+    "f0_max_luminance": 1.0,
+    "f0_f1_changed_pixels": 2608,
+    "min_inter_sample_motion_diff": 0.00073,
+    "channel_grid_contrast_std": 0.1293,
+    "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE108_mobile_360x640_shorts_ui.png",
+    "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE108_channel_grid_crop.png"
+  },
+  "audio_summary": {
+    "duration_seconds": 20.833,
+    "peak_dbfs": -1.2,
+    "rms_dbfs": -25.97,
+    "clipped_samples": 0,
+    "high_freq_gt_5khz_pct": 0.0,
+    "spectral_centroid_hz": 143.1,
+    "max_50ms_loudness_step_db": 11.32,
+    "audio_qa_pleasant_spectrum": true
+  },
+  "qa_18_point_audit": {
+    "all_18_passed": true,
+    "passed_count": 18,
+    "total_checks": 18,
+    "failed_checks": [],
+    "checks": {
+      "01_immediate_movement": true,
+      "02_visual_readability_and_grid_crop": true,
+      "03_text_fit": true,
+      "04_proper_safe_zone_placement": true,
+      "05_clear_objectives": true,
+      "06_meaningful_progression": true,
+      "07_originality_novelty_gate": true,
+      "08_accurate_physics_or_honest_arcade_label": true,
+      "09_correct_event_counts": true,
+      "10_plausible_outcomes": true,
+      "11_no_collision_tunneling_or_instability": true,
+      "12_proper_audio_synchronization": true,
+      "13_no_audio_clipping_and_pleasant_spectrum": true,
+      "14_no_significant_dead_time": true,
+      "15_satisfying_conclusion": true,
+      "16_accurate_metadata": true,
+      "17_correct_duration_and_encoding": true,
+      "18_policy_and_licensing_compliance": true
+    }
+  }
+}

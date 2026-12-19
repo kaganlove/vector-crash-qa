@@ -1,0 +1,60 @@
+{
+  "episode_code": "CE110",
+  "title": "Glass vs Rubber Sphere: Same Drop, Opposite Result! (3D Sim) #shorts",
+  "duration_seconds": 11.6,
+  "fps": 30,
+  "simulation_summary": {
+    "final_dur_s": 11.6,
+    "total_frames": 348,
+    "completed_successfully": true,
+    "climax_timestamp_sec": 0.4333,
+    "total_events": 74,
+    "shard_count": 42,
+    "rubber_bounce_count": 6
+  },
+  "visual_motion_audit": {
+    "f0_mean_luminance": 0.426,
+    "f0_max_luminance": 1.0,
+    "f0_f1_changed_pixels": 92822,
+    "min_inter_sample_motion_diff": 0.00037,
+    "channel_grid_contrast_std": 0.1391,
+    "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE110_mobile_360x640_shorts_ui.png",
+    "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE110_channel_grid_crop.png"
+  },
+  "audio_summary": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "duration_sec": 11.6,
+    "peak_dbfs": -1.4,
+    "rms_dbfs": -29.76,
+    "clipped_samples": 0,
+    "audio_events_synthesized": 75,
+    "audio_qa_pleasant_spectrum": true
+  },
+  "qa_18_point_audit": {
+    "all_18_passed": true,
+    "passed_count": 18,
+    "total_checks": 18,
+    "failed_checks": [],
+    "checks": {
+      "01_immediate_movement": true,
+      "02_visual_readability_and_grid_crop": true,
+      "03_text_fit": true,
+      "04_proper_safe_zone_placement": true,
+      "05_clear_objectives": true,
+      "06_meaningful_progression": true,
+      "07_originality_novelty_gate": true,
+      "08_accurate_physics_or_honest_arcade_label": true,
+      "09_correct_event_counts": true,
+      "10_plausible_outcomes": true,
+      "11_no_collision_tunneling_or_instability": true,
+      "12_proper_audio_synchronization": true,
+      "13_no_audio_clipping_and_pleasant_spectrum": true,
+      "14_no_significant_dead_time": true,
+      "15_satisfying_conclusion": true,
+      "16_accurate_metadata": true,
+      "17_correct_duration_and_encoding": true,
+      "18_policy_and_licensing_compliance": true
+    }
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "batch_id": "VECTOR_CRASH_PHASE_XII",
+  "generated_at": "2026-12-19",
+  "episode_range": "CE099-CE110",
+  "pilots": [
+    "CE099",
+    "CE102",
+    "CE106"
+  ],
+  "proposed_release_cadence": {
+    "mode": "controlled_2_per_day_for_6_days",
+    "slots_chicago": [
+      "6:00 PM CST",
+      "9:00 PM CST"
+    ],
+    "six_day_alternating_order": [
+      {
+        "day": 1,
+        "slot_6pm": "CE099 (Ep 01 \u2014 Kinetic Symphony)",
+        "slot_9pm": "CE102 (Ep 04 \u2014 Mathematical Art)"
+      },
+      {
+        "day": 2,
+        "slot_6pm": "CE105 (Ep 07 \u2014 Physics Machines)",
+        "slot_9pm": "CE108 (Ep 10 \u2014 Physics Competitions)"
+      },
+      {
+        "day": 3,
+        "slot_6pm": "CE100 (Ep 02 \u2014 Kinetic Symphony Light)",
+        "slot_9pm": "CE103 (Ep 05 \u2014 Mathematical Art / Track)"
+      },
+      {
+        "day": 4,
+        "slot_6pm": "CE109 (Ep 11 \u2014 Physics Competitions)",
+        "slot_9pm": "CE106 (Ep 08 \u2014 Physics Machines)"
+      },
+      {
+        "day": 5,
+        "slot_6pm": "CE104 (Ep 06 \u2014 Mathematical Art Ivory)",
+        "slot_9pm": "CE101 (Ep 03 \u2014 Kinetic Symphony Coupled)"
+      },
+      {
+        "day": 6,
+        "slot_6pm": "CE107 (Ep 09 \u2014 Physics Machines)",
+        "slot_9pm": "CE110 (Ep 12 \u2014 Material Lab 3D)"
+      }
+    ],
+    "confounders_documented": "Late-December holiday Shorts feed seasonality (Dec 19-25, 2026); controlled by alternating distinct styles across 6 PM and 9 PM CST."
+  },
+  "policy_and_provenance_standard": {
+    "code_and_visuals": "100% original first-party procedural Python/PyCairo (CE099-CE109) and Blender 5.3 Cycles OptiX (CE110).",
+    "audio_provenance": "100% original procedural Python/NumPy DSP synthesis driven directly by deterministic simulation event logs; zero third-party samples, commercial recordings, or generative-AI music cloning.",
+    "genai_and_simulation_disclosure": "No realistic human/voice/place synthetic media (`answer/14328491`). Photorealistic 3D material test (`CE110`) carries an explicit on-screen & description `3D PHYSICS SIMULATION` label; arcade energy rules (`CE105`) carry explicit `ARCADE ENERGY BOOST` disclosure."
+  },
+  "episodes": [
+    {
+      "episode_number": 1,
+      "episode_code": "CE099",
+      "is_pilot": true,
+      "visual_style": "A_Kinetic_Symphony",
+      "title": "Can 12 Bouncing Resonators Play One Perfect Chord? #shorts",
+      "hook_text": "12 Resonators. ONE PERFECT CHORD?",
+      "target_duration_band_sec": [
+        20.0,
+        24.0
+      ],
+      "planned_duration_sec": 22.0,
+      "physics_mode": "analytical_harmonic_shuttle_resonators",
+      "novelty_gate": {
+        "mechanic_diff_vs_94_uploads": "Replaces vertical gravity drops on a V-bar (CE070/CE089) with 12 horizontal shuttle strikers rebounding inside vertically stacked tuned acoustic resonator chambers with 4 distinct geometric resonator bar shapes (hex-bell, diamond-chime, capsule-reed, prism-plate).",
+        "visual_diff": "Deep Charcoal-Navy studio rack (#090E1A) with 12 wide horizontal acoustic resonator bars arranged top-to-bottom (Y=260..1490), shape-coded by harmonic voice tier.",
+        "progression_and_payoff_diff": "4-act musical composition: 0-3s solo call-and-response notes -> 3-9s interlocking bass/mid groove -> 9-16s 3-voice harmonic triad layering -> 19.2s unanimous 12-chamber right-wall chord strike + golden resonance sustain.",
+        "value_delivered": "Original 4-stage algorithmic musical arrangement where vertical screen geometry reads like a living musical score.",
+        "market_evidence": "CE070 (#1 internal hit: 3,022v, 45 likes) + CE096 (1,000v musical Lissajous recovery).",
+        "competitor_diff": "Original vertical chamber rack & 4-shape resonator geometry; zero resemblance to Satisfying 2D Sims xylophone circles or Visualizing Magic concentric orbits."
+      }
+    },
+    {
+      "episode_number": 2,
+      "episode_code": "CE100",
+      "is_pilot": false,
+      "visual_style": "A_Kinetic_Symphony_Light",
+      "title": "3 vs 4 Polyrhythm \u2014 Wait for the Exact Alignment! #shorts",
+      "hook_text": "Two Rhythms. ONE PERFECT MOMENT.",
+      "target_duration_band_sec": [
+        15.0,
+        19.0
+      ],
+      "planned_duration_sec": 17.2,
+      "physics_mode": "exact_3_to_4_dual_rotary_hammer_polyrhythm",
+      "novelty_gate": {
+        "mechanic_diff_vs_94_uploads": "First dual-mechanism polyrhythm comparator on Vector Crash: Left Cobalt-Triad Rotor (3 beats/bar) vs Right Crimson-Quad Pendulum Hammer (4 beats/bar) striking a shared central brass anvil bell.",
+        "visual_diff": "Restrained Warm Alabaster light studio (#F3F0E8) with two giant 360px side-by-side kinetic clockwork mechanisms.",
+        "progression_and_payoff_diff": "Viewers see and hear 3-against-4 cross-rhythm phase gaps narrow beat-by-beat across 4 bars until both hammers slam the central brass bell at the exact verified LCM alignment (`t = 14.80s`) \u2014 honestly presented as periodic alignment, not spontaneous sync.",
+        "value_delivered": "Makes a 3:4 musical polyrhythm visually intuitive in 17 seconds without math jargon.",
+        "market_evidence": "15-19s duration sweet spot + musical sync (#1 internal category).",
+        "competitor_diff": "Original dual-hammer anvil mechanism on warm alabaster; distinct from dark-screen multi-ball pendulums."
+      }
+    },
+    {
+      "episode_number": 3,
+      "episode_code": "CE101",
+      "is_pilot": false,
+      "visual_style": "A_Kinetic_Symphony_Mechanical",
+      "title": "Can 6 Out-of-Sync Metronomes Synchronize Themselves? #shorts",
+      "hook_text": "Can 6 Metronomes SYNC THEMSELVES?",
+      "target_duration_band_sec": [
+        24.0,
+        30.0
+      ],
+      "planned_duration_sec": 26.5,
+      "physics_mode": "coupled_huygens_ode_rk4_movable_roller_platform",
+      "novelty_gate": {
+        "mechanic_diff_vs_94_uploads": "Genuine emergent Huygens synchronization! Unlike preset cycle ratios (CE057/CE070/CE090), 6 physical inverted-rod metronomes with escapement kicks sit on a horizontal platform rolling on 2 wheels \u2014 momentum exchange through the moving base physically couples their phases (`ODE RK4`) until phase order parameter `R` rises from `0.18` to `>0.985`!",
+        "visual_diff": "Architectural Slate-Charcoal laboratory elevation (#0D131D) showing 6 brass-and-mahogany metronome towers mounted on a sliding steel carriage rolling visibly left-and-right on twin chrome rollers (honestly labeled `2.5x SIM SPEED`).",
+        "progression_and_payoff_diff": "Clattering chaotic ticks gradually tug the rolling base into a coherent side-to-side sway, pulling straggler #4 into locked unison ticking.",
+        "value_delivered": "Real nonlinear coupled-oscillator physics (Christiaan Huygens phenomenon) verified directly from simulated phase variance.",
+        "market_evidence": "High-curiosity emergent physics + strong internal pendulum/sync interest (CE057: 1,098v; CE090: 432v).",
+        "competitor_diff": "True coupled-carriage RK4 dynamics rather than pre-scripted keyframe animation."
+      }
+    },
+    {
+      "episode_number": 4,
+      "episode_code": "CE102",
+      "is_pilot": true,
+      "visual_style": "B_Mathematical_Art_Completion",
+      "title": "Can One Marble Light Up the Entire Stained-Glass Window? #shorts",
+      "hook_text": "Finish the STAINED-GLASS WINDOW?",
+      "target_duration_band_sec": [
+        16.0,
+        19.0
+      ],
+      "planned_duration_sec": 17.8,
+      "physics_mode": "polygonal_cathedral_rose_leadwork_panel_illumination",
+      "novelty_gate": {
+        "mechanic_diff_vs_94_uploads": "Replaces uniform tiny square grid cells (CE087/CE088/CE094) with 36 large, bespoke cathedral stained-glass polygonal panes (central jewel rosette, 12 gothic lancet petals, 12 outer diamond mullions, 4 corner spandrels) struck by one large 44px luminous silver marble.",
+        "visual_diff": "Gothic Cathedral Leadwork aesthetic (#090C14 wrought-iron cames) where every activated pane lights up like backlit jewel glass across 3 distinct color-harmony rings (sapphire core -> amber-ruby petals -> emerald gothic arch).",
+        "progression_and_payoff_diff": "Each completed ring ignites a backlit cathedral halo (3 intermediate visual rewards); when pane 36/36 locks at ~15.1s, warm golden sunlight beams stream behind the completed cathedral window artwork.",
+        "value_delivered": "Delivers a genuine architectural stained-glass artwork rather than a filled emoji container.",
+        "market_evidence": "Fixes Phase XI micro-tile clutter while capturing 16-19s completion demand (CE069: 2,028v).",
+        "competitor_diff": "Zero emoji outlines, zero multiplying particle soup, zero Competitor A mosaic-wave clone."
+      }
+    },
+    {
+      "episode_number": 5,
+      "episode_code": "CE103",
+      "is_pilot": false,
+      "visual_style": "B_Mathematical_Art_Completion",
+      "title": "Every Bounce Locks a New Piece of Track Into Place! #shorts",
+      "hook_text": "Every Bounce BUILDS THE TRACK!",
+      "target_duration_band_sec": [
+        18.0,
+        23.0
+      ],
+      "planned_duration_sec": 20.6,
+      "physics_mode": "sequential_circuit_rail_assembly_and_victory_lap",
+      "novelty_gate": {
+        "mechanic_diff_vs_94_uploads": "First functional construction simulation on the channel: 10 blueprints of a grand stadium loop track begin ghosted/open; each bumper impact snaps the next physical steel-cyan rail arc into place and immediately reroutes the marble farther along the circuit.",
+        "visual_diff": "Deep Blueprint-Slate studio (#0B1522) with crisp architectural drafting guides, solid locking brass rail joints, and a large 42px chrome-gold marble.",
+        "progression_and_payoff_diff": "Segments 1..10 physically extend the marble's reach until Segment 10/10 welds the final overpass gap at ~16.8s \u2014 launching the marble on a high-speed, zero-interruption full-circuit victory lap with ascending rail-hum!",
+        "value_delivered": "Functional structural emergence + immediate demonstration of the completed machine.",
+        "market_evidence": "Builds on CE077 ('Every Bounce Draws a Line': 1,200v) and CE098 (1,000v mechanical progression).",
+        "competitor_diff": "Constructs a working closed roller-circuit traversed at climax rather than random line scribbles."
+      }
+    },
+    {
+      "episode_number": 6,
+      "episode_code": "CE104",
+      "is_pilot": false,
+      "visual_style": "B_Mathematical_Art",
+      "title": "Two Rolling Circles Draw an Impossible Geometric Flower! #shorts",
+      "hook_text": "2 Rolling Circles Draw ONE FLOWER",
+      "target_duration_band_sec": [
+        18.0,
+        24.0
+      ],
+      "planned_duration_sec": 21.0,
+      "physics_mode": "verified_hypotrochoid_epitrochoid_planetary_gear_pen",
+      "novelty_gate": {
+        "mechanic_diff_vs_94_uploads": "True kinematic rolling-circle spirograph mechanism (fixed outer sun ring `R = 390`, rolling planet gear `r = 150`, exact `R:r = 13:5` non-slip constraint `omega_p = -((R-r)/r)*omega_c`) with dual harmonic pens (`d1 = 128`, `d2 = 82`) \u2014 completely distinct from straight-chord mandala (CE093) and orthogonal Lissajous rails (CE096).",
+        "visual_diff": "Refined Warm Ivory paper (`#F7F3EA`) with visible brass planetary ring, rolling cobalt gear wheel, dual articulated pen arms, and layered crimson/indigo/gold floral curves.",
+        "progression_and_payoff_diff": "Opens with Petal 2/13 already blooming; across 5 full planetary revolutions (`13` interlocking petals), inner and outer pen paths weave a high-contrast botanical rosette, dissolving the brass linkage softly at `18.4s` to frame the finished print.",
+        "value_delivered": "Exact planetary hypotrochoid kinematics producing gallery-grade mathematical art.",
+        "market_evidence": "CE096 mathematical art hit 1,000v in the latest 8 uploads; Competitor B geometric art reaches 199K-780K.",
+        "competitor_diff": "Shows the physical rolling planet circle & pen linkage live on warm ivory paper."
+      }
+    },
+    {
+      "episode_number": 7,
+      "episode_code": "CE105",
+      "is_pilot": false,
+      "visual_style": "C_Physics_Machines",
+      "title": "How Far Can One Heavy Marble Stretch the Spring Cage? #shorts",
+      "hook_text": "Can It Stretch & Break the SPRING CAGE?",
+      "target_duration_band_sec": [
+        22.0,
+        28.0
+      ],
+      "planned_duration_sec": 24.2,
+      "physics_mode": "hookean_16_node_spring_truss_enclosure_tensile_limit",
+      "novelty_gate": {
+        "mechanic_diff_vs_94_uploads": "First deformable Hookean spring-mass boundary on Vector Crash! 16 heavy pinned anchor springs + perimeter tension links deform dynamically under impacts from a dense steel core marble energized by a central bumper (`ARCADE +6% IMPULSE` honestly labeled).",
+        "visual_diff": "Industrial Graphite-Blue test bay (#0B111B) featuring visible zig-zag coil springs stretching from cool cyan (low strain) to incandescent orange-red (95% yield strain) \u2014 looks like a mechanical tension rig, NOT a smooth balloon.",
+        "progression_and_payoff_diff": "Each impact visibly dents and stretches the coil springs farther outward, storing elastic energy that slingshots the marble back faster until coil #7 exceeds its verified `F_max` tensile pin limit at ~21.0s, snapping open and whipping the cage back in damped elastic recoil!",
+        "value_delivered": "Tangible elastic deformation, Hooke's-law strain coloring, and recoil dynamics.",
+        "market_evidence": "CE053 (+8% faster: 1,700v) + Visualizing Magic deformable boundary demand (145K-862K).",
+        "competitor_diff": "Explicit multi-coil spring-truss machine with visible coils & anchor pins, not a soft balloon membrane."
+      }
+    },
+    {
+      "episode_number": 8,
+      "episode_code": "CE106",
+      "is_pilot": true,
+      "visual_style": "C_Physics_Machines",
+      "title": "Every Broken Latch Releases Another Heavy Marble! #shorts",
+      "hook_text": "Each Broken Link FREES A MARBLE!",
+      "target_duration_band_sec": [
+        20.0,
+        26.0
+      ],
+      "planned_duration_sec": 22.8,
+      "physics_mode": "branching_mechanical_latch_tree_cascade_1_to_31",
+      "novelty_gate": {
+        "mechanic_diff_vs_94_uploads": "Replaces abstract mid-air ball doubling (CE043/CE081) with a physical 4-tier branching mechanical latch-tree (`1 + 2 + 4 + 8 + 16 = 31` caged marbles visible on screen from Frame 0!). A marble must physically shear a brass shear-pin latch to drop the hinged floor under the next caged marble.",
+        "visual_diff": "Dark Gunmetal Workshop (#0C1119) displaying all 15 glowing mechanical latch pods and angled steel guide chutes in a symmetric tree feeding a bottom balance anvil.",
+        "progression_and_payoff_diff": "1 starter marble shears Tier 1 -> 2 marbles shear Tier 2 -> 4 marbles shear Tier 3 -> 8 marbles shear Tier 4 -> 31 countable marbles thunder down the collector chutes onto the final counterweight Trip-Beam, snapping the master vault lock at ~19.8s!",
+        "value_delivered": "100% legible, countable mechanical multiplication (max 31 large marbles \u2014 zero chaotic particle soup).",
+        "market_evidence": "CodeCraftedPhysics destruction-driven multiplication (1.65M) + internal CE055 (1,372v) & CE092 (889v).",
+        "competitor_diff": "Visible pre-loaded mechanical latch pods & counterweight beam payoff."
+      }
+    },
+    {
+      "episode_number": 9,
+      "episode_code": "CE107",
+      "is_pilot": false,
+      "visual_style": "C_Physics_Machines",
+      "title": "Can One Marble Flip All 4 Switches to Reverse the Machine? #shorts",
+      "hook_text": "Flip 4 Switches to REVERSE IT ALL?",
+      "target_duration_band_sec": [
+        18.0,
+        24.0
+      ],
+      "planned_duration_sec": 21.4,
+      "physics_mode": "coupled_conveyor_and_gear_train_4_toggle_reversal",
+      "novelty_gate": {
+        "mechanic_diff_vs_94_uploads": "Builds on CE098's 1,000-view recovery WITHOUT repeating maze walls or 3-bounce timers: models a vertical 4-deck industrial conveyor & meshed-gear elevator initially running DOWNWARD (trapping the marble); hitting each physical red toggle lever reverses that deck's conveyor belt + drive gears to GREEN UPWARD lift!",
+        "visual_diff": "Warm Copper- & Teal-Steel machine elevation (#0B1418) with animated chevron conveyor belts, meshed rotating drive gears, and 4 throw-levers.",
+        "progression_and_payoff_diff": "Each thrown lever visibly reverses an entire belt deck and boosts upward carry until Switch 4/4 flips the master crown gear at ~18.4s, reversing the whole machine into a synchronized upward fountain loop through the top victory bell!",
+        "value_delivered": "Clear mechanical linkage causality where every switch transforms machine behavior.",
+        "market_evidence": "Direct evolution of CE098 (1,000v latest-batch co-leader) into a completely distinct non-maze machine.",
+        "competitor_diff": "Original 4-deck conveyor-elevator reversal rig."
+      }
+    },
+    {
+      "episode_number": 10,
+      "episode_code": "CE108",
+      "is_pilot": false,
+      "visual_style": "C_Physics_Competitions",
+      "title": "Soft vs Medium vs Stiff Spring \u2014 Which Hits the Bullseye? #shorts",
+      "hook_text": "Which Spring HITS THE BULLSEYE?",
+      "target_duration_band_sec": [
+        20.0,
+        27.0
+      ],
+      "planned_duration_sec": 22.6,
+      "physics_mode": "controlled_hooke_ballistic_launcher_stiffness_comparison",
+      "novelty_gate": {
+        "mechanic_diff_vs_94_uploads": "Replaces arena combat (CE083/CE084) with a controlled side-by-side experimental physics range: 3 identical-mass projectiles (`m = 1.0 kg`) compressed by identical displacement (`dx = 160 px`) on Soft (`k = k0`), Balanced (`k = 2.15 k0`), and Ultra-Stiff (`k = 3.80 k0`) coil launchers aiming across an obstacle arch at a glowing bullseye target across 2 calibrated wind/elevation rounds!",
+        "visual_diff": "Crisp Ballistic Test Range (#0A121E) with 3 stacked/angled color-coded coil cannons on the left, dotted parabolic trajectory arcs, and a multi-ring bullseye drum on the right.",
+        "progression_and_payoff_diff": "Round 1 (low arch): Soft falls short into lower bumper, Ultra-Stiff overshoots off top deflection plate, Balanced clips outer ring; Round 2 (full compression lock): all 3 fire in rapid stagger and the true ballistic curve nails the dead-center golden bullseye bell at ~19.6s!",
+        "value_delivered": "Genuine `v0 = dx * sqrt(k / m)` ballistic trade-off (too little vs too much stiffness) determined by actual projectile integration.",
+        "market_evidence": "CodeCraftedPhysics stiffness comparison + strong viewer prediction comments ('Cyan / Gold / Red?').",
+        "competitor_diff": "Ballistic spring-launcher target range in 22.6s rather than 57s block pushing."
+      }
+    },
+    {
+      "episode_number": 11,
+      "episode_code": "CE109",
+      "is_pilot": false,
+      "visual_style": "C_Physics_Competitions",
+      "title": "Straight Ramp vs Steep Cycloid Curve \u2014 Which Wins? #shorts",
+      "hook_text": "STRAIGHT vs CURVED Ramp \u2014 Who Wins?",
+      "target_duration_band_sec": [
+        14.0,
+        19.0
+      ],
+      "planned_duration_sec": 16.6,
+      "physics_mode": "exact_solid_sphere_rolling_brachistochrone_vs_straight_incline",
+      "novelty_gate": {
+        "mechanic_diff_vs_94_uploads": "Upgrades early 19s launch race (`SavxPVI6UcI`: 1,296v) into a crystal-clear 2-track head-to-head physical theorem test between common endpoints `(A -> B)` with rolling solid spheres (`a_s = (5/7) g sin(theta)`), live velocity vectors, and a visual post-finish explanation overlay showing WHY early steep acceleration beats the shorter straight distance!",
+        "visual_diff": "High-contrast Daylight-Slate Engineering Studio (`#101926` with bright silver-white dual-plane rails, ghost shadow comparison marker, and zero clutter).",
+        "progression_and_payoff_diff": "Both equal-mass spheres release at `t = 0.00s`; Curved Cycloid plunges steeply to build early speed while Straight takes the shorter diagonal \u2014 Cycloid surges past Straight mid-span and crosses the finish gate `0.42s` ahead, triggering a clear 3-second side-by-side speed-profile replay badge (`LONGER PATH, FASTER EARLY DROP!`).",
+        "value_delivered": "Counterintuitive real classical mechanics (Johann Bernoulli's Brachistochrone principle, rolling-sphere model explicitly stated).",
+        "market_evidence": "14-19s short punchy band (6.2% historical failure rate; early race hit 1,296v).",
+        "competitor_diff": "Clean 2-body engineering duel with visual physical explanation."
+      }
+    },
+    {
+      "episode_number": 12,
+      "episode_code": "CE110",
+      "is_pilot": false,
+      "visual_style": "D_Material_Lab_3D",
+      "title": "Glass vs Rubber Sphere: Same Drop, Opposite Result! (3D Sim) #shorts",
+      "hook_text": "GLASS vs RUBBER \u2014 Same Drop!",
+      "target_duration_band_sec": [
+        11.0,
+        16.0
+      ],
+      "planned_duration_sec": 14.0,
+      "physics_mode": "blender_5.3_cycles_optix_dual_specimen_drop_fracture_vs_hyperelastic_rebound",
+      "novelty_gate": {
+        "mechanic_diff_vs_94_uploads": "First side-by-side 3D Material Lab drop comparison on Vector Crash (and the ONLY 3D episode in Batch XII): identical-diameter Optical Borosilicate Glass Sphere (left) vs Vulcanized Elastomer Rubber Sphere (right) dropped simultaneously onto polished tungsten studio anvils in Blender 5.3 Cycles OptiX!",
+        "visual_diff": "Photorealistic 3D Cycles OptiX macro studio lighting, refractive dielectric glass (`IOR 1.474`) shattering into 42 volumetric 3D conchoidal shards vs squash-stretch elastomer sphere (`volume-preserving J=1` deformation) rebounding cleanly \u2014 prominently badged `3D PHYSICS SIMULATION`.",
+        "progression_and_payoff_diff": "0.0-1.8s: Synchronized gravity drop + impact! Glass flashes internal stress fractures and shatters radially across the left containment platen while Rubber pancakes to 58% height and launches straight back up into 4 damped rebounds, followed by a crisp slow-motion split replay / material comparison hold!",
+        "value_delivered": "Visceral brittle-fracture vs elastic-strain-energy storage contrast rendered on RTX 5080 OptiX.",
+        "market_evidence": "Complementary 3D material-test appeal in ultra-tight 14.0s duration.",
+        "competitor_diff": "Controlled dual-anvil studio specimen comparison with explicit simulation disclosure and original acoustic foley."
+      }
+    }
+  ]
+}
