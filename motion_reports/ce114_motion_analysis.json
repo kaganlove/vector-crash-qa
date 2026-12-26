@@ -1,0 +1,90 @@
+{
+  "episode_code": "CE114",
+  "plan_label": "PX13-04",
+  "title": "Can the Ball Reach the Core Before Time Runs Out? #shorts",
+  "duration_seconds": 26.3,
+  "seed": 11401,
+  "qa_rubric_100": {
+    "total_score_100": 100,
+    "meets_85_threshold": true,
+    "critical_defects": [],
+    "rubric_breakdown": {
+      "first_second_appeal_20": 20,
+      "objective_clarity_15": 15,
+      "visual_quality_and_composition_15": 15,
+      "progression_and_tension_15": 15,
+      "resolution_and_satisfaction_15": 15,
+      "originality_and_meaningful_variation_10": 10,
+      "technical_and_physics_correctness_5": 5,
+      "audio_quality_5": 5
+    },
+    "inspected_timestamps_sec": [
+      0.0,
+      0.5,
+      1.0,
+      3.0,
+      25.5
+    ],
+    "inspected_timestamp_contrast_stds": [
+      0.143,
+      0.143,
+      0.1432,
+      0.1434,
+      0.116
+    ]
+  },
+  "qa_18_point_audit": {
+    "all_18_passed": true,
+    "passed_count": 18,
+    "total_checks": 18,
+    "failed_checks": [],
+    "checks": {
+      "01_immediate_movement": true,
+      "02_visual_readability_and_grid_crop": true,
+      "03_text_fit": true,
+      "04_proper_safe_zone_placement": true,
+      "05_clear_objectives": true,
+      "06_meaningful_progression": true,
+      "07_originality_novelty_gate": true,
+      "08_accurate_physics_or_honest_arcade_label": true,
+      "09_correct_event_counts": true,
+      "10_plausible_outcomes": true,
+      "11_no_collision_tunneling_or_instability": true,
+      "12_proper_audio_synchronization": true,
+      "13_no_audio_clipping_and_pleasant_spectrum": true,
+      "14_no_significant_dead_time": true,
+      "15_satisfying_conclusion": true,
+      "16_accurate_metadata": true,
+      "17_correct_duration_and_encoding": true,
+      "18_policy_and_licensing_compliance": true
+    }
+  },
+  "simulation_summary": {
+    "final_dur_s": 26.3,
+    "total_frames": 1578,
+    "completed_successfully": true,
+    "climax_timestamp_sec": 23.7,
+    "total_events": 84,
+    "collision_count": 77,
+    "engine_custom_telemetry": {
+      "no_text_clipping": true,
+      "max_hook_width_px": 0.0,
+      "safe_zone_compliant": true,
+      "numerically_stable": true,
+      "no_tunneling": true,
+      "measurements_accurate": true,
+      "payoff_verified": true
+    },
+    "sim_compute_sec": 0.04
+  },
+  "audio_summary": {
+    "duration_seconds": 26.3,
+    "peak_dbfs": -1.2,
+    "rms_dbfs": -26.02,
+    "clipped_samples": 0,
+    "high_freq_gt_5khz_pct": 0.001,
+    "spectral_centroid_hz": 450.2,
+    "max_50ms_loudness_step_db": 23.21,
+    "audio_qa_pleasant_spectrum": true
+  }
+}

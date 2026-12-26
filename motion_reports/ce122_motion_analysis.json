@@ -1,0 +1,80 @@
+{
+  "episode_code": "CE122",
+  "plan_label": "PX13-12",
+  "title": "Soft vs. Rigid: Which Survives the Squeeze? #shorts",
+  "duration_seconds": 23.5,
+  "seed": 12201,
+  "qa_rubric_100": {
+    "total_score_100": 100,
+    "meets_85_threshold": true,
+    "critical_defects": [],
+    "rubric_breakdown": {
+      "first_second_appeal_20": 20,
+      "objective_clarity_15": 15,
+      "visual_quality_and_composition_15": 15,
+      "progression_and_tension_15": 15,
+      "resolution_and_satisfaction_15": 15,
+      "originality_and_meaningful_variation_10": 10,
+      "technical_and_physics_correctness_5": 5,
+      "audio_quality_5": 5
+    },
+    "inspected_timestamps_sec": [
+      0.0,
+      0.5,
+      1.0,
+      3.0,
+      22.7
+    ],
+    "inspected_timestamp_contrast_stds": [
+      0.1935,
+      0.1893,
+      0.1893,
+      0.1883,
+      0.1995
+    ]
+  },
+  "qa_18_point_audit": {
+    "all_18_passed": true,
+    "passed_count": 18,
+    "total_checks": 18,
+    "failed_checks": [],
+    "checks": {
+      "01_immediate_movement": true,
+      "02_visual_readability_and_grid_crop": true,
+      "03_text_fit": true,
+      "04_proper_safe_zone_placement": true,
+      "05_clear_objectives": true,
+      "06_meaningful_progression": true,
+      "07_originality_novelty_gate": true,
+      "08_accurate_physics_or_honest_arcade_label": true,
+      "09_correct_event_counts": true,
+      "10_plausible_outcomes": true,
+      "11_no_collision_tunneling_or_instability": true,
+      "12_proper_audio_synchronization": true,
+      "13_no_audio_clipping_and_pleasant_spectrum": true,
+      "14_no_significant_dead_time": true,
+      "15_satisfying_conclusion": true,
+      "16_accurate_metadata": true,
+      "17_correct_duration_and_encoding": true,
+      "18_policy_and_licensing_compliance": true
+    }
+  },
+  "simulation_summary": {
+    "final_dur_s": 23.5,
+    "total_frames": 705,
+    "completed_successfully": true,
+    "climax_timestamp_sec": 10.567,
+    "total_events": 84,
+    "shard_count": 44
+  },
+  "audio_summary": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "duration_sec": 23.5,
+    "peak_dbfs": -1.4,
+    "rms_dbfs": -27.89,
+    "clipped_samples": 0,
+    "audio_events_synthesized": 83,
+    "audio_qa_pleasant_spectrum": true
+  }
+}

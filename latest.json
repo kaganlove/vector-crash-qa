@@ -1,44 +1,37 @@
 {
-  "schema_version": "2.6.0",
+  "schema_version": "2.7.0",
   "category": "2D_PROCEDURAL_SHORTS",
-  "sprint": "VECTOR_CRASH_PHASE_XII_BREAKOUT_BATCH",
-  "generated_at": "2026-12-19T15:58:13.274706+00:00",
-  "phase_xii_dashboard_url": "https://kaganlove.github.io/vector-crash-qa/phase_xii_dashboard.html",
-  "episode_code": "CE109",
+  "sprint": "VECTOR_CRASH_PHASE_XIII_BREAKOUT_BATCH",
+  "generated_at": "2026-12-26T20:28:45.846651+00:00",
+  "phase_xiii_dashboard_url": "https://kaganlove.github.io/vector-crash-qa/phase_xiii_dashboard.html",
+  "episode_code": "CE121",
   "batch_codes": [
-    "CE099",
-    "CE100",
-    "CE101",
-    "CE102",
-    "CE103",
-    "CE104",
-    "CE105",
-    "CE106",
-    "CE107",
-    "CE108",
-    "CE109",
-    "CE110"
+    "CE111",
+    "CE112",
+    "CE113",
+    "CE114",
+    "CE115",
+    "CE116",
+    "CE117",
+    "CE118",
+    "CE119",
+    "CE120",
+    "CE121",
+    "CE122"
   ],
-  "title": "Straight Ramp vs Steep Cycloid Curve \u2014 Which Wins? #shorts",
-  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce109.html",
-  "duration_seconds": 16.6,
+  "title": "Can One Ball Reveal the Hidden Lighthouse? #shorts",
+  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce121.html",
+  "duration_seconds": 19.7,
   "fps": 60,
   "resolution": "1080x1920",
-  "urls": {
-    "master_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE109_master_1080x1920.mp4",
-    "review_mp4": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE109_review_540x960.mp4",
-    "contact_sheet": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE109_contact_sheet.png",
-    "mobile_shorts_ui": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE109_mobile_360x640_shorts_ui.png"
-  },
   "audit_and_approval": {
     "automated_qa": {
-      "score": 100.0,
+      "mean_score_100": 99.5,
       "checks_passed": "18/18",
-      "batch_checks_passed": "216/216",
       "status": "PASSED"
     },
     "owner_decision": {
-      "status": "STAGED_AWAITING_FINAL_OWNER_REVIEW"
+      "status": "STAGED_AWAITING_AUTHORIZATION"
     }
   },
   "ready_for_check": true

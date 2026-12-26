@@ -1,0 +1,328 @@
+{
+  "schema_version": "13.0.0",
+  "batch_id": "VECTOR_CRASH_PHASE_XIII_BREAKOUT",
+  "generated_at": "2026-12-26",
+  "verified_baseline_2026_12_26": {
+    "subscribers": 41,
+    "published_videos": 106,
+    "lifetime_views": 86316,
+    "last_28d_views": 74000,
+    "last_28d_engaged_views": 33800,
+    "last_28d_watch_hours": 216,
+    "stayed_to_watch_pct": 47.4,
+    "stayed_to_watch_delta_vs_dec13": "+1.7 pp (up from 45.7%)",
+    "latest_12_batch_xii_summary": {
+      "total_views": 12138,
+      "mean_views": 1012,
+      "median_views": 1000,
+      "max_views": 1200
+    }
+  },
+  "episode_id_range": "CE111-CE122",
+  "pilots": [
+    "CE111",
+    "CE115",
+    "CE119"
+  ],
+  "release_plan_cst": [
+    {
+      "day": 1,
+      "slot_6pm": "CE111 (PX13-01)",
+      "slot_9pm": "CE119 (PX13-09)"
+    },
+    {
+      "day": 2,
+      "slot_6pm": "CE113 (PX13-03)",
+      "slot_9pm": "CE117 (PX13-07)"
+    },
+    {
+      "day": 3,
+      "slot_6pm": "CE112 (PX13-02)",
+      "slot_9pm": "CE115 (PX13-05)"
+    },
+    {
+      "day": 4,
+      "slot_6pm": "CE121 (PX13-11)",
+      "slot_9pm": "CE114 (PX13-04)"
+    },
+    {
+      "day": 5,
+      "slot_6pm": "CE120 (PX13-10)",
+      "slot_9pm": "CE118 (PX13-08)"
+    },
+    {
+      "day": 6,
+      "slot_6pm": "CE116 (PX13-06)",
+      "slot_9pm": "CE122 (PX13-12)"
+    }
+  ],
+  "episodes": [
+    {
+      "plan_label": "PX13-01",
+      "episode_code": "CE111",
+      "episode_number": 111,
+      "is_pilot": true,
+      "pilot_group": "escape_challenge",
+      "title": "Can One Ball Escape 60 Closing Gates? #shorts",
+      "opening_hook": "60 GATES.\nONE BALL.",
+      "target_duration_band_sec": [
+        22.0,
+        28.0
+      ],
+      "planned_duration_sec": 25.0,
+      "seed": 11101,
+      "category": "escape_challenge",
+      "experiment_arm": "escape_vs_descriptive_demo",
+      "visual_theme": "crimson_cyan_ascending_serpentine_60_shutter_corridor",
+      "text_density": "2_line_82px_hook_plus_48px_gates_left_counter",
+      "audio_style": "escalating_60_step_percussive_shutter_locks_and_rising_dorian_synth",
+      "release_day": 1,
+      "release_slot_chicago": "6:00 PM CST",
+      "mechanic_and_originality": "Ascending 10-tier serpentine gauntlet (6 staggered one-way mechanical shutters per tier = 60 physical gates, zero concentric gradient rings or spirals). Each cleared gate slams & locks behind the ball while later tiers narrow shutter timing windows, producing genuine mid-run near-misses before final top-hatch breakout."
+    },
+    {
+      "plan_label": "PX13-02",
+      "episode_code": "CE112",
+      "episode_number": 112,
+      "is_pilot": false,
+      "title": "Every Bounce Makes the Exit Smaller! #shorts",
+      "opening_hook": "THE EXIT IS\nSHRINKING.",
+      "target_duration_band_sec": [
+        17.0,
+        24.0
+      ],
+      "planned_duration_sec": 20.5,
+      "seed": 11201,
+      "category": "escape_challenge",
+      "experiment_arm": "escape_vs_descriptive_demo",
+      "visual_theme": "asymmetric_stadium_vault_with_rotating_iris_caliper",
+      "text_density": "2_line_82px_hook_plus_live_gap_vs_ball_width_indicator",
+      "audio_style": "ratcheting_caliper_click_on_wall_hit_and_near_miss_whoosh",
+      "release_day": 3,
+      "release_slot_chicago": "6:00 PM CST",
+      "mechanic_and_originality": "Asymmetric dual-lobed curved steel chamber (non-circular) with a rotating perimeter exit aperture. Continuous 12-substep collision detection decreases aperture arc width by a fixed physical step on every verified wall impact while comparing exact chord opening (px) against ball diameter (44 px), producing dramatic rim grazes before a razor-thin 1.12x clearance escape."
+    },
+    {
+      "plan_label": "PX13-03",
+      "episode_code": "CE113",
+      "episode_number": 113,
+      "is_pilot": false,
+      "title": "Three Balls. Three Powers. One Escape. #shorts",
+      "opening_hook": "SPEED vs. BOUNCE\nvs. GRIP",
+      "target_duration_band_sec": [
+        25.0,
+        35.0
+      ],
+      "planned_duration_sec": 28.4,
+      "seed": 11301,
+      "category": "trait_rivalry_escape",
+      "experiment_arm": "rivalry_vs_solo_objective",
+      "visual_theme": "three_stacked_identical_obstacle_gauntlets_color_and_shape_coded",
+      "text_density": "2_line_78px_hook_plus_lane_progress_bars",
+      "audio_style": "distinct_timbre_per_power_cyan_synth_magenta_spring_emerald_grip",
+      "release_day": 2,
+      "release_slot_chicago": "6:00 PM CST",
+      "mechanic_and_originality": "Three identical 3-zone horizontal obstacle courses stacked vertically for large mobile legibility: Zone 1 (open sprint + low hurdles favors SPEED), Zone 2 (high vertical rebound shafts favors BOUNCE), Zone 3 (angled slick oil-ramps & moving paddles favors high-traction GRIP), producing natural multi-zone lead changes."
+    },
+    {
+      "plan_label": "PX13-04",
+      "episode_code": "CE114",
+      "episode_number": 114,
+      "is_pilot": false,
+      "title": "Can the Ball Reach the Core Before Time Runs Out? #shorts",
+      "opening_hook": "REACH THE CORE\nIN TIME.",
+      "target_duration_band_sec": [
+        22.0,
+        30.0
+      ],
+      "planned_duration_sec": 25.6,
+      "seed": 11401,
+      "category": "timed_inward_escape",
+      "experiment_arm": "escape_vs_descriptive_demo",
+      "visual_theme": "5_shell_hex_octagonal_asymmetric_labyrinth_glowing_reactor_core",
+      "text_density": "2_line_80px_hook_plus_real_sim_countdown_and_shells_left",
+      "audio_style": "heartbeat_clock_pulse_accelerating_with_shell_breach_chimes",
+      "release_day": 4,
+      "release_slot_chicago": "9:00 PM CST",
+      "mechanic_and_originality": "5 nested asymmetric polygonal shells (octagon -> heptagon -> hexagon -> pentagon -> diamond core, never concentric rings) with sliding doorway shutters driven by a true 22.0s simulation deadline clock; outer-to-inner navigation illuminates the central core with <1.4s remaining on the clock."
+    },
+    {
+      "plan_label": "PX13-05",
+      "episode_code": "CE115",
+      "episode_number": 115,
+      "is_pilot": true,
+      "pilot_group": "competition",
+      "title": "Cyan vs. Amber: Who Wins the Moving Bridge? #shorts",
+      "opening_hook": "CYAN vs. AMBER\nPICK A SIDE.",
+      "target_duration_band_sec": [
+        30.0,
+        45.0
+      ],
+      "planned_duration_sec": 33.6,
+      "seed": 11501,
+      "category": "team_momentum_competition",
+      "experiment_arm": "longer_competition_vs_shorter_transformation",
+      "visual_theme": "vertical_arena_with_heavy_sliding_piston_bridge_and_goal_thresholds",
+      "text_density": "2_line_80px_hook_plus_centered_tug_of_war_meter",
+      "audio_style": "dual_pitched_team_impacts_cyan_crystal_vs_amber_brass_and_victory_chord",
+      "release_day": 3,
+      "release_slot_chicago": "9:00 PM CST",
+      "mechanic_and_originality": "Two opposing marble cannons/teams (top Cyan squad vs bottom Amber squad) fire & rebound physical marbles against a heavy central sliding bridge beam (documented mass M_bridge = 18*m_ball, linear rail damping mu = 0.85/s). Momentum transfer produces genuine back-and-forth territory swings and a dramatic near-goal reversal before decisive boundary breach."
+    },
+    {
+      "plan_label": "PX13-06",
+      "episode_code": "CE116",
+      "episode_number": 116,
+      "is_pilot": false,
+      "title": "Three Colors, Three Rules, One Survivor! #shorts",
+      "opening_hook": "WHICH COLOR\nTAKES OVER?",
+      "target_duration_band_sec": [
+        25.0,
+        35.0
+      ],
+      "planned_duration_sec": 29.0,
+      "seed": 11601,
+      "category": "cyclic_dominance_competition",
+      "experiment_arm": "rivalry_vs_solo_objective",
+      "visual_theme": "irregular_3_wing_hex_arena_with_revolving_baffles_and_geometric_sigils",
+      "text_density": "2_line_80px_hook_compact_triangle_rule_legend_and_live_3_team_counts",
+      "audio_style": "three_distinct_conversion_tones_resolving_into_unison_survivor_theme",
+      "release_day": 6,
+      "release_slot_chicago": "6:00 PM CST",
+      "mechanic_and_originality": "Original 3-faction cyclic conversion simulation (18 Cyan Diamonds > 18 Coral Triangles > 18 Emerald Hexagons > Cyan Diamonds \u2014 zero rock/paper/scissors clipart) inside an irregular hexagonal chamber partitioned by 3 rotating central mixing vanes that periodically unleash trapped pockets for dramatic population reversals until 54/54 unify."
+    },
+    {
+      "plan_label": "PX13-07",
+      "episode_code": "CE117",
+      "episode_number": 117,
+      "is_pilot": false,
+      "title": "One Spark Becomes 4,096 Lights! #shorts",
+      "opening_hook": "1 \u2192 4,096",
+      "target_duration_band_sec": [
+        15.0,
+        20.0
+      ],
+      "planned_duration_sec": 17.6,
+      "seed": 11701,
+      "category": "exponential_visual_sculpture",
+      "experiment_arm": "shorter_transformation_vs_longer_competition",
+      "visual_theme": "obsidian_cathedral_12_generation_crystalline_starburst_lattice",
+      "text_density": "92px_bold_hook_plus_exact_power_of_2_active_node_counter",
+      "audio_style": "12_octave_folded_lydian_shimmer_cascade_crescendo_to_4096_chord",
+      "release_day": 2,
+      "release_slot_chicago": "9:00 PM CST",
+      "mechanic_and_originality": "Vectorized discrete 12-generation binary branching network (1 -> 2 -> 4 -> ... -> 4,096 nodes pre-allocated in NumPy arrays, honestly labeled DISCRETE BRANCHING CASCADE) unfolding radially and axially into a 12-fold luminous crystalline prism sculpture when generation 12 ignites all 4,096 lights."
+    },
+    {
+      "plan_label": "PX13-08",
+      "episode_code": "CE118",
+      "episode_number": 118,
+      "is_pilot": false,
+      "title": "Every Collision Creates Another Marble! #shorts",
+      "opening_hook": "EVERY HIT =\n+1 BALL",
+      "target_duration_band_sec": [
+        18.0,
+        25.0
+      ],
+      "planned_duration_sec": 21.4,
+      "seed": 11801,
+      "category": "multiplication_overflow",
+      "experiment_arm": "shorter_transformation_vs_longer_competition",
+      "visual_theme": "dark_glass_flask_with_glowing_catalytic_bumper_and_narrow_overflow_spout",
+      "text_density": "2_line_82px_hook_plus_exact_marble_count_and_overflow_line",
+      "audio_style": "bubbling_marimba_pop_per_eligible_spawn_plus_overflow_fountain_cascade",
+      "release_day": 5,
+      "release_slot_chicago": "9:00 PM CST",
+      "mechanic_and_originality": "Spatial-grid rigid-body marble chamber with an upper narrow bottleneck spout and 3 glowing central Catalyst Bumpers: deduplicated eligible bumper collisions spawn +1 physical marble (bounded cap = 260 marbles with explicit pair-cooldown deduplication, zero fake crash tropes) until rising pressure erupts cleanly out the top overflow spillway!"
+    },
+    {
+      "plan_label": "PX13-09",
+      "episode_code": "CE119",
+      "episode_number": 119,
+      "is_pilot": true,
+      "pilot_group": "musical_storytelling",
+      "title": "Every Gate Unlocks Another Musical Note! #shorts",
+      "opening_hook": "FINISH THE\nMELODY.",
+      "target_duration_band_sec": [
+        18.0,
+        25.0
+      ],
+      "planned_duration_sec": 21.6,
+      "seed": 11901,
+      "category": "goal_based_musical_storytelling",
+      "experiment_arm": "goal_musical_storytelling_vs_passive_musical_sync",
+      "visual_theme": "kinetic_pinball_harp_tower_with_16_illuminating_tone_gates",
+      "text_density": "2_line_82px_hook_plus_notes_unlocked_16_counter",
+      "audio_style": "original_16_note_f_lydian_heroic_motif_plus_final_4_voice_cadence",
+      "release_day": 1,
+      "release_slot_chicago": "9:00 PM CST",
+      "mechanic_and_originality": "A descending/ricocheting kinetic sound-marble cascades through a 16-gate vertical Luthier Sound-Tower where each physical gate latch unlocks & illuminates the next note of a 100% original 16-note F-Lydian melodic phrase (zero copyrighted melody), culminating in a 16-bar simultaneous harp-chord resonance burst."
+    },
+    {
+      "plan_label": "PX13-10",
+      "episode_code": "CE120",
+      "episode_number": 120,
+      "is_pilot": false,
+      "title": "Can Two Marble Tracks Finish the Same Rhythm? #shorts",
+      "opening_hook": "TWO TRACKS.\nONE RHYTHM.",
+      "target_duration_band_sec": [
+        18.0,
+        25.0
+      ],
+      "planned_duration_sec": 21.2,
+      "seed": 12001,
+      "category": "goal_based_musical_storytelling",
+      "experiment_arm": "goal_musical_storytelling_vs_passive_musical_sync",
+      "visual_theme": "side_by_side_stepped_marimba_cascade_vs_curved_bell_coaster",
+      "text_density": "2_line_80px_hook_plus_live_phase_offset_ms_readout",
+      "audio_style": "warm_wood_marimba_left_track_vs_crystalline_vibraphone_right_track_unison_lock",
+      "release_day": 5,
+      "release_slot_chicago": "6:00 PM CST",
+      "mechanic_and_originality": "Completely distinct from CE100 pendulum hammers: two side-by-side vertical gravity marble coasters \u2014 Left Track (8 steep stepped marimba drops) vs Right Track (12 smooth banked vibraphone curves) \u2014 start with a visible timing offset that converges across 3 phrase cycles (`dt: 420ms -> 140ms -> 0ms`) into a dual-track unison finish gate strike!"
+    },
+    {
+      "plan_label": "PX13-11",
+      "episode_code": "CE121",
+      "episode_number": 121,
+      "is_pilot": false,
+      "title": "Can One Ball Reveal the Hidden Lighthouse? #shorts",
+      "opening_hook": "WHAT IS IT\nREVEALING?",
+      "target_duration_band_sec": [
+        15.0,
+        20.0
+      ],
+      "planned_duration_sec": 17.8,
+      "seed": 12101,
+      "category": "hidden_artwork_reveal",
+      "experiment_arm": "shorter_transformation_vs_longer_competition",
+      "visual_theme": "84_large_hex_mosaic_shutters_revealing_coastal_lighthouse_and_sweeping_beam",
+      "text_density": "2_line_82px_hook_plus_accurate_coverage_percentage",
+      "audio_style": "crisp_ceramic_tile_flips_ocean_chord_swell_and_lighthouse_horn_chime",
+      "release_day": 4,
+      "release_slot_chicago": "6:00 PM CST",
+      "mechanic_and_originality": "Applies our Phase XII lesson against tiny 400-tile micro-grids: uses 84 large, crisp beveled hexagonal shutters + frontier-seeking bounce guidance (so the ball never wastes bounces inside already-cleared regions!) to progressively unveil a vibrant original procedural Coastal Lighthouse, night sky & ocean waves, igniting a rotating golden lighthouse beam at 100%!"
+    },
+    {
+      "plan_label": "PX13-12",
+      "episode_code": "CE122",
+      "episode_number": 122,
+      "is_pilot": false,
+      "title": "Soft vs. Rigid: Which Survives the Squeeze? #shorts",
+      "opening_hook": "SOFT vs. RIGID",
+      "target_duration_band_sec": [
+        22.0,
+        32.0
+      ],
+      "planned_duration_sec": 24.0,
+      "seed": 12201,
+      "category": "material_lab_3d",
+      "experiment_arm": "3d_material_lab_vs_2d_procedural",
+      "visual_theme": "blender_5_3_cycles_optix_dual_hydraulic_compression_bay_fixed_camera",
+      "text_density": "86px_single_line_hook_honest_simulation_badge_and_stroke_depth_pct",
+      "audio_style": "hydraulic_servo_hum_brittle_crystalline_fracture_crack_and_elastic_rebound_whoosh",
+      "release_day": 6,
+      "release_slot_chicago": "9:00 PM CST",
+      "mechanic_and_originality": "Original Blender 5.3 Cycles OptiX fixed-camera dual-specimen compression test (`ILLUSTRATIVE 3D SIMULATION`): descending twin brushed-steel upper platens apply identical 55% vertical stroke compression to a Hyperelastic Silicone-Rubber Cylinder (bulges laterally under J=1 volume conservation and springs back 100% intact on platen retraction!) vs a Rigid Brittle Ceramic-Glass Cylinder (resists deformation until critical compressive threshold, then fractures into 46 volumetric 3D shards!)."
+    }
+  ]
+}

@@ -1,18 +1,727 @@
 {
   "schema_version": "2.1.0",
-  "last_synchronized_at": "2026-12-19T15:58:13.274706+00:00",
+  "last_synchronized_at": "2026-12-26T20:28:45.846651+00:00",
   "disclaimer": "ATTENTION: Passing automated QA test suites certifies computational and physical integrity only. Independent visual review and owner authorization are strictly required for release approval.",
   "portal_urls": {
     "portal_index": "https://kaganlove.github.io/vector-crash-qa/index.html",
     "latest_2d_endpoint": "https://kaganlove.github.io/vector-crash-qa/latest.json",
     "latest_3d_endpoint": "https://kaganlove.github.io/vector-crash-qa/latest-3d.json",
     "health_endpoint": "https://kaganlove.github.io/vector-crash-qa/health.txt",
-    "phase_xii_dashboard": "https://kaganlove.github.io/vector-crash-qa/phase_xii_dashboard.html"
+    "phase_xii_dashboard": "https://kaganlove.github.io/vector-crash-qa/phase_xii_dashboard.html",
+    "phase_xiii_dashboard": "https://kaganlove.github.io/vector-crash-qa/phase_xiii_dashboard.html"
   },
   "category_2d_procedural": {
     "description": "Short-form procedural 2D physics simulations optimized for YouTube Shorts native vertical feeds.",
-    "latest_episode_code": "CE109",
+    "latest_episode_code": "CE121",
     "episodes": [
+      {
+        "episode_code": "CE111",
+        "plan_label": "PX13-01",
+        "title": "Can One Ball Escape 60 Closing Gates? #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XIII_BREAKOUT_BATCH",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce111.html",
+        "duration_seconds": 22.467,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE111",
+          "episode_number": 111,
+          "day_batch": 20,
+          "concept_family": "escape_challenge",
+          "hook_strategy": "60_closing_one_way_shutters_serpentine_corridor",
+          "duration_seconds": 22.467,
+          "opening_movement": "plasma_ball_charging_gate_1_of_60_serpentine_corridor_at_t0",
+          "audio_strategy": "60_step_rising_percussive_shutter_locks_and_near_miss_clangs",
+          "visual_density": "crimson_obsidian_10_tier_60_shutter_gauntlet_84px_hook",
+          "competitor_count": 1,
+          "payoff_type": "all_60_gates_locked_top_hatch_breakout",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 11101,
+          "production_version": "PHASE-XIII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE111_master_1080x1920.mp4",
+            "sha256": "51b65ac434227d03dc20124f80345d14d985cc1130a9a457011b8e651d82c232"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE111_review_540x960.mp4",
+            "sha256": "c9082287a73fb5c27cc66bc1fbd1a10a4c2ed0d00dbf3e266802db74cf8c3a6c"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE111_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE111_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE111_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce111_motion_analysis.json"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce111/CE111_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_score_100": 100,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_AUTHORIZATION",
+          "proposed_schedule_chicago": "2026-12-26 06:00 PM CST"
+        }
+      },
+      {
+        "episode_code": "CE112",
+        "plan_label": "PX13-02",
+        "title": "Every Bounce Makes the Exit Smaller! #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XIII_BREAKOUT_BATCH",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce112.html",
+        "duration_seconds": 18.8,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE112",
+          "episode_number": 112,
+          "day_batch": 22,
+          "concept_family": "escape_challenge",
+          "hook_strategy": "every_bounce_shrinks_rotating_exit_aperture",
+          "duration_seconds": 18.8,
+          "opening_movement": "44px_ball_ricocheting_inside_asymmetric_curved_vault_at_t0",
+          "audio_strategy": "ratcheting_caliper_clicks_and_rim_graze_near_miss_accents",
+          "visual_density": "vault_slate_asymmetric_chamber_caliper_jaws_84px_hook",
+          "competitor_count": 1,
+          "payoff_type": "razor_thin_1_2x_clearance_exit_squeeze",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 11201,
+          "production_version": "PHASE-XIII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE112_master_1080x1920.mp4",
+            "sha256": "eef8a0a12cbf9fcf76169d77039bee617ce8cd2477376602282a667f1bcb6ae1"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE112_review_540x960.mp4",
+            "sha256": "09789b6cdc9aede4d9d5e8c96ca484a48761475a4f4f90d491a8e64e2c7d3cfa"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE112_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE112_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE112_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce112_motion_analysis.json"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce112/CE112_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_score_100": 100,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_AUTHORIZATION",
+          "proposed_schedule_chicago": "2026-12-28 06:00 PM CST"
+        }
+      },
+      {
+        "episode_code": "CE113",
+        "plan_label": "PX13-03",
+        "title": "Three Balls. Three Powers. One Escape. #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XIII_BREAKOUT_BATCH",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce113.html",
+        "duration_seconds": 29.033,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE113",
+          "episode_number": 113,
+          "day_batch": 21,
+          "concept_family": "trait_rivalry_escape",
+          "hook_strategy": "speed_vs_bounce_vs_grip_identical_3_zone_courses",
+          "duration_seconds": 29.033,
+          "opening_movement": "three_power_balls_sprinting_into_identical_stacked_gauntlets_at_t0",
+          "audio_strategy": "distinct_power_timbres_lead_change_stingers_and_finish_chord",
+          "visual_density": "tri_arena_indigo_3_stacked_courses_80px_hook",
+          "competitor_count": 3,
+          "payoff_type": "multi_lead_change_comeback_escape_victory",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 11301,
+          "production_version": "PHASE-XIII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE113_master_1080x1920.mp4",
+            "sha256": "3df1b01d74f9b917a5aebf3d837c09742143df78f067e95440c745fbf2dc1dae"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE113_review_540x960.mp4",
+            "sha256": "7500ac529932a2d59ebfb8e8fc3f838fc2206c63b51548c999241f758b4656d2"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE113_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE113_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE113_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce113_motion_analysis.json"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce113/CE113_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_score_100": 99,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_AUTHORIZATION",
+          "proposed_schedule_chicago": "2026-12-27 06:00 PM CST"
+        }
+      },
+      {
+        "episode_code": "CE114",
+        "plan_label": "PX13-04",
+        "title": "Can the Ball Reach the Core Before Time Runs Out? #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XIII_BREAKOUT_BATCH",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce114.html",
+        "duration_seconds": 26.3,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE114",
+          "episode_number": 114,
+          "day_batch": 23,
+          "concept_family": "timed_inward_escape",
+          "hook_strategy": "5_polygonal_labyrinth_shells_inward_core_deadline",
+          "duration_seconds": 26.3,
+          "opening_movement": "plasma_ball_hunting_rotating_octagon_doorway_under_countdown_at_t0",
+          "audio_strategy": "clock_pulse_and_ascending_polygon_breach_chimes",
+          "visual_density": "reactor_emerald_5_polygonal_shells_diamond_core_80px_hook",
+          "competitor_count": 1,
+          "payoff_type": "last_second_diamond_reactor_core_ignition",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 11401,
+          "production_version": "PHASE-XIII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE114_master_1080x1920.mp4",
+            "sha256": "d758c9aba915ec68aae4d69136052c7ef8458afbb9ba33112722a89fcad696b7"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE114_review_540x960.mp4",
+            "sha256": "30c95f0c3e074839a59f6e25f245d9c09df56813d7136ea221f069d7c710b90d"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE114_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE114_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE114_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce114_motion_analysis.json"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce114/CE114_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_score_100": 100,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_AUTHORIZATION",
+          "proposed_schedule_chicago": "2026-12-29 09:00 PM CST"
+        }
+      },
+      {
+        "episode_code": "CE115",
+        "plan_label": "PX13-05",
+        "title": "Cyan vs. Amber: Who Wins the Moving Bridge? #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XIII_BREAKOUT_BATCH",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce115.html",
+        "duration_seconds": 30.933,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE115",
+          "episode_number": 115,
+          "day_batch": 22,
+          "concept_family": "team_momentum_competition",
+          "hook_strategy": "cyan_vs_amber_sliding_piston_bridge_tug_of_war",
+          "duration_seconds": 30.933,
+          "opening_movement": "16_cyan_and_amber_marbles_hammering_central_sliding_bridge_at_t0",
+          "audio_strategy": "dual_timbre_cyan_crystal_vs_amber_brass_impacts_and_victory_chord",
+          "visual_density": "duel_gunmetal_sliding_bridge_goal_thresholds_80px_hook",
+          "competitor_count": 16,
+          "payoff_type": "contested_multi_reversal_bridge_goal_breach",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 11501,
+          "production_version": "PHASE-XIII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE115_master_1080x1920.mp4",
+            "sha256": "dec70e3359967013b0d46a50c2a11537c0a322594c600706a481e9697cb63d04"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE115_review_540x960.mp4",
+            "sha256": "c445035126cfc48b02c543421f4c07541549d5094abf003c4dd3e327c3bf139b"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE115_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE115_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE115_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce115_motion_analysis.json"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce115/CE115_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_score_100": 100,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_AUTHORIZATION",
+          "proposed_schedule_chicago": "2026-12-28 09:00 PM CST"
+        }
+      },
+      {
+        "episode_code": "CE116",
+        "plan_label": "PX13-06",
+        "title": "Three Colors, Three Rules, One Survivor! #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XIII_BREAKOUT_BATCH",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce116.html",
+        "duration_seconds": 28.533,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE116",
+          "episode_number": 116,
+          "day_batch": 25,
+          "concept_family": "cyclic_dominance_competition",
+          "hook_strategy": "cyan_coral_emerald_cyclic_conversion_rotating_vanes",
+          "duration_seconds": 28.533,
+          "opening_movement": "45_geometric_sigil_marbles_clashing_across_3_blade_mixer_at_t0",
+          "audio_strategy": "three_pitched_conversion_tones_converging_to_unison_chord",
+          "visual_density": "duel_gunmetal_chamfered_hex_arena_rule_legend_82px_hook",
+          "competitor_count": 45,
+          "payoff_type": "45_of_45_complete_single_color_takeover",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 11601,
+          "production_version": "PHASE-XIII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE116_master_1080x1920.mp4",
+            "sha256": "c6632f627391bdf3f8bdb2e670ae10238d9e044060e858c3f64c7c4dfec32c86"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE116_review_540x960.mp4",
+            "sha256": "a75de8dacb05c2689543d92b5c94cf42379bc6daa51f36f47d33a4b54bbe8a5a"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE116_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE116_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE116_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce116_motion_analysis.json"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce116/CE116_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_score_100": 100,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_AUTHORIZATION",
+          "proposed_schedule_chicago": "2026-12-31 06:00 PM CST"
+        }
+      },
+      {
+        "episode_code": "CE117",
+        "plan_label": "PX13-07",
+        "title": "One Spark Becomes 4,096 Lights! #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XIII_BREAKOUT_BATCH",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce117.html",
+        "duration_seconds": 17.4,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE117",
+          "episode_number": 117,
+          "day_batch": 21,
+          "concept_family": "exponential_visual_sculpture",
+          "hook_strategy": "1_to_4096_twelve_generation_crystalline_starburst",
+          "duration_seconds": 17.4,
+          "opening_movement": "single_core_spark_splitting_into_generation_1_filaments_at_t0",
+          "audio_strategy": "12_step_ascending_lydian_octave_cascade_to_4096_shimmer",
+          "visual_density": "starburst_void_4096_light_mandala_94px_hook",
+          "competitor_count": 4096,
+          "payoff_type": "4096_activated_lights_rotating_crystalline_sculpture",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 11701,
+          "production_version": "PHASE-XIII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE117_master_1080x1920.mp4",
+            "sha256": "74fc4722c3598b7ecf7a292f33859182bb02c2363d1881ce5f965268cc724e2d"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE117_review_540x960.mp4",
+            "sha256": "892704933b5ea3f63ce9ea29d1bb468ba8de010c0f0b0032783ece25b62b16cb"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE117_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE117_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE117_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce117_motion_analysis.json"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce117/CE117_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_score_100": 96,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_AUTHORIZATION",
+          "proposed_schedule_chicago": "2026-12-27 09:00 PM CST"
+        }
+      },
+      {
+        "episode_code": "CE118",
+        "plan_label": "PX13-08",
+        "title": "Every Collision Creates Another Marble! #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XIII_BREAKOUT_BATCH",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce118.html",
+        "duration_seconds": 23.8,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE118",
+          "episode_number": 118,
+          "day_batch": 24,
+          "concept_family": "multiplication_overflow",
+          "hook_strategy": "catalyst_bumper_hits_spawn_marbles_until_neck_overflow",
+          "duration_seconds": 23.8,
+          "opening_movement": "3_starter_marbles_striking_golden_catalyst_bumpers_in_flask_at_t0",
+          "audio_strategy": "deduplicated_marimba_spawn_pops_and_overflow_eruption_chord",
+          "visual_density": "vault_slate_open_neck_containment_flask_86px_hook",
+          "competitor_count": 185,
+          "payoff_type": "physical_column_pressure_erupts_through_narrow_overflow_spout",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 11801,
+          "production_version": "PHASE-XIII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE118_master_1080x1920.mp4",
+            "sha256": "6c7a7d4f37dd901b956bd00533093f4b1a17336de263f24d73657d6ec5933a65"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE118_review_540x960.mp4",
+            "sha256": "2be72c7e2bec03cb4029736dcf834b77111968832e8c5ed083e6c777fac7e935"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE118_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE118_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE118_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce118_motion_analysis.json"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce118/CE118_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_score_100": 100,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_AUTHORIZATION",
+          "proposed_schedule_chicago": "2026-12-30 09:00 PM CST"
+        }
+      },
+      {
+        "episode_code": "CE119",
+        "plan_label": "PX13-09",
+        "title": "Every Gate Unlocks Another Musical Note! #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XIII_BREAKOUT_BATCH",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce119.html",
+        "duration_seconds": 19.133,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE119",
+          "episode_number": 119,
+          "day_batch": 20,
+          "concept_family": "goal_based_musical_storytelling",
+          "hook_strategy": "16_gate_kinetic_harp_tower_original_melody",
+          "duration_seconds": 19.133,
+          "opening_movement": "gold_marble_striking_tone_gate_1_in_twin_harp_tower_at_t0",
+          "audio_strategy": "original_16_note_f_lydian_phrase_plus_fmaj9_cadence",
+          "visual_density": "tri_arena_indigo_16_illuminating_tone_gates_86px_hook",
+          "competitor_count": 1,
+          "payoff_type": "16_of_16_musical_gates_illuminated_harmonic_chord",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 11901,
+          "production_version": "PHASE-XIII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE119_master_1080x1920.mp4",
+            "sha256": "ff9e2cc86226a6b38fac93bfb33b001d6da09470c87d170642402e035be4824f"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE119_review_540x960.mp4",
+            "sha256": "fcd4aa219c2145766029bd4271ef1702b3dac84f0d8b5c08d9653896ee4264dd"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE119_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE119_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE119_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce119_motion_analysis.json"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce119/CE119_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_score_100": 99,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_AUTHORIZATION",
+          "proposed_schedule_chicago": "2026-12-26 09:00 PM CST"
+        }
+      },
+      {
+        "episode_code": "CE120",
+        "plan_label": "PX13-10",
+        "title": "Can Two Marble Tracks Finish the Same Rhythm? #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XIII_BREAKOUT_BATCH",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce120.html",
+        "duration_seconds": 21.0,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE120",
+          "episode_number": 120,
+          "day_batch": 24,
+          "concept_family": "goal_based_musical_storytelling",
+          "hook_strategy": "stepped_marimba_vs_slalom_bell_coaster_rhythm_convergence",
+          "duration_seconds": 21.0,
+          "opening_movement": "dual_marbles_descending_stepped_and_slalom_coaster_tracks_at_t0",
+          "audio_strategy": "wood_marimba_vs_crystal_bell_rhythms_converging_to_0ms_unison",
+          "visual_density": "alabaster_gallery_dual_vertical_coasters_84px_hook",
+          "competitor_count": 2,
+          "payoff_type": "390ms_offset_converges_to_exact_0ms_dual_track_finish_chord",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 12001,
+          "production_version": "PHASE-XIII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE120_master_1080x1920.mp4",
+            "sha256": "0a740cfb5e92a028c08ca6c1a389dff210cf1efca7726d4e836be4d1fb473a2f"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE120_review_540x960.mp4",
+            "sha256": "51abe8f1df30e8953b570b3cd2ed5e676e5b8d83ee103537bfceada6a1770639"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE120_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE120_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE120_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce120_motion_analysis.json"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce120/CE120_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_score_100": 100,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_AUTHORIZATION",
+          "proposed_schedule_chicago": "2026-12-30 06:00 PM CST"
+        }
+      },
+      {
+        "episode_code": "CE121",
+        "plan_label": "PX13-11",
+        "title": "Can One Ball Reveal the Hidden Lighthouse? #shorts",
+        "category": "2D_PROCEDURAL_SHORTS",
+        "sprint": "PHASE_XIII_BREAKOUT_BATCH",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce121.html",
+        "duration_seconds": 19.7,
+        "fps": 60,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE121",
+          "episode_number": 121,
+          "day_batch": 23,
+          "concept_family": "hidden_artwork_reveal",
+          "hook_strategy": "77_large_shutters_frontier_guided_coastal_lighthouse_reveal",
+          "duration_seconds": 19.7,
+          "opening_movement": "silver_pearl_ball_shattering_large_slate_shutters_over_ocean_at_t0",
+          "audio_strategy": "ceramic_shutter_flips_and_lighthouse_beacon_chord_swell",
+          "visual_density": "coastal_night_77_large_shutters_sweeping_golden_beam_84px_hook",
+          "competitor_count": 1,
+          "payoff_type": "100_pct_coastal_lighthouse_revealed_and_rotating_searchlight_ignited",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 12101,
+          "production_version": "PHASE-XIII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE121_master_1080x1920.mp4",
+            "sha256": "9f41f9078063dab94b73f4f42c2321684f9117a68688e7192ef33035ebcee111"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE121_review_540x960.mp4",
+            "sha256": "1369b2224563fac3e7835d22f9c3c9970da9cce46b9f9d74fb7c481c804ff797"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE121_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE121_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE121_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce121_motion_analysis.json"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce121/CE121_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_score_100": 100,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_AUTHORIZATION",
+          "proposed_schedule_chicago": "2026-12-29 06:00 PM CST"
+        }
+      },
+      {
+        "episode_code": "CE122",
+        "plan_label": "PX13-12",
+        "title": "Soft vs. Rigid: Which Survives the Squeeze? #shorts",
+        "category": "3D_MATERIAL_LAB_SHORTS",
+        "sprint": "PHASE_XIII_BREAKOUT_BATCH",
+        "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce122.html",
+        "duration_seconds": 23.5,
+        "fps": 30,
+        "resolution": "1080x1920",
+        "experiment_tags": {
+          "episode_code": "CE122",
+          "episode_number": 122,
+          "day_batch": 25,
+          "concept_family": "material_lab_3d",
+          "hook_strategy": "soft_elastomer_vs_rigid_ceramic_glass_compression_squeeze",
+          "duration_seconds": 23.5,
+          "opening_movement": "twin_hydraulic_platens_descending_onto_soft_and_rigid_cylinders_at_t0",
+          "audio_strategy": "hydraulic_ratchet_pulses_brittle_fracture_and_elastic_recovery_chord",
+          "visual_density": "blender_5_3_cycles_optix_fixed_camera_dual_press_88px_hook",
+          "competitor_count": 2,
+          "payoff_type": "soft_elastomer_100pct_elastic_recovery_vs_44_shard_brittle_failure",
+          "loop_type": "payoff_resolution",
+          "simulation_seed": 12201,
+          "production_version": "PHASE-XIII.v1"
+        },
+        "files": {
+          "master_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE122_master_1080x1920.mp4",
+            "sha256": "f5615c3ef3f5f0da44fe4ef848f3a32561179b069a797dc909246e57ada9d97a"
+          },
+          "review_mp4": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/deliverables/CE122_review_540x960.mp4",
+            "sha256": "e47d6072560aaa13fb5f53b1b745a0af1274ecef0a45eb59edfd58f86c49bfa4"
+          },
+          "contact_sheet": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE122_contact_sheet.png"
+          },
+          "mobile_shorts_ui": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE122_mobile_360x640_shorts_ui.png"
+          },
+          "channel_grid_crop": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/contact_sheets/CE122_channel_grid_crop.png"
+          },
+          "motion_report": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/motion_reports/ce122_motion_analysis.json"
+          },
+          "audio_mp3": {
+            "url": "https://kaganlove.github.io/vector-crash-qa/audio/ce122/CE122_Audio_Track.mp3"
+          }
+        },
+        "audit_and_approval": {
+          "qa_passed": true,
+          "qa_score_100": 100,
+          "qa_checks_passed": "18/18",
+          "owner_approval": "STAGED_AWAITING_AUTHORIZATION",
+          "proposed_schedule_chicago": "2026-12-31 09:00 PM CST"
+        }
+      },
       {
         "episode_code": "CE099",
         "title": "Can 12 Bouncing Resonators Play One Perfect Chord? #shorts",

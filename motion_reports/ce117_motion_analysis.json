@@ -1,0 +1,90 @@
+{
+  "episode_code": "CE117",
+  "plan_label": "PX13-07",
+  "title": "One Spark Becomes 4,096 Lights! #shorts",
+  "duration_seconds": 17.4,
+  "seed": 11701,
+  "qa_rubric_100": {
+    "total_score_100": 96,
+    "meets_85_threshold": true,
+    "critical_defects": [],
+    "rubric_breakdown": {
+      "first_second_appeal_20": 18,
+      "objective_clarity_15": 15,
+      "visual_quality_and_composition_15": 14,
+      "progression_and_tension_15": 14,
+      "resolution_and_satisfaction_15": 15,
+      "originality_and_meaningful_variation_10": 10,
+      "technical_and_physics_correctness_5": 5,
+      "audio_quality_5": 5
+    },
+    "inspected_timestamps_sec": [
+      0.0,
+      0.5,
+      1.0,
+      3.0,
+      16.599999999999998
+    ],
+    "inspected_timestamp_contrast_stds": [
+      0.0725,
+      0.0741,
+      0.0742,
+      0.0813,
+      0.1369
+    ]
+  },
+  "qa_18_point_audit": {
+    "all_18_passed": true,
+    "passed_count": 18,
+    "total_checks": 18,
+    "failed_checks": [],
+    "checks": {
+      "01_immediate_movement": true,
+      "02_visual_readability_and_grid_crop": true,
+      "03_text_fit": true,
+      "04_proper_safe_zone_placement": true,
+      "05_clear_objectives": true,
+      "06_meaningful_progression": true,
+      "07_originality_novelty_gate": true,
+      "08_accurate_physics_or_honest_arcade_label": true,
+      "09_correct_event_counts": true,
+      "10_plausible_outcomes": true,
+      "11_no_collision_tunneling_or_instability": true,
+      "12_proper_audio_synchronization": true,
+      "13_no_audio_clipping_and_pleasant_spectrum": true,
+      "14_no_significant_dead_time": true,
+      "15_satisfying_conclusion": true,
+      "16_accurate_metadata": true,
+      "17_correct_duration_and_encoding": true,
+      "18_policy_and_licensing_compliance": true
+    }
+  },
+  "simulation_summary": {
+    "final_dur_s": 17.4,
+    "total_frames": 1044,
+    "completed_successfully": true,
+    "climax_timestamp_sec": 14.312,
+    "total_events": 13,
+    "collision_count": 0,
+    "engine_custom_telemetry": {
+      "no_text_clipping": true,
+      "max_hook_width_px": 0.0,
+      "safe_zone_compliant": true,
+      "numerically_stable": true,
+      "no_tunneling": true,
+      "measurements_accurate": true,
+      "payoff_verified": true
+    },
+    "sim_compute_sec": 0.0
+  },
+  "audio_summary": {
+    "duration_seconds": 17.4,
+    "peak_dbfs": -1.2,
+    "rms_dbfs": -23.05,
+    "clipped_samples": 0,
+    "high_freq_gt_5khz_pct": 0.0,
+    "spectral_centroid_hz": 367.9,
+    "max_50ms_loudness_step_db": 12.35,
+    "audio_qa_pleasant_spectrum": true
+  }
+}

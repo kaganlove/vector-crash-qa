@@ -1,0 +1,1001 @@
+{
+  "schema_version": "13.0.0",
+  "generated_at_utc": "2026-12-26T20:28:45.846651+00:00",
+  "batch_id": "PHASE_XIII_BREAKOUT",
+  "all_12_ready": true,
+  "critical_defects_count": 0,
+  "mean_qa_score_100": 99.5,
+  "min_qa_score_100": 96,
+  "max_qa_score_100": 100,
+  "pilots_validated_stage_b": [
+    "CE111",
+    "CE115",
+    "CE119"
+  ],
+  "episodes": {
+    "CE111": {
+      "plan_label": "PX13-01",
+      "title": "Can One Ball Escape 60 Closing Gates? #shorts",
+      "duration_seconds": 22.467,
+      "seed": 11101,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "first_second_appeal_20": 20,
+          "objective_clarity_15": 15,
+          "visual_quality_and_composition_15": 15,
+          "progression_and_tension_15": 15,
+          "resolution_and_satisfaction_15": 15,
+          "originality_and_meaningful_variation_10": 10,
+          "technical_and_physics_correctness_5": 5,
+          "audio_quality_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          3.0,
+          21.669999999999998
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1124,
+          0.1225,
+          0.1228,
+          0.1237,
+          0.1411
+        ]
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 22.467,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -19.5,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 364.4,
+        "max_50ms_loudness_step_db": 31.38,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.0764,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 30436,
+        "min_inter_sample_motion_diff": 0.00273,
+        "channel_grid_contrast_std": 0.1188,
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE111_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE111_channel_grid_crop.png"
+      },
+      "identified_limitations": "Stylized 2D deterministic physical model; public Shorts feed performance remains subject to viewer selection at live publication.",
+      "proposed_slot_chicago": "2026-12-26 06:00 PM CST"
+    },
+    "CE112": {
+      "plan_label": "PX13-02",
+      "title": "Every Bounce Makes the Exit Smaller! #shorts",
+      "duration_seconds": 18.8,
+      "seed": 11201,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "first_second_appeal_20": 20,
+          "objective_clarity_15": 15,
+          "visual_quality_and_composition_15": 15,
+          "progression_and_tension_15": 15,
+          "resolution_and_satisfaction_15": 15,
+          "originality_and_meaningful_variation_10": 10,
+          "technical_and_physics_correctness_5": 5,
+          "audio_quality_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          3.0,
+          18.0
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1317,
+          0.1316,
+          0.1316,
+          0.1318,
+          0.1434
+        ]
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 18.8,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -24.5,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 245.5,
+        "max_50ms_loudness_step_db": 23.65,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.0774,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 5460,
+        "min_inter_sample_motion_diff": 0.00297,
+        "channel_grid_contrast_std": 0.1188,
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE112_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE112_channel_grid_crop.png"
+      },
+      "identified_limitations": "Stylized 2D deterministic physical model; public Shorts feed performance remains subject to viewer selection at live publication.",
+      "proposed_slot_chicago": "2026-12-28 06:00 PM CST"
+    },
+    "CE113": {
+      "plan_label": "PX13-03",
+      "title": "Three Balls. Three Powers. One Escape. #shorts",
+      "duration_seconds": 29.033,
+      "seed": 11301,
+      "qa_rubric_100": {
+        "total_score_100": 99,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "first_second_appeal_20": 20,
+          "objective_clarity_15": 15,
+          "visual_quality_and_composition_15": 15,
+          "progression_and_tension_15": 14,
+          "resolution_and_satisfaction_15": 15,
+          "originality_and_meaningful_variation_10": 10,
+          "technical_and_physics_correctness_5": 5,
+          "audio_quality_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          3.0,
+          28.23
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1321,
+          0.1322,
+          0.1325,
+          0.1333,
+          0.1464
+        ]
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 29.033,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -27.07,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 228.1,
+        "max_50ms_loudness_step_db": 19.54,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.0848,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 4673,
+        "min_inter_sample_motion_diff": 0.00173,
+        "channel_grid_contrast_std": 0.1205,
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE113_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE113_channel_grid_crop.png"
+      },
+      "identified_limitations": "Stylized 2D deterministic physical model; public Shorts feed performance remains subject to viewer selection at live publication.",
+      "proposed_slot_chicago": "2026-12-27 06:00 PM CST"
+    },
+    "CE114": {
+      "plan_label": "PX13-04",
+      "title": "Can the Ball Reach the Core Before Time Runs Out? #shorts",
+      "duration_seconds": 26.3,
+      "seed": 11401,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "first_second_appeal_20": 20,
+          "objective_clarity_15": 15,
+          "visual_quality_and_composition_15": 15,
+          "progression_and_tension_15": 15,
+          "resolution_and_satisfaction_15": 15,
+          "originality_and_meaningful_variation_10": 10,
+          "technical_and_physics_correctness_5": 5,
+          "audio_quality_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          3.0,
+          25.5
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.143,
+          0.143,
+          0.1432,
+          0.1434,
+          0.116
+        ]
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 26.3,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -26.02,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.001,
+        "spectral_centroid_hz": 450.2,
+        "max_50ms_loudness_step_db": 23.21,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.0775,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 39018,
+        "min_inter_sample_motion_diff": 0.00654,
+        "channel_grid_contrast_std": 0.112,
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE114_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE114_channel_grid_crop.png"
+      },
+      "identified_limitations": "Stylized 2D deterministic physical model; public Shorts feed performance remains subject to viewer selection at live publication.",
+      "proposed_slot_chicago": "2026-12-29 09:00 PM CST"
+    },
+    "CE115": {
+      "plan_label": "PX13-05",
+      "title": "Cyan vs. Amber: Who Wins the Moving Bridge? #shorts",
+      "duration_seconds": 30.933,
+      "seed": 11501,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "first_second_appeal_20": 20,
+          "objective_clarity_15": 15,
+          "visual_quality_and_composition_15": 15,
+          "progression_and_tension_15": 15,
+          "resolution_and_satisfaction_15": 15,
+          "originality_and_meaningful_variation_10": 10,
+          "technical_and_physics_correctness_5": 5,
+          "audio_quality_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          3.0,
+          30.13
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1546,
+          0.1595,
+          0.1567,
+          0.1554,
+          0.1708
+        ]
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 30.933,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -21.61,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 468.4,
+        "max_50ms_loudness_step_db": 23.49,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.1032,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 32587,
+        "min_inter_sample_motion_diff": 0.01364,
+        "channel_grid_contrast_std": 0.1493,
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE115_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE115_channel_grid_crop.png"
+      },
+      "identified_limitations": "Stylized 2D deterministic physical model; public Shorts feed performance remains subject to viewer selection at live publication.",
+      "proposed_slot_chicago": "2026-12-28 09:00 PM CST"
+    },
+    "CE116": {
+      "plan_label": "PX13-06",
+      "title": "Three Colors, Three Rules, One Survivor! #shorts",
+      "duration_seconds": 28.533,
+      "seed": 11601,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "first_second_appeal_20": 20,
+          "objective_clarity_15": 15,
+          "visual_quality_and_composition_15": 15,
+          "progression_and_tension_15": 15,
+          "resolution_and_satisfaction_15": 15,
+          "originality_and_meaningful_variation_10": 10,
+          "technical_and_physics_correctness_5": 5,
+          "audio_quality_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          3.0,
+          27.73
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1693,
+          0.1695,
+          0.1699,
+          0.171,
+          0.1807
+        ]
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 28.533,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -23.19,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 507.4,
+        "max_50ms_loudness_step_db": 21.36,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.0982,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 77006,
+        "min_inter_sample_motion_diff": 0.0314,
+        "channel_grid_contrast_std": 0.156,
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE116_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE116_channel_grid_crop.png"
+      },
+      "identified_limitations": "Stylized 2D deterministic physical model; public Shorts feed performance remains subject to viewer selection at live publication.",
+      "proposed_slot_chicago": "2026-12-31 06:00 PM CST"
+    },
+    "CE117": {
+      "plan_label": "PX13-07",
+      "title": "One Spark Becomes 4,096 Lights! #shorts",
+      "duration_seconds": 17.4,
+      "seed": 11701,
+      "qa_rubric_100": {
+        "total_score_100": 96,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "first_second_appeal_20": 18,
+          "objective_clarity_15": 15,
+          "visual_quality_and_composition_15": 14,
+          "progression_and_tension_15": 14,
+          "resolution_and_satisfaction_15": 15,
+          "originality_and_meaningful_variation_10": 10,
+          "technical_and_physics_correctness_5": 5,
+          "audio_quality_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          3.0,
+          16.599999999999998
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.0725,
+          0.0741,
+          0.0742,
+          0.0813,
+          0.1369
+        ]
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 17.4,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -23.05,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 367.9,
+        "max_50ms_loudness_step_db": 12.35,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.0455,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 1213,
+        "min_inter_sample_motion_diff": 0.00071,
+        "channel_grid_contrast_std": 0.0837,
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE117_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE117_channel_grid_crop.png"
+      },
+      "identified_limitations": "Stylized 2D deterministic physical model; public Shorts feed performance remains subject to viewer selection at live publication.",
+      "proposed_slot_chicago": "2026-12-27 09:00 PM CST"
+    },
+    "CE118": {
+      "plan_label": "PX13-08",
+      "title": "Every Collision Creates Another Marble! #shorts",
+      "duration_seconds": 23.8,
+      "seed": 11801,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "first_second_appeal_20": 20,
+          "objective_clarity_15": 15,
+          "visual_quality_and_composition_15": 15,
+          "progression_and_tension_15": 15,
+          "resolution_and_satisfaction_15": 15,
+          "originality_and_meaningful_variation_10": 10,
+          "technical_and_physics_correctness_5": 5,
+          "audio_quality_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          3.0,
+          23.0
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.139,
+          0.1421,
+          0.14,
+          0.1467,
+          0.2354
+        ]
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 23.8,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -22.84,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.001,
+        "spectral_centroid_hz": 494.7,
+        "max_50ms_loudness_step_db": 16.84,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.0887,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 5807,
+        "min_inter_sample_motion_diff": 0.00295,
+        "channel_grid_contrast_std": 0.1731,
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE118_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE118_channel_grid_crop.png"
+      },
+      "identified_limitations": "Stylized 2D deterministic physical model; public Shorts feed performance remains subject to viewer selection at live publication.",
+      "proposed_slot_chicago": "2026-12-30 09:00 PM CST"
+    },
+    "CE119": {
+      "plan_label": "PX13-09",
+      "title": "Every Gate Unlocks Another Musical Note! #shorts",
+      "duration_seconds": 19.133,
+      "seed": 11901,
+      "qa_rubric_100": {
+        "total_score_100": 99,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "first_second_appeal_20": 20,
+          "objective_clarity_15": 15,
+          "visual_quality_and_composition_15": 15,
+          "progression_and_tension_15": 14,
+          "resolution_and_satisfaction_15": 15,
+          "originality_and_meaningful_variation_10": 10,
+          "technical_and_physics_correctness_5": 5,
+          "audio_quality_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          3.0,
+          18.33
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1218,
+          0.1253,
+          0.1253,
+          0.1311,
+          0.1754
+        ]
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 19.133,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -24.58,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 240.6,
+        "max_50ms_loudness_step_db": 11.53,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.0888,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 1992,
+        "min_inter_sample_motion_diff": 0.0018,
+        "channel_grid_contrast_std": 0.1249,
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE119_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE119_channel_grid_crop.png"
+      },
+      "identified_limitations": "Stylized 2D deterministic physical model; public Shorts feed performance remains subject to viewer selection at live publication.",
+      "proposed_slot_chicago": "2026-12-26 09:00 PM CST"
+    },
+    "CE120": {
+      "plan_label": "PX13-10",
+      "title": "Can Two Marble Tracks Finish the Same Rhythm? #shorts",
+      "duration_seconds": 21.0,
+      "seed": 12001,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "first_second_appeal_20": 20,
+          "objective_clarity_15": 15,
+          "visual_quality_and_composition_15": 15,
+          "progression_and_tension_15": 15,
+          "resolution_and_satisfaction_15": 15,
+          "originality_and_meaningful_variation_10": 10,
+          "technical_and_physics_correctness_5": 5,
+          "audio_quality_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          3.0,
+          20.2
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1662,
+          0.1662,
+          0.1661,
+          0.166,
+          0.1774
+        ]
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 21.0,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -23.08,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 154.3,
+        "max_50ms_loudness_step_db": 13.92,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.882,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 1977,
+        "min_inter_sample_motion_diff": 0.0013,
+        "channel_grid_contrast_std": 0.179,
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE120_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE120_channel_grid_crop.png"
+      },
+      "identified_limitations": "Stylized 2D deterministic physical model; public Shorts feed performance remains subject to viewer selection at live publication.",
+      "proposed_slot_chicago": "2026-12-30 06:00 PM CST"
+    },
+    "CE121": {
+      "plan_label": "PX13-11",
+      "title": "Can One Ball Reveal the Hidden Lighthouse? #shorts",
+      "duration_seconds": 19.7,
+      "seed": 12101,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "first_second_appeal_20": 20,
+          "objective_clarity_15": 15,
+          "visual_quality_and_composition_15": 15,
+          "progression_and_tension_15": 15,
+          "resolution_and_satisfaction_15": 15,
+          "originality_and_meaningful_variation_10": 10,
+          "technical_and_physics_correctness_5": 5,
+          "audio_quality_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          3.0,
+          18.9
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.159,
+          0.1633,
+          0.1634,
+          0.1815,
+          0.2504
+        ]
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 19.7,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -25.36,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.007,
+        "spectral_centroid_hz": 303.9,
+        "max_50ms_loudness_step_db": 18.74,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.1151,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 19911,
+        "min_inter_sample_motion_diff": 0.00432,
+        "channel_grid_contrast_std": 0.1949,
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE121_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE121_channel_grid_crop.png"
+      },
+      "identified_limitations": "Stylized 2D deterministic physical model; public Shorts feed performance remains subject to viewer selection at live publication.",
+      "proposed_slot_chicago": "2026-12-29 06:00 PM CST"
+    },
+    "CE122": {
+      "plan_label": "PX13-12",
+      "title": "Soft vs. Rigid: Which Survives the Squeeze? #shorts",
+      "duration_seconds": 23.5,
+      "seed": 12201,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "first_second_appeal_20": 20,
+          "objective_clarity_15": 15,
+          "visual_quality_and_composition_15": 15,
+          "progression_and_tension_15": 15,
+          "resolution_and_satisfaction_15": 15,
+          "originality_and_meaningful_variation_10": 10,
+          "technical_and_physics_correctness_5": 5,
+          "audio_quality_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          3.0,
+          22.7
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1935,
+          0.1893,
+          0.1893,
+          0.1883,
+          0.1995
+        ]
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_sec": 23.5,
+        "peak_dbfs": -1.4,
+        "rms_dbfs": -27.89,
+        "clipped_samples": 0,
+        "audio_events_synthesized": 83,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.4772,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 25681,
+        "min_inter_sample_motion_diff": 0.00173,
+        "channel_grid_contrast_std": 0.1814,
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE122_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE122_channel_grid_crop.png"
+      },
+      "identified_limitations": "Illustrative qualitative 3D constitutive comparison (J=1 barreled hyperelastic vs flaw-threshold brittle fracture); explicitly labeled on-screen and in metadata.",
+      "proposed_slot_chicago": "2026-12-31 09:00 PM CST"
+    }
+  }
+}
