@@ -1,0 +1,1555 @@
+{
+  "schema_version": "14.0.0",
+  "generated_at_utc": "2027-01-02T10:05:24.508874+00:00",
+  "batch_id": "PHASE_XIV_VIRAL_PHYSICS_PRODUCTION",
+  "minimum_release_score": 90,
+  "all_12_ready": true,
+  "critical_defects_count": 0,
+  "mean_qa_score_100": 99.67,
+  "min_qa_score_100": 98,
+  "max_qa_score_100": 100,
+  "priority_pilots_validated_step_cd": [
+    "CE123",
+    "CE124",
+    "CE128",
+    "CE131"
+  ],
+  "episodes": {
+    "CE123": {
+      "plan_label": "XIV-01",
+      "title": "Every Broken Tile Releases Another Ball",
+      "duration_seconds": 23.3,
+      "fps": 60,
+      "seed": 12301,
+      "arena_width_occupancy_pct": 86.1,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "minimum_release_threshold": 90,
+        "meets_90_threshold": true,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "immediate_hook_and_opening_clarity_20": 20,
+          "escalation_and_meaningful_progression_20": 20,
+          "visual_polish_and_readability_15": 15,
+          "originality_and_differentiation_15": 15,
+          "satisfying_resolution_15": 15,
+          "audio_quality_and_synchronization_10": 10,
+          "technical_export_integrity_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          11.65,
+          17.48,
+          22.55
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.2168,
+          0.2168,
+          0.2169,
+          0.217,
+          0.2167,
+          0.1989,
+          0.1677,
+          0.1314
+        ],
+        "verified_270x480_and_360x640": true
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 23.3,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -20.52,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 335.1,
+        "max_50ms_loudness_step_db": 25.1,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.1729,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 3009,
+        "min_inter_sample_motion_diff": 0.00103,
+        "mean_inter_sample_motion_diff": 0.01869,
+        "channel_grid_contrast_std": 0.2303,
+        "arena_width_occupancy_px": 930,
+        "arena_width_occupancy_pct": 86.1,
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          11.65,
+          17.48,
+          22.55
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.2168,
+          0.2168,
+          0.2169,
+          0.217,
+          0.2167,
+          0.1989,
+          0.1677,
+          0.1314
+        ],
+        "mobile_360x640_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE123_mobile_360x640_shorts_ui.png",
+        "mobile_270x480_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE123_mobile_270x480_shorts_ui.png",
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE123_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE123_channel_grid_crop.png"
+      },
+      "metadata": {
+        "description": "One heavy striker marble slams into a 96-tile interlocking stone vault where every shattered tile releases a captive ball inside. Original deterministic 2D rigid-body fracture cascade by Vector Crash. #physics #simulation #satisfying",
+        "hashtags": [
+          "#physics",
+          "#simulation",
+          "#satisfying"
+        ],
+        "pinned_comment_question": "Did you expect the central keystone arch to hold out that long?",
+        "recommended_cover_frame_sec": 8.5,
+        "series_id": "VC_DESTRUCTION_VAULT",
+        "originality_and_method_note": "Original 96-brick vaulted masonry arch with captive-ball release (capped at 48 active balls for readable high-contrast motion); avoids concentric rings and open-flask duplication used in CE045/CE118."
+      },
+      "proposed_slot_chicago": "2027-01-02 06:00 PM CST"
+    },
+    "CE124": {
+      "plan_label": "XIV-02",
+      "title": "Can One Marble Open 128 Mechanical Petals?",
+      "duration_seconds": 17.8,
+      "fps": 60,
+      "seed": 12401,
+      "arena_width_occupancy_pct": 80.3,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "minimum_release_threshold": 90,
+        "meets_90_threshold": true,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "immediate_hook_and_opening_clarity_20": 20,
+          "escalation_and_meaningful_progression_20": 20,
+          "visual_polish_and_readability_15": 15,
+          "originality_and_differentiation_15": 15,
+          "satisfying_resolution_15": 15,
+          "audio_quality_and_synchronization_10": 10,
+          "technical_export_integrity_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          8.9,
+          13.35,
+          17.05
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1354,
+          0.142,
+          0.1427,
+          0.1466,
+          0.148,
+          0.1798,
+          0.2032,
+          0.2172
+        ],
+        "verified_270x480_and_360x640": true
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 17.8,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -24.93,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 343.6,
+        "max_50ms_loudness_step_db": 16.36,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.1118,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 8975,
+        "min_inter_sample_motion_diff": 0.00579,
+        "mean_inter_sample_motion_diff": 0.01397,
+        "channel_grid_contrast_std": 0.2083,
+        "arena_width_occupancy_px": 867,
+        "arena_width_occupancy_pct": 80.3,
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          8.9,
+          13.35,
+          17.05
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1354,
+          0.142,
+          0.1427,
+          0.1466,
+          0.148,
+          0.1798,
+          0.2032,
+          0.2172
+        ],
+        "mobile_360x640_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE124_mobile_360x640_shorts_ui.png",
+        "mobile_270x480_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE124_mobile_270x480_shorts_ui.png",
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE124_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE124_channel_grid_crop.png"
+      },
+      "metadata": {
+        "description": "A ricocheting brass marble trips spring-loaded latches around a tightly closed clockwork bud to unfold 128 hinged metallic petals tier by tier. Independently coded kinematic spring-latch simulation. #simulation #mechanical #satisfying",
+        "hashtags": [
+          "#simulation",
+          "#mechanical",
+          "#satisfying"
+        ],
+        "pinned_comment_question": "Those last inner crown latches behind the guard teeth got super close\u2014which tier looked best?",
+        "recommended_cover_frame_sec": 14.5,
+        "series_id": "VC_CLOCKWORK_BLOOM",
+        "originality_and_method_note": "First hinged rotational spring-petal mechanism in the 118-video catalog; every petal unfolds strictly from verified marble-latch impact events with damped spring overshoot."
+      },
+      "proposed_slot_chicago": "2027-01-02 09:00 PM CST"
+    },
+    "CE125": {
+      "plan_label": "XIV-03",
+      "title": "Can 200 Trapped Beads Force Their Way Out?",
+      "duration_seconds": 20.733,
+      "fps": 60,
+      "seed": 12501,
+      "arena_width_occupancy_pct": 84.5,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "minimum_release_threshold": 90,
+        "meets_90_threshold": true,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "immediate_hook_and_opening_clarity_20": 20,
+          "escalation_and_meaningful_progression_20": 20,
+          "visual_polish_and_readability_15": 15,
+          "originality_and_differentiation_15": 15,
+          "satisfying_resolution_15": 15,
+          "audio_quality_and_synchronization_10": 10,
+          "technical_export_integrity_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          10.37,
+          15.55,
+          19.98
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.3003,
+          0.3002,
+          0.3002,
+          0.3,
+          0.3,
+          0.3005,
+          0.3029,
+          0.3119
+        ],
+        "verified_270x480_and_360x640": true
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 20.733,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -25.56,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 304.5,
+        "max_50ms_loudness_step_db": 25.81,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.6912,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 55026,
+        "min_inter_sample_motion_diff": 0.00873,
+        "mean_inter_sample_motion_diff": 0.02542,
+        "channel_grid_contrast_std": 0.3212,
+        "arena_width_occupancy_px": 913,
+        "arena_width_occupancy_pct": 84.5,
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          10.37,
+          15.55,
+          19.98
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.3003,
+          0.3002,
+          0.3002,
+          0.3,
+          0.3,
+          0.3005,
+          0.3029,
+          0.3119
+        ],
+        "mobile_360x640_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE125_mobile_360x640_shorts_ui.png",
+        "mobile_270x480_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE125_mobile_270x480_shorts_ui.png",
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE125_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE125_channel_grid_crop.png"
+      },
+      "metadata": {
+        "description": "Two hundred heavy beads accumulate inside a flexible spring-beam enclosure held shut by four mechanical shear latches until internal contact forces bow the walls and pop the gate. Stylized pressure simulation by Vector Crash. #physics #simulation #shorts",
+        "hashtags": [
+          "#physics",
+          "#simulation",
+          "#shorts"
+        ],
+        "pinned_comment_question": "Watching latch #4 bend right before the burst\u2014did you think it would hold all 200?",
+        "recommended_cover_frame_sec": 13.8,
+        "series_id": "VC_PRESSURE_LAB",
+        "originality_and_method_note": "Uses elastic beam deflection coupled to cumulative particle wall-impulse and 4 sequential mechanical shear latches on a crisp light-slate canvas; distinct from rigid-neck overflow CE118."
+      },
+      "proposed_slot_chicago": "2027-01-04 06:00 PM CST"
+    },
+    "CE126": {
+      "plan_label": "XIV-04",
+      "title": "One Drop Creates an Entire Glowing River",
+      "duration_seconds": 15.967,
+      "fps": 60,
+      "seed": 12601,
+      "arena_width_occupancy_pct": 86.1,
+      "qa_rubric_100": {
+        "total_score_100": 98,
+        "minimum_release_threshold": 90,
+        "meets_90_threshold": true,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "immediate_hook_and_opening_clarity_20": 20,
+          "escalation_and_meaningful_progression_20": 18,
+          "visual_polish_and_readability_15": 15,
+          "originality_and_differentiation_15": 15,
+          "satisfying_resolution_15": 15,
+          "audio_quality_and_synchronization_10": 10,
+          "technical_export_integrity_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          7.98,
+          11.98,
+          15.22
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1477,
+          0.1484,
+          0.149,
+          0.1501,
+          0.1549,
+          0.1906,
+          0.244,
+          0.2755
+        ],
+        "verified_270x480_and_360x640": true
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 15.967,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -28.04,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 205.2,
+        "max_50ms_loudness_step_db": 12.76,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.15,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 777,
+        "min_inter_sample_motion_diff": 0.00035,
+        "mean_inter_sample_motion_diff": 0.01644,
+        "channel_grid_contrast_std": 0.1956,
+        "arena_width_occupancy_px": 930,
+        "arena_width_occupancy_pct": 86.1,
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          7.98,
+          11.98,
+          15.22
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1477,
+          0.1484,
+          0.149,
+          0.1501,
+          0.1549,
+          0.1906,
+          0.244,
+          0.2755
+        ],
+        "mobile_360x640_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE126_mobile_360x640_shorts_ui.png",
+        "mobile_270x480_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE126_mobile_270x480_shorts_ui.png",
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE126_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE126_channel_grid_crop.png"
+      },
+      "metadata": {
+        "description": "A single glowing headwater droplet carves downward through contoured basalt canyon terraces, branching at bedrock junctions until an entire bioluminescent river delta lights up. Procedural flow simulation. #satisfying #generativeart #simulation",
+        "hashtags": [
+          "#satisfying",
+          "#generativeart",
+          "#simulation"
+        ],
+        "pinned_comment_question": "Do you prefer dark canyon glow or daylight topographic simulations?",
+        "recommended_cover_frame_sec": 13.2,
+        "series_id": "VC_TOPOGRAPHIC_ART",
+        "originality_and_method_note": "Continuous dendritic watershed graph over shaded elevation contour terraces with waterfall junction bursts; zero pixel-grid tiles (distinct from lighthouse CE121 and stained-glass CE102)."
+      },
+      "proposed_slot_chicago": "2027-01-03 06:00 PM CST"
+    },
+    "CE127": {
+      "plan_label": "XIV-05",
+      "title": "One Marble Unravels a 600-Link Chain",
+      "duration_seconds": 19.767,
+      "fps": 60,
+      "seed": 12701,
+      "arena_width_occupancy_pct": 85.7,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "minimum_release_threshold": 90,
+        "meets_90_threshold": true,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "immediate_hook_and_opening_clarity_20": 20,
+          "escalation_and_meaningful_progression_20": 20,
+          "visual_polish_and_readability_15": 15,
+          "originality_and_differentiation_15": 15,
+          "satisfying_resolution_15": 15,
+          "audio_quality_and_synchronization_10": 10,
+          "technical_export_integrity_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          9.88,
+          14.83,
+          19.02
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1978,
+          0.1974,
+          0.1961,
+          0.1946,
+          0.194,
+          0.1748,
+          0.1526,
+          0.143
+        ],
+        "verified_270x480_and_360x640": true
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 19.767,
+        "peak_dbfs": -1.68,
+        "rms_dbfs": -16.55,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 1.37,
+        "spectral_centroid_hz": 249.9,
+        "max_50ms_loudness_step_db": 15.33,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.1321,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 7271,
+        "min_inter_sample_motion_diff": 0.00723,
+        "mean_inter_sample_motion_diff": 0.01919,
+        "channel_grid_contrast_std": 0.2023,
+        "arena_width_occupancy_px": 926,
+        "arena_width_occupancy_pct": 85.7,
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          9.88,
+          14.83,
+          19.02
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1978,
+          0.1974,
+          0.1961,
+          0.1946,
+          0.194,
+          0.1748,
+          0.1526,
+          0.143
+        ],
+        "mobile_360x640_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE127_mobile_360x640_shorts_ui.png",
+        "mobile_270x480_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE127_mobile_270x480_shorts_ui.png",
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE127_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE127_channel_grid_crop.png"
+      },
+      "metadata": {
+        "description": "One heavy tungsten marble knocks out the locking anchor pins holding a 600-link woven metallic suspension mesh, sending tension waves and falling links cascading down the frame. Deterministic link simulation. #physics #chainreaction #satisfying",
+        "hashtags": [
+          "#physics",
+          "#chainreaction",
+          "#satisfying"
+        ],
+        "pinned_comment_question": "That final avalanche when the twin bottom pins let go\u2014how many bounces did you count?",
+        "recommended_cover_frame_sec": 11.5,
+        "series_id": "VC_CHAIN_MECHANICS",
+        "originality_and_method_note": "Simulates all 600 physical capsule-shaded links transitioning from tensioned suspension mesh to free-falling rigid bodies via neighbor tension propagation (no arbitrary disappearing lines)."
+      },
+      "proposed_slot_chicago": "2027-01-05 09:00 PM CST"
+    },
+    "CE128": {
+      "plan_label": "XIV-06",
+      "title": "Which Shape Conquers the Moving Obstacle Course?",
+      "duration_seconds": 33.533,
+      "fps": 60,
+      "seed": 12801,
+      "arena_width_occupancy_pct": 86.7,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "minimum_release_threshold": 90,
+        "meets_90_threshold": true,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "immediate_hook_and_opening_clarity_20": 20,
+          "escalation_and_meaningful_progression_20": 20,
+          "visual_polish_and_readability_15": 15,
+          "originality_and_differentiation_15": 15,
+          "satisfying_resolution_15": 15,
+          "audio_quality_and_synchronization_10": 10,
+          "technical_export_integrity_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          16.77,
+          25.15,
+          32.78
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1426,
+          0.1425,
+          0.1427,
+          0.143,
+          0.1434,
+          0.1429,
+          0.1432,
+          0.1526
+        ],
+        "verified_270x480_and_360x640": true
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 33.533,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -24.97,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 418.2,
+        "max_50ms_loudness_step_db": 19.84,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.118,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 26892,
+        "min_inter_sample_motion_diff": 0.00941,
+        "mean_inter_sample_motion_diff": 0.01214,
+        "channel_grid_contrast_std": 0.1466,
+        "arena_width_occupancy_px": 936,
+        "arena_width_occupancy_pct": 86.7,
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          16.77,
+          25.15,
+          32.78
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1426,
+          0.1425,
+          0.1427,
+          0.143,
+          0.1434,
+          0.1429,
+          0.1432,
+          0.1526
+        ],
+        "mobile_360x640_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE128_mobile_360x640_shorts_ui.png",
+        "mobile_270x480_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE128_mobile_270x480_shorts_ui.png",
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE128_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE128_channel_grid_crop.png"
+      },
+      "metadata": {
+        "description": "A smooth circle, a sharp triangle, and a heavy square launch side-by-side into one moving mechanical gauntlet of seesaws, rotating cogs, sliding pistons, and pendulum gates. Genuine deterministic polygon collision race. #marblerace #physics #simulation",
+        "hashtags": [
+          "#marblerace",
+          "#physics",
+          "#simulation"
+        ],
+        "pinned_comment_question": "Which shape were you rooting for before the rotating cog section?",
+        "recommended_cover_frame_sec": 14.0,
+        "series_id": "VC_GAUNTLET_RACE",
+        "originality_and_method_note": "Shared-arena polygon-vs-disc rigid-body gauntlet where actual vertex/edge/curvature geometry drives multiple lead changes (distinct from 3 separate marble parameter lanes in CE113)."
+      },
+      "proposed_slot_chicago": "2027-01-03 09:00 PM CST"
+    },
+    "CE129": {
+      "plan_label": "XIV-07",
+      "title": "Which Team Builds the Highest Tower?",
+      "duration_seconds": 30.467,
+      "fps": 60,
+      "seed": 12901,
+      "arena_width_occupancy_pct": 83.1,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "minimum_release_threshold": 90,
+        "meets_90_threshold": true,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "immediate_hook_and_opening_clarity_20": 20,
+          "escalation_and_meaningful_progression_20": 20,
+          "visual_polish_and_readability_15": 15,
+          "originality_and_differentiation_15": 15,
+          "satisfying_resolution_15": 15,
+          "audio_quality_and_synchronization_10": 10,
+          "technical_export_integrity_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          15.23,
+          22.85,
+          29.72
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1243,
+          0.1247,
+          0.122,
+          0.1291,
+          0.1305,
+          0.155,
+          0.1725,
+          0.187
+        ],
+        "verified_270x480_and_360x640": true
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 30.467,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -26.42,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.626,
+        "spectral_centroid_hz": 316.7,
+        "max_50ms_loudness_step_db": 16.78,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.1061,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 22958,
+        "min_inter_sample_motion_diff": 0.0074,
+        "mean_inter_sample_motion_diff": 0.01582,
+        "channel_grid_contrast_std": 0.1771,
+        "arena_width_occupancy_px": 898,
+        "arena_width_occupancy_pct": 83.1,
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          15.23,
+          22.85,
+          29.72
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1243,
+          0.1247,
+          0.122,
+          0.1291,
+          0.1305,
+          0.155,
+          0.1725,
+          0.187
+        ],
+        "mobile_360x640_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE129_mobile_360x640_shorts_ui.png",
+        "mobile_270x480_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE129_mobile_270x480_shorts_ui.png",
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE129_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE129_channel_grid_crop.png"
+      },
+      "metadata": {
+        "description": "Cyan and Gold trigger marbles strike overhead crane hoppers to drop heavy masonry blocks onto swaying towers\u2014complete with structural topples and comeback rebuilds on the race to 14 meters. #physics #competition #simulation",
+        "hashtags": [
+          "#physics",
+          "#competition",
+          "#simulation"
+        ],
+        "pinned_comment_question": "That upper-tier collapse mid-match changed everything\u2014were you on Team Cyan or Team Gold?",
+        "recommended_cover_frame_sec": 22.5,
+        "series_id": "VC_TOWER_BUILDERS",
+        "originality_and_method_note": "Vertical block-deposition and center-of-mass sway/topple mechanics with predetermined 14.0m laser finish line; substantively different from puck tug-of-war CE115 and cyclic conversion CE116."
+      },
+      "proposed_slot_chicago": "2027-01-06 09:00 PM CST"
+    },
+    "CE130": {
+      "plan_label": "XIV-08",
+      "title": "Falling Tiles Create a Percussion Machine",
+      "duration_seconds": 17.767,
+      "fps": 60,
+      "seed": 13001,
+      "arena_width_occupancy_pct": 84.6,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "minimum_release_threshold": 90,
+        "meets_90_threshold": true,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "immediate_hook_and_opening_clarity_20": 20,
+          "escalation_and_meaningful_progression_20": 20,
+          "visual_polish_and_readability_15": 15,
+          "originality_and_differentiation_15": 15,
+          "satisfying_resolution_15": 15,
+          "audio_quality_and_synchronization_10": 10,
+          "technical_export_integrity_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          8.88,
+          13.33,
+          17.02
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1343,
+          0.136,
+          0.137,
+          0.1373,
+          0.1381,
+          0.1394,
+          0.1405,
+          0.1467
+        ],
+        "verified_270x480_and_360x640": true
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 17.767,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -19.94,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.002,
+        "spectral_centroid_hz": 527.0,
+        "max_50ms_loudness_step_db": 21.71,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.0877,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 20609,
+        "min_inter_sample_motion_diff": 0.00892,
+        "mean_inter_sample_motion_diff": 0.011,
+        "channel_grid_contrast_std": 0.135,
+        "arena_width_occupancy_px": 914,
+        "arena_width_occupancy_pct": 84.6,
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          8.88,
+          13.33,
+          17.02
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1343,
+          0.136,
+          0.137,
+          0.1373,
+          0.1381,
+          0.1394,
+          0.1405,
+          0.1467
+        ],
+        "mobile_360x640_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE130_mobile_360x640_shorts_ui.png",
+        "mobile_270x480_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE130_mobile_270x480_shorts_ui.png",
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE130_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE130_channel_grid_crop.png"
+      },
+      "metadata": {
+        "description": "Cascading domino tiles pass through an oscillating escapement wheel onto spring-mounted marimba, snare, bass pad, and brass gong surfaces, locking chaotic drops into an original polyrhythmic groove. #musicphysics #satisfying #simulation",
+        "hashtags": [
+          "#musicphysics",
+          "#satisfying",
+          "#simulation"
+        ],
+        "pinned_comment_question": "Listen with headphones when the bass pads and brass chimes lock in together!",
+        "recommended_cover_frame_sec": 11.0,
+        "series_id": "VC_ACOUSTIC_WORKS",
+        "originality_and_method_note": "Tile-escapement percussion sorting machine with multi-timbre drum/marimba/gong synthesis synchronized 1:1 to spring-bar deflections; zero recognizable third-party songs."
+      },
+      "proposed_slot_chicago": "2027-01-05 06:00 PM CST"
+    },
+    "CE131": {
+      "plan_label": "XIV-09",
+      "title": "Rigid Bridge vs. Flexible Bridge",
+      "duration_seconds": 26.0,
+      "fps": 30,
+      "seed": 13101,
+      "arena_width_occupancy_pct": 99.9,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "minimum_release_threshold": 90,
+        "meets_90_threshold": true,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "immediate_hook_and_opening_clarity_20": 20,
+          "escalation_and_meaningful_progression_20": 20,
+          "visual_polish_and_readability_15": 15,
+          "originality_and_differentiation_15": 15,
+          "satisfying_resolution_15": 15,
+          "audio_quality_and_synchronization_10": 10,
+          "technical_export_integrity_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          13.0,
+          19.5,
+          25.25
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.2148,
+          0.2157,
+          0.2157,
+          0.2157,
+          0.2157,
+          0.2187,
+          0.2046,
+          0.209
+        ],
+        "verified_270x480_and_360x640": true
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_sec": 26.0,
+        "peak_dbfs": -1.3,
+        "rms_dbfs": -27.99,
+        "clipped_samples": 0,
+        "audio_events_synthesized": 76,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.4022,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 103313,
+        "min_inter_sample_motion_diff": 0.00155,
+        "mean_inter_sample_motion_diff": 0.03057,
+        "channel_grid_contrast_std": 0.22,
+        "arena_width_occupancy_px": 1079,
+        "arena_width_occupancy_pct": 99.9,
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          13.0,
+          19.5,
+          25.25
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.2148,
+          0.2157,
+          0.2157,
+          0.2157,
+          0.2157,
+          0.2187,
+          0.2046,
+          0.209
+        ],
+        "mobile_360x640_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE131_mobile_360x640_shorts_ui.png",
+        "mobile_270x480_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE131_mobile_270x480_shorts_ui.png",
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE131_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE131_channel_grid_crop.png"
+      },
+      "metadata": {
+        "description": "A stiff brittle concrete-ceramic truss span and an elastomer-hinged suspension bridge face identical five-stage progressive load testing in close-up 3D. Stylized 3D structural simulation rendered in Blender Cycles. #3dphysics #bridge #simulation",
+        "hashtags": [
+          "#3dphysics",
+          "#bridge",
+          "#simulation"
+        ],
+        "pinned_comment_question": "Did you think the flexible suspension cables would snap on Stage 5?",
+        "recommended_cover_frame_sec": 17.2,
+        "series_id": "VC_3D_MATERIAL_LAB",
+        "originality_and_method_note": "Close-up stacked dual-span 3D Blender 5.3 Cycles OptiX bridge loading test comparing brittle flexural fracture against catenary elastomer-hinge load distribution."
+      },
+      "proposed_slot_chicago": "2027-01-04 09:00 PM CST"
+    },
+    "CE132": {
+      "plan_label": "XIV-10",
+      "title": "How Many Cushions Stop a Falling Ball?",
+      "duration_seconds": 26.0,
+      "fps": 30,
+      "seed": 13201,
+      "arena_width_occupancy_pct": 94.7,
+      "qa_rubric_100": {
+        "total_score_100": 98,
+        "minimum_release_threshold": 90,
+        "meets_90_threshold": true,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "immediate_hook_and_opening_clarity_20": 20,
+          "escalation_and_meaningful_progression_20": 18,
+          "visual_polish_and_readability_15": 15,
+          "originality_and_differentiation_15": 15,
+          "satisfying_resolution_15": 15,
+          "audio_quality_and_synchronization_10": 10,
+          "technical_export_integrity_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          13.0,
+          19.5,
+          25.25
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1919,
+          0.1905,
+          0.1907,
+          0.1906,
+          0.1905,
+          0.1904,
+          0.1968,
+          0.1968
+        ],
+        "verified_270x480_and_360x640": true
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_sec": 26.0,
+        "peak_dbfs": -1.3,
+        "rms_dbfs": -22.48,
+        "clipped_samples": 0,
+        "audio_events_synthesized": 19,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.4263,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 146755,
+        "min_inter_sample_motion_diff": 0.00123,
+        "mean_inter_sample_motion_diff": 0.02984,
+        "channel_grid_contrast_std": 0.175,
+        "arena_width_occupancy_px": 1023,
+        "arena_width_occupancy_pct": 94.7,
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          13.0,
+          19.5,
+          25.25
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.1919,
+          0.1905,
+          0.1907,
+          0.1906,
+          0.1905,
+          0.1904,
+          0.1968,
+          0.1968
+        ],
+        "mobile_360x640_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE132_mobile_360x640_shorts_ui.png",
+        "mobile_270x480_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE132_mobile_270x480_shorts_ui.png",
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE132_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE132_channel_grid_crop.png"
+      },
+      "metadata": {
+        "description": "Three identical heavy steel spheres plunge onto 1, 5, and 20 deformable viscoelastic cushion layers resting above fragile glass witness plates. Stylized 3D impact simulation rendered in Blender Cycles. #3dphysics #satisfying #simulation",
+        "hashtags": [
+          "#3dphysics",
+          "#satisfying",
+          "#simulation"
+        ],
+        "pinned_comment_question": "Look at the compression wave traveling down the 20-cushion stack\u2014which column surprised you?",
+        "recommended_cover_frame_sec": 6.5,
+        "series_id": "VC_3D_MATERIAL_LAB",
+        "originality_and_method_note": "Three-column close-up 3D Blender 5.3 Cycles OptiX viscoelastic cushion-stack wave & witness-glass survival comparison with immediate t=0s ball drop."
+      },
+      "proposed_slot_chicago": "2027-01-06 06:00 PM CST"
+    },
+    "CE133": {
+      "plan_label": "XIV-11",
+      "title": "256 Fragments Assemble Into a Swimming Fish",
+      "duration_seconds": 18.2,
+      "fps": 60,
+      "seed": 13301,
+      "arena_width_occupancy_pct": 86.0,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "minimum_release_threshold": 90,
+        "meets_90_threshold": true,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "immediate_hook_and_opening_clarity_20": 20,
+          "escalation_and_meaningful_progression_20": 20,
+          "visual_polish_and_readability_15": 15,
+          "originality_and_differentiation_15": 15,
+          "satisfying_resolution_15": 15,
+          "audio_quality_and_synchronization_10": 10,
+          "technical_export_integrity_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          9.1,
+          13.65,
+          17.45
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.191,
+          0.1896,
+          0.1885,
+          0.1799,
+          0.1781,
+          0.1946,
+          0.2071,
+          0.207
+        ],
+        "verified_270x480_and_360x640": true
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 18.2,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -25.68,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 460.2,
+        "max_50ms_loudness_step_db": 16.36,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.1452,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 221612,
+        "min_inter_sample_motion_diff": 0.03449,
+        "mean_inter_sample_motion_diff": 0.04983,
+        "channel_grid_contrast_std": 0.2181,
+        "arena_width_occupancy_px": 929,
+        "arena_width_occupancy_pct": 86.0,
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          9.1,
+          13.65,
+          17.45
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.191,
+          0.1896,
+          0.1885,
+          0.1799,
+          0.1781,
+          0.1946,
+          0.2071,
+          0.207
+        ],
+        "mobile_360x640_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE133_mobile_360x640_shorts_ui.png",
+        "mobile_270x480_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE133_mobile_270x480_shorts_ui.png",
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE133_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE133_channel_grid_crop.png"
+      },
+      "metadata": {
+        "description": "Two hundred fifty-six dispersed iridescent scale and fin fragments swirl through underwater currents, locking into a complete mosaic fish that comes alive and swims across the frame. Stylized attraction simulation. #satisfying #animation #simulation",
+        "hashtags": [
+          "#satisfying",
+          "#animation",
+          "#simulation"
+        ],
+        "pinned_comment_question": "At what second could you tell it was assembling into a koi fish?",
+        "recommended_cover_frame_sec": 16.5,
+        "series_id": "VC_LIVING_MOSAIC",
+        "originality_and_method_note": "256 custom polygonal Voronoi fish anatomy shards (head, eye, sapphire/coral body scales, ribbon tail) with post-assembly articulated sinusoidal swimming motion; zero copyrighted characters."
+      },
+      "proposed_slot_chicago": "2027-01-07 06:00 PM CST"
+    },
+    "CE134": {
+      "plan_label": "XIV-12",
+      "title": "Can a Rolling Ball Complete a Mechanical Chord?",
+      "duration_seconds": 17.7,
+      "fps": 60,
+      "seed": 13401,
+      "arena_width_occupancy_pct": 84.7,
+      "qa_rubric_100": {
+        "total_score_100": 100,
+        "minimum_release_threshold": 90,
+        "meets_90_threshold": true,
+        "meets_85_threshold": true,
+        "critical_defects": [],
+        "rubric_breakdown": {
+          "immediate_hook_and_opening_clarity_20": 20,
+          "escalation_and_meaningful_progression_20": 20,
+          "visual_polish_and_readability_15": 15,
+          "originality_and_differentiation_15": 15,
+          "satisfying_resolution_15": 15,
+          "audio_quality_and_synchronization_10": 10,
+          "technical_export_integrity_5": 5
+        },
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          8.85,
+          13.27,
+          16.95
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.2043,
+          0.2044,
+          0.2044,
+          0.2049,
+          0.2049,
+          0.2052,
+          0.2049,
+          0.2177
+        ],
+        "verified_270x480_and_360x640": true
+      },
+      "qa_18_point_audit": {
+        "all_18_passed": true,
+        "passed_count": 18,
+        "total_checks": 18,
+        "failed_checks": [],
+        "checks": {
+          "01_immediate_movement": true,
+          "02_visual_readability_and_grid_crop": true,
+          "03_text_fit": true,
+          "04_proper_safe_zone_placement": true,
+          "05_clear_objectives": true,
+          "06_meaningful_progression": true,
+          "07_originality_novelty_gate": true,
+          "08_accurate_physics_or_honest_arcade_label": true,
+          "09_correct_event_counts": true,
+          "10_plausible_outcomes": true,
+          "11_no_collision_tunneling_or_instability": true,
+          "12_proper_audio_synchronization": true,
+          "13_no_audio_clipping_and_pleasant_spectrum": true,
+          "14_no_significant_dead_time": true,
+          "15_satisfying_conclusion": true,
+          "16_accurate_metadata": true,
+          "17_correct_duration_and_encoding": true,
+          "18_policy_and_licensing_compliance": true
+        }
+      },
+      "audio_summary": {
+        "duration_seconds": 17.7,
+        "peak_dbfs": -1.2,
+        "rms_dbfs": -22.97,
+        "clipped_samples": 0,
+        "high_freq_gt_5khz_pct": 0.0,
+        "spectral_centroid_hz": 484.1,
+        "max_50ms_loudness_step_db": 11.53,
+        "audio_qa_pleasant_spectrum": true
+      },
+      "visual_motion_audit": {
+        "f0_mean_luminance": 0.7984,
+        "f0_max_luminance": 1.0,
+        "f0_f1_changed_pixels": 2544,
+        "min_inter_sample_motion_diff": 0.00055,
+        "mean_inter_sample_motion_diff": 0.0047,
+        "channel_grid_contrast_std": 0.2337,
+        "arena_width_occupancy_px": 915,
+        "arena_width_occupancy_pct": 84.7,
+        "inspected_timestamps_sec": [
+          0.0,
+          0.5,
+          1.0,
+          2.0,
+          3.0,
+          8.85,
+          13.27,
+          16.95
+        ],
+        "inspected_timestamp_contrast_stds": [
+          0.2043,
+          0.2044,
+          0.2044,
+          0.2049,
+          0.2049,
+          0.2052,
+          0.2049,
+          0.2177
+        ],
+        "mobile_360x640_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE134_mobile_360x640_shorts_ui.png",
+        "mobile_270x480_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE134_mobile_270x480_shorts_ui.png",
+        "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE134_mobile_360x640_shorts_ui.png",
+        "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE134_channel_grid_crop.png"
+      },
+      "metadata": {
+        "description": "Rolling brass spheres descend curved switchback rails, exciting six tuned bronze tone-bars to unlock the guarded seventh crown bell and complete a full resonant chord. Original acoustic synthesis by Vector Crash. #musicphysics #mechanical #satisfying",
+        "hashtags": [
+          "#musicphysics",
+          "#mechanical",
+          "#satisfying"
+        ],
+        "pinned_comment_question": "That seventh crown bell unlocking at the bottom\u2014how satisfying was that final chord?",
+        "recommended_cover_frame_sec": 14.8,
+        "series_id": "VC_LUTHIER_CARILLON",
+        "originality_and_method_note": "Warm ivory-and-brass gravity luthier carillon with continuous standing-wave tone-bar sustain and a 6-latch escapement wheel guarding the 7th crown chime (distinct from dark V-Chords CE059 and vertical gate ladder CE119)."
+      },
+      "proposed_slot_chicago": "2027-01-07 09:00 PM CST"
+    }
+  }
+}

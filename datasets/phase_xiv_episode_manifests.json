@@ -1,0 +1,375 @@
+{
+  "schema_version": "14.0.0",
+  "generated_at_utc": "2027-01-02T08:30:09.975959+00:00",
+  "batch_id": "PHASE_XIV_VIRAL_PHYSICS_PRODUCTION",
+  "episode_range": "CE123-CE134",
+  "priority_pilots": [
+    "CE123",
+    "CE124",
+    "CE128",
+    "CE131"
+  ],
+  "uniqueness_verified_against_prior_count": 118,
+  "episodes": [
+    {
+      "plan_label": "XIV-01",
+      "episode_code": "CE123",
+      "episode_number": 123,
+      "is_priority_pilot": true,
+      "title": "Every Broken Tile Releases Another Ball",
+      "opening_hook": "ONE BALL.\nTOTAL CHAOS.",
+      "target_duration_band_sec": [
+        20.0,
+        26.0
+      ],
+      "seed": 12301,
+      "engine_mode": "2D_CAIRO_60FPS",
+      "category": "destructive_cascade",
+      "series_id": "VC_DESTRUCTION_VAULT",
+      "theme_key": "obsidian_foundry",
+      "hashtags": [
+        "#physics",
+        "#simulation",
+        "#satisfying"
+      ],
+      "description": "One heavy striker marble slams into a 96-tile interlocking stone vault where every shattered tile releases a captive ball inside. Original deterministic 2D rigid-body fracture cascade by Vector Crash. #physics #simulation #satisfying",
+      "pinned_comment_question": "Did you expect the central keystone arch to hold out that long?",
+      "recommended_cover_frame_sec": 8.5,
+      "simulation_disclosure": null,
+      "originality_and_method_note": "Original 96-brick vaulted masonry arch with captive-ball release (capped at 48 active balls for readable high-contrast motion); avoids concentric rings and open-flask duplication used in CE045/CE118.",
+      "release_day": 1,
+      "release_slot_chicago": "6:00 PM CST",
+      "release_date_chicago": "2027-01-02"
+    },
+    {
+      "plan_label": "XIV-02",
+      "episode_code": "CE124",
+      "episode_number": 124,
+      "is_priority_pilot": true,
+      "title": "Can One Marble Open 128 Mechanical Petals?",
+      "opening_hook": "OPEN THEM ALL!",
+      "target_duration_band_sec": [
+        16.0,
+        22.0
+      ],
+      "seed": 12401,
+      "engine_mode": "2D_CAIRO_60FPS",
+      "category": "mechanical_transformation",
+      "series_id": "VC_CLOCKWORK_BLOOM",
+      "theme_key": "botanical_jade",
+      "hashtags": [
+        "#simulation",
+        "#mechanical",
+        "#satisfying"
+      ],
+      "description": "A ricocheting brass marble trips spring-loaded latches around a tightly closed clockwork bud to unfold 128 hinged metallic petals tier by tier. Independently coded kinematic spring-latch simulation. #simulation #mechanical #satisfying",
+      "pinned_comment_question": "Those last inner crown latches behind the guard teeth got super close\u2014which tier looked best?",
+      "recommended_cover_frame_sec": 14.5,
+      "simulation_disclosure": null,
+      "originality_and_method_note": "First hinged rotational spring-petal mechanism in the 118-video catalog; every petal unfolds strictly from verified marble-latch impact events with damped spring overshoot.",
+      "release_day": 1,
+      "release_slot_chicago": "9:00 PM CST",
+      "release_date_chicago": "2027-01-02"
+    },
+    {
+      "plan_label": "XIV-03",
+      "episode_code": "CE125",
+      "episode_number": 125,
+      "is_priority_pilot": false,
+      "title": "Can 200 Trapped Beads Force Their Way Out?",
+      "opening_hook": "THE PRESSURE\nIS BUILDING.",
+      "target_duration_band_sec": [
+        18.0,
+        25.0
+      ],
+      "seed": 12501,
+      "engine_mode": "2D_CAIRO_60FPS",
+      "category": "pressure_breakout",
+      "series_id": "VC_PRESSURE_LAB",
+      "theme_key": "architectural_daylight",
+      "hashtags": [
+        "#physics",
+        "#simulation",
+        "#shorts"
+      ],
+      "description": "Two hundred heavy beads accumulate inside a flexible spring-beam enclosure held shut by four mechanical shear latches until internal contact forces bow the walls and pop the gate. Stylized pressure simulation by Vector Crash. #physics #simulation #shorts",
+      "pinned_comment_question": "Watching latch #4 bend right before the burst\u2014did you think it would hold all 200?",
+      "recommended_cover_frame_sec": 13.8,
+      "simulation_disclosure": "STYLIZED PRESSURE & LATCH SIMULATION",
+      "originality_and_method_note": "Uses elastic beam deflection coupled to cumulative particle wall-impulse and 4 sequential mechanical shear latches on a crisp light-slate canvas; distinct from rigid-neck overflow CE118.",
+      "release_day": 3,
+      "release_slot_chicago": "6:00 PM CST",
+      "release_date_chicago": "2027-01-04"
+    },
+    {
+      "plan_label": "XIV-04",
+      "episode_code": "CE126",
+      "episode_number": 126,
+      "is_priority_pilot": false,
+      "title": "One Drop Creates an Entire Glowing River",
+      "opening_hook": "WATCH THE\nRIVER FORM.",
+      "target_duration_band_sec": [
+        14.0,
+        20.0
+      ],
+      "seed": 12601,
+      "engine_mode": "2D_CAIRO_60FPS",
+      "category": "emergent_landscape_flow",
+      "series_id": "VC_TOPOGRAPHIC_ART",
+      "theme_key": "volcanic_canyon",
+      "hashtags": [
+        "#satisfying",
+        "#generativeart",
+        "#simulation"
+      ],
+      "description": "A single glowing headwater droplet carves downward through contoured basalt canyon terraces, branching at bedrock junctions until an entire bioluminescent river delta lights up. Procedural flow simulation. #satisfying #generativeart #simulation",
+      "pinned_comment_question": "Do you prefer dark canyon glow or daylight topographic simulations?",
+      "recommended_cover_frame_sec": 13.2,
+      "simulation_disclosure": null,
+      "originality_and_method_note": "Continuous dendritic watershed graph over shaded elevation contour terraces with waterfall junction bursts; zero pixel-grid tiles (distinct from lighthouse CE121 and stained-glass CE102).",
+      "release_day": 2,
+      "release_slot_chicago": "6:00 PM CST",
+      "release_date_chicago": "2027-01-03"
+    },
+    {
+      "plan_label": "XIV-05",
+      "episode_code": "CE127",
+      "episode_number": 127,
+      "is_priority_pilot": false,
+      "title": "One Marble Unravels a 600-Link Chain",
+      "opening_hook": "600 LINKS.\nONE BALL.",
+      "target_duration_band_sec": [
+        18.0,
+        24.0
+      ],
+      "seed": 12701,
+      "engine_mode": "2D_CAIRO_60FPS",
+      "category": "chain_unravel_cascade",
+      "series_id": "VC_CHAIN_MECHANICS",
+      "theme_key": "bronze_workshop",
+      "hashtags": [
+        "#physics",
+        "#chainreaction",
+        "#satisfying"
+      ],
+      "description": "One heavy tungsten marble knocks out the locking anchor pins holding a 600-link woven metallic suspension mesh, sending tension waves and falling links cascading down the frame. Deterministic link simulation. #physics #chainreaction #satisfying",
+      "pinned_comment_question": "That final avalanche when the twin bottom pins let go\u2014how many bounces did you count?",
+      "recommended_cover_frame_sec": 11.5,
+      "simulation_disclosure": null,
+      "originality_and_method_note": "Simulates all 600 physical capsule-shaded links transitioning from tensioned suspension mesh to free-falling rigid bodies via neighbor tension propagation (no arbitrary disappearing lines).",
+      "release_day": 4,
+      "release_slot_chicago": "9:00 PM CST",
+      "release_date_chicago": "2027-01-05"
+    },
+    {
+      "plan_label": "XIV-06",
+      "episode_code": "CE128",
+      "episode_number": 128,
+      "is_priority_pilot": true,
+      "title": "Which Shape Conquers the Moving Obstacle Course?",
+      "opening_hook": "CIRCLE vs. TRIANGLE\nvs. SQUARE.",
+      "target_duration_band_sec": [
+        25.0,
+        35.0
+      ],
+      "seed": 12801,
+      "engine_mode": "2D_CAIRO_60FPS",
+      "category": "shape_obstacle_competition",
+      "series_id": "VC_GAUNTLET_RACE",
+      "theme_key": "slate_colosseum",
+      "hashtags": [
+        "#marblerace",
+        "#physics",
+        "#simulation"
+      ],
+      "description": "A smooth circle, a sharp triangle, and a heavy square launch side-by-side into one moving mechanical gauntlet of seesaws, rotating cogs, sliding pistons, and pendulum gates. Genuine deterministic polygon collision race. #marblerace #physics #simulation",
+      "pinned_comment_question": "Which shape were you rooting for before the rotating cog section?",
+      "recommended_cover_frame_sec": 14.0,
+      "simulation_disclosure": null,
+      "originality_and_method_note": "Shared-arena polygon-vs-disc rigid-body gauntlet where actual vertex/edge/curvature geometry drives multiple lead changes (distinct from 3 separate marble parameter lanes in CE113).",
+      "release_day": 2,
+      "release_slot_chicago": "9:00 PM CST",
+      "release_date_chicago": "2027-01-03"
+    },
+    {
+      "plan_label": "XIV-07",
+      "episode_code": "CE129",
+      "episode_number": 129,
+      "is_priority_pilot": false,
+      "title": "Which Team Builds the Highest Tower?",
+      "opening_hook": "CYAN vs. GOLD.",
+      "target_duration_band_sec": [
+        30.0,
+        40.0
+      ],
+      "seed": 12901,
+      "engine_mode": "2D_CAIRO_60FPS",
+      "category": "tower_construction_duel",
+      "series_id": "VC_TOWER_BUILDERS",
+      "theme_key": "quarry_twilight",
+      "hashtags": [
+        "#physics",
+        "#competition",
+        "#simulation"
+      ],
+      "description": "Cyan and Gold trigger marbles strike overhead crane hoppers to drop heavy masonry blocks onto swaying towers\u2014complete with structural topples and comeback rebuilds on the race to 14 meters. #physics #competition #simulation",
+      "pinned_comment_question": "That upper-tier collapse mid-match changed everything\u2014were you on Team Cyan or Team Gold?",
+      "recommended_cover_frame_sec": 22.5,
+      "simulation_disclosure": null,
+      "originality_and_method_note": "Vertical block-deposition and center-of-mass sway/topple mechanics with predetermined 14.0m laser finish line; substantively different from puck tug-of-war CE115 and cyclic conversion CE116.",
+      "release_day": 5,
+      "release_slot_chicago": "9:00 PM CST",
+      "release_date_chicago": "2027-01-06"
+    },
+    {
+      "plan_label": "XIV-08",
+      "episode_code": "CE130",
+      "episode_number": 130,
+      "is_priority_pilot": false,
+      "title": "Falling Tiles Create a Percussion Machine",
+      "opening_hook": "CHAOS BECOMES\nRHYTHM.",
+      "target_duration_band_sec": [
+        15.0,
+        22.0
+      ],
+      "seed": 13001,
+      "engine_mode": "2D_CAIRO_60FPS",
+      "category": "kinetic_percussion_machine",
+      "series_id": "VC_ACOUSTIC_WORKS",
+      "theme_key": "mahogany_acoustic",
+      "hashtags": [
+        "#musicphysics",
+        "#satisfying",
+        "#simulation"
+      ],
+      "description": "Cascading domino tiles pass through an oscillating escapement wheel onto spring-mounted marimba, snare, bass pad, and brass gong surfaces, locking chaotic drops into an original polyrhythmic groove. #musicphysics #satisfying #simulation",
+      "pinned_comment_question": "Listen with headphones when the bass pads and brass chimes lock in together!",
+      "recommended_cover_frame_sec": 11.0,
+      "simulation_disclosure": null,
+      "originality_and_method_note": "Tile-escapement percussion sorting machine with multi-timbre drum/marimba/gong synthesis synchronized 1:1 to spring-bar deflections; zero recognizable third-party songs.",
+      "release_day": 4,
+      "release_slot_chicago": "6:00 PM CST",
+      "release_date_chicago": "2027-01-05"
+    },
+    {
+      "plan_label": "XIV-09",
+      "episode_code": "CE131",
+      "episode_number": 131,
+      "is_priority_pilot": true,
+      "title": "Rigid Bridge vs. Flexible Bridge",
+      "opening_hook": "WHICH BRIDGE\nLASTS?",
+      "target_duration_band_sec": [
+        24.0,
+        32.0
+      ],
+      "seed": 13101,
+      "engine_mode": "3D_BLENDER_CYCLES_OPTIX",
+      "category": "material_lab_3d_bridge",
+      "series_id": "VC_3D_MATERIAL_LAB",
+      "theme_key": "blender_studio_bridge",
+      "hashtags": [
+        "#3dphysics",
+        "#bridge",
+        "#simulation"
+      ],
+      "description": "A stiff brittle concrete-ceramic truss span and an elastomer-hinged suspension bridge face identical five-stage progressive load testing in close-up 3D. Stylized 3D structural simulation rendered in Blender Cycles. #3dphysics #bridge #simulation",
+      "pinned_comment_question": "Did you think the flexible suspension cables would snap on Stage 5?",
+      "recommended_cover_frame_sec": 17.2,
+      "simulation_disclosure": "STYLIZED 3D BRIDGE SIMULATION \u2022 EQUAL LOAD",
+      "originality_and_method_note": "Close-up stacked dual-span 3D Blender 5.3 Cycles OptiX bridge loading test comparing brittle flexural fracture against catenary elastomer-hinge load distribution.",
+      "release_day": 3,
+      "release_slot_chicago": "9:00 PM CST",
+      "release_date_chicago": "2027-01-04"
+    },
+    {
+      "plan_label": "XIV-10",
+      "episode_code": "CE132",
+      "episode_number": 132,
+      "is_priority_pilot": false,
+      "title": "How Many Cushions Stop a Falling Ball?",
+      "opening_hook": "1 vs. 5 vs. 20.",
+      "target_duration_band_sec": [
+        24.0,
+        32.0
+      ],
+      "seed": 13201,
+      "engine_mode": "3D_BLENDER_CYCLES_OPTIX",
+      "category": "material_lab_3d_cushions",
+      "series_id": "VC_3D_MATERIAL_LAB",
+      "theme_key": "blender_studio_cushions",
+      "hashtags": [
+        "#3dphysics",
+        "#satisfying",
+        "#simulation"
+      ],
+      "description": "Three identical heavy steel spheres plunge onto 1, 5, and 20 deformable viscoelastic cushion layers resting above fragile glass witness plates. Stylized 3D impact simulation rendered in Blender Cycles. #3dphysics #satisfying #simulation",
+      "pinned_comment_question": "Look at the compression wave traveling down the 20-cushion stack\u2014which column surprised you?",
+      "recommended_cover_frame_sec": 6.5,
+      "simulation_disclosure": "STYLIZED 3D IMPACT SIMULATION \u2022 EQUAL DROP",
+      "originality_and_method_note": "Three-column close-up 3D Blender 5.3 Cycles OptiX viscoelastic cushion-stack wave & witness-glass survival comparison with immediate t=0s ball drop.",
+      "release_day": 5,
+      "release_slot_chicago": "6:00 PM CST",
+      "release_date_chicago": "2027-01-06"
+    },
+    {
+      "plan_label": "XIV-11",
+      "episode_code": "CE133",
+      "episode_number": 133,
+      "is_priority_pilot": false,
+      "title": "256 Fragments Assemble Into a Swimming Fish",
+      "opening_hook": "CAN THEY\nREASSEMBLE?",
+      "target_duration_band_sec": [
+        17.0,
+        23.0
+      ],
+      "seed": 13301,
+      "engine_mode": "2D_CAIRO_60FPS",
+      "category": "fragment_assembly_transformation",
+      "series_id": "VC_LIVING_MOSAIC",
+      "theme_key": "abyssal_caustic",
+      "hashtags": [
+        "#satisfying",
+        "#animation",
+        "#simulation"
+      ],
+      "description": "Two hundred fifty-six dispersed iridescent scale and fin fragments swirl through underwater currents, locking into a complete mosaic fish that comes alive and swims across the frame. Stylized attraction simulation. #satisfying #animation #simulation",
+      "pinned_comment_question": "At what second could you tell it was assembling into a koi fish?",
+      "recommended_cover_frame_sec": 16.5,
+      "simulation_disclosure": "STYLIZED ATTRACTION & ASSEMBLY SIMULATION",
+      "originality_and_method_note": "256 custom polygonal Voronoi fish anatomy shards (head, eye, sapphire/coral body scales, ribbon tail) with post-assembly articulated sinusoidal swimming motion; zero copyrighted characters.",
+      "release_day": 6,
+      "release_slot_chicago": "6:00 PM CST",
+      "release_date_chicago": "2027-01-07"
+    },
+    {
+      "plan_label": "XIV-12",
+      "episode_code": "CE134",
+      "episode_number": 134,
+      "is_priority_pilot": false,
+      "title": "Can a Rolling Ball Complete a Mechanical Chord?",
+      "opening_hook": "MAKE EVERY\nNOTE PLAY.",
+      "target_duration_band_sec": [
+        15.0,
+        22.0
+      ],
+      "seed": 13401,
+      "engine_mode": "2D_CAIRO_60FPS",
+      "category": "mechanical_harmonic_instrument",
+      "series_id": "VC_LUTHIER_CARILLON",
+      "theme_key": "luthier_ivory_brass",
+      "hashtags": [
+        "#musicphysics",
+        "#mechanical",
+        "#satisfying"
+      ],
+      "description": "Rolling brass spheres descend curved switchback rails, exciting six tuned bronze tone-bars to unlock the guarded seventh crown bell and complete a full resonant chord. Original acoustic synthesis by Vector Crash. #musicphysics #mechanical #satisfying",
+      "pinned_comment_question": "That seventh crown bell unlocking at the bottom\u2014how satisfying was that final chord?",
+      "recommended_cover_frame_sec": 14.8,
+      "simulation_disclosure": null,
+      "originality_and_method_note": "Warm ivory-and-brass gravity luthier carillon with continuous standing-wave tone-bar sustain and a 6-latch escapement wheel guarding the 7th crown chime (distinct from dark V-Chords CE059 and vertical gate ladder CE119).",
+      "release_day": 6,
+      "release_slot_chicago": "9:00 PM CST",
+      "release_date_chicago": "2027-01-07"
+    }
+  ]
+}

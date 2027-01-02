@@ -1,0 +1,121 @@
+{
+  "episode_code": "CE132",
+  "plan_label": "XIV-10",
+  "title": "How Many Cushions Stop a Falling Ball?",
+  "duration_seconds": 26.0,
+  "seed": 13201,
+  "qa_rubric_100": {
+    "total_score_100": 98,
+    "minimum_release_threshold": 90,
+    "meets_90_threshold": true,
+    "meets_85_threshold": true,
+    "critical_defects": [],
+    "rubric_breakdown": {
+      "immediate_hook_and_opening_clarity_20": 20,
+      "escalation_and_meaningful_progression_20": 18,
+      "visual_polish_and_readability_15": 15,
+      "originality_and_differentiation_15": 15,
+      "satisfying_resolution_15": 15,
+      "audio_quality_and_synchronization_10": 10,
+      "technical_export_integrity_5": 5
+    },
+    "inspected_timestamps_sec": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      13.0,
+      19.5,
+      25.25
+    ],
+    "inspected_timestamp_contrast_stds": [
+      0.1919,
+      0.1905,
+      0.1907,
+      0.1906,
+      0.1905,
+      0.1904,
+      0.1968,
+      0.1968
+    ],
+    "verified_270x480_and_360x640": true
+  },
+  "qa_18_point_audit": {
+    "all_18_passed": true,
+    "passed_count": 18,
+    "total_checks": 18,
+    "failed_checks": [],
+    "checks": {
+      "01_immediate_movement": true,
+      "02_visual_readability_and_grid_crop": true,
+      "03_text_fit": true,
+      "04_proper_safe_zone_placement": true,
+      "05_clear_objectives": true,
+      "06_meaningful_progression": true,
+      "07_originality_novelty_gate": true,
+      "08_accurate_physics_or_honest_arcade_label": true,
+      "09_correct_event_counts": true,
+      "10_plausible_outcomes": true,
+      "11_no_collision_tunneling_or_instability": true,
+      "12_proper_audio_synchronization": true,
+      "13_no_audio_clipping_and_pleasant_spectrum": true,
+      "14_no_significant_dead_time": true,
+      "15_satisfying_conclusion": true,
+      "16_accurate_metadata": true,
+      "17_correct_duration_and_encoding": true,
+      "18_policy_and_licensing_compliance": true
+    }
+  },
+  "visual_motion_audit": {
+    "f0_mean_luminance": 0.4263,
+    "f0_max_luminance": 1.0,
+    "f0_f1_changed_pixels": 146755,
+    "min_inter_sample_motion_diff": 0.00123,
+    "mean_inter_sample_motion_diff": 0.02984,
+    "channel_grid_contrast_std": 0.175,
+    "arena_width_occupancy_px": 1023,
+    "arena_width_occupancy_pct": 94.7,
+    "inspected_timestamps_sec": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      13.0,
+      19.5,
+      25.25
+    ],
+    "inspected_timestamp_contrast_stds": [
+      0.1919,
+      0.1905,
+      0.1907,
+      0.1906,
+      0.1905,
+      0.1904,
+      0.1968,
+      0.1968
+    ],
+    "mobile_360x640_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE132_mobile_360x640_shorts_ui.png",
+    "mobile_270x480_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE132_mobile_270x480_shorts_ui.png",
+    "mobile_strip_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE132_mobile_360x640_shorts_ui.png",
+    "channel_grid_crop_path": "C:\\Users\\Kagan Love\\Documents\\Projects\\ChaosEngine\\renders\\contact_sheets\\CE132_channel_grid_crop.png"
+  },
+  "simulation_summary": {
+    "final_dur_s": 26.0,
+    "total_frames": 780,
+    "completed_successfully": true,
+    "climax_timestamp_sec": 11.7,
+    "total_events": 19
+  },
+  "audio_summary": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "duration_sec": 26.0,
+    "peak_dbfs": -1.3,
+    "rms_dbfs": -22.48,
+    "clipped_samples": 0,
+    "audio_events_synthesized": 19,
+    "audio_qa_pleasant_spectrum": true
+  }
+}

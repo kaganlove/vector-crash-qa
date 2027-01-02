@@ -1,37 +1,37 @@
 {
-  "schema_version": "2.7.0",
+  "schema_version": "2.8.0",
   "category": "2D_PROCEDURAL_SHORTS",
-  "sprint": "VECTOR_CRASH_PHASE_XIII_BREAKOUT_BATCH",
-  "generated_at": "2026-12-26T20:28:45.846651+00:00",
-  "phase_xiii_dashboard_url": "https://kaganlove.github.io/vector-crash-qa/phase_xiii_dashboard.html",
-  "episode_code": "CE121",
+  "sprint": "VECTOR_CRASH_PHASE_XIV_VIRAL_PHYSICS_PRODUCTION",
+  "generated_at": "2027-01-02T10:05:24.508874+00:00",
+  "phase_xiv_dashboard_url": "https://kaganlove.github.io/vector-crash-qa/phase_xiv_dashboard.html",
+  "episode_code": "CE134",
   "batch_codes": [
-    "CE111",
-    "CE112",
-    "CE113",
-    "CE114",
-    "CE115",
-    "CE116",
-    "CE117",
-    "CE118",
-    "CE119",
-    "CE120",
-    "CE121",
-    "CE122"
+    "CE123",
+    "CE124",
+    "CE125",
+    "CE126",
+    "CE127",
+    "CE128",
+    "CE129",
+    "CE130",
+    "CE131",
+    "CE132",
+    "CE133",
+    "CE134"
   ],
-  "title": "Can One Ball Reveal the Hidden Lighthouse? #shorts",
-  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce121.html",
-  "duration_seconds": 19.7,
+  "title": "Can a Rolling Ball Complete a Mechanical Chord?",
+  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce134.html",
+  "duration_seconds": 17.7,
   "fps": 60,
   "resolution": "1080x1920",
   "audit_and_approval": {
     "automated_qa": {
-      "mean_score_100": 99.5,
+      "mean_score_100": 99.67,
       "checks_passed": "18/18",
       "status": "PASSED"
     },
     "owner_decision": {
-      "status": "STAGED_AWAITING_AUTHORIZATION"
+      "status": "STAGED_AWAITING_OAUTH_REFRESH"
     }
   },
   "ready_for_check": true

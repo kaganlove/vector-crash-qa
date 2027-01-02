@@ -1,24 +1,25 @@
 {
-  "schema_version": "2.7.0",
+  "schema_version": "2.8.0",
   "category": "3D_BLENDER_CYCLES_OPTIX_MATERIAL_LAB",
-  "sprint": "VECTOR_CRASH_PHASE_XIII_SOFT_VS_RIGID",
-  "generated_at": "2026-12-26T20:28:45.846651+00:00",
-  "episode_code": "CE122",
-  "plan_label": "PX13-12",
-  "title": "Soft vs. Rigid: Which Survives the Squeeze? #shorts",
-  "simulation_disclosure": "ILLUSTRATIVE 3D SIMULATION \u2022 EQUAL SQUEEZE",
-  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce122.html",
-  "duration_seconds": 23.5,
+  "sprint": "VECTOR_CRASH_PHASE_XIV_3D_MATERIAL_LAB",
+  "generated_at": "2027-01-02T10:05:24.508874+00:00",
+  "episode_code": "CE132",
+  "plan_label": "XIV-10",
+  "companion_3d_episode": "CE131",
+  "title": "How Many Cushions Stop a Falling Ball?",
+  "simulation_disclosure": "STYLIZED 3D IMPACT SIMULATION \u2022 EQUAL DROP",
+  "review_page_url": "https://kaganlove.github.io/vector-crash-qa/ce132.html",
+  "duration_seconds": 26.0,
   "fps": 30,
   "resolution": "1080x1920",
   "audit_and_approval": {
     "automated_qa": {
-      "score_100": 100,
+      "score_100": 98,
       "checks_passed": "18/18",
       "status": "PASSED"
     },
     "owner_decision": {
-      "status": "STAGED_AWAITING_AUTHORIZATION"
+      "status": "STAGED_AWAITING_OAUTH_REFRESH"
     }
   },
   "ready_for_check": true
